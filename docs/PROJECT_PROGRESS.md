@@ -47,3 +47,9 @@ ClinVar, dbNSFP ve bağımsız gnomAD GRCh38 kromozom 22’de birleştirildi. Ç
 4.463 aday için rastgele tabakalı ve gen bazlı eğitim, doğrulama ve test ayrımları üretildi. Gen bazlı bölümlerde gen, transkript, protein ve bağlı bileşen örtüşmesi sıfırdır. Eksik sayısal değerlerin doldurulması her protokolün eğitim bölümüne göre hesaplandı. Biyolojik özellikler, frekans ve frekans eksikliği için dört deney tanımlandı.
 
 [Aşama 06 raporu](../reports/modeling/CHR22_VERI_HAZIRLAMA_RAPORU.md)
+
+## Aşama 07 · Model karşılaştırması
+
+Random Forest, XGBoost ve LightGBM modelleri dört özellik kümesiyle iki sabit ayrımda karşılaştırıldı. Her iki protokolde doğrulama AP’si en yüksek deney XGBoost ve biyoloji + AF + AF eksikliği bileşimiydi. Bu deney gen bazlı testte AP 0,845, ROC-AUC 0,941 ve F1 0,650 elde etti. Nadir AF alt kümeleri ve yalnız eksiklik göstergesi sonuçları ayrıca raporlandı.
+
+[Aşama 07 raporu](../reports/modeling/CHR22_MODEL_KARSILASTIRMA_RAPORU.md)

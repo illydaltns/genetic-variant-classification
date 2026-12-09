@@ -1,0 +1,2015 @@
+{
+  "seed": 2026,
+  "prepared_manifest_sha256": "3c983912f24ef1033aa7c5dc7d53f2f52164013e00aa9f409a7dc0bbbf6148e1",
+  "rare_af_upper_exclusive": 0.001,
+  "versions": {
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "joblib": "1.5.3",
+    "matplotlib": "3.11.2"
+  },
+  "selection": {
+    "model": "validation average precision",
+    "threshold": "validation positive-class F1",
+    "refit_after_selection": false,
+    "test_subsets_use_same_threshold": true
+  },
+  "protocols": {
+    "random": {
+      "validation_winner": {
+        "algorithm": "xgboost",
+        "feature_set": "biology_plus_af_and_missingness"
+      },
+      "results": [
+        {
+          "algorithm": "random_forest",
+          "feature_set": "biology",
+          "parameters": {
+            "n_estimators": 250,
+            "max_depth": null,
+            "min_samples_leaf": 2
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.24985327047240147,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.9105826727854263,
+            "average_precision": 0.7630573732070552,
+            "f1": 0.7015706806282722,
+            "precision": 0.5851528384279476,
+            "recall": 0.8758169934640523,
+            "specificity": 0.816247582205029,
+            "confusion_matrix": {
+              "tn": 422,
+              "fp": 95,
+              "fn": 19,
+              "tp": 134
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.9162866697066424,
+              "average_precision": 0.7410436973856727,
+              "f1": 0.7093333333333334,
+              "precision": 0.5990990990990991,
+              "recall": 0.869281045751634,
+              "specificity": 0.8275193798449613,
+              "confusion_matrix": {
+                "tn": 427,
+                "fp": 89,
+                "fn": 20,
+                "tp": 133
+              }
+            },
+            "observed_af": {
+              "n": 521,
+              "positive": 60,
+              "prevalence": 0.11516314779270634,
+              "roc_auc": 0.9180766449746927,
+              "average_precision": 0.5317942897622253,
+              "f1": 0.5284974093264249,
+              "precision": 0.38345864661654133,
+              "recall": 0.85,
+              "specificity": 0.8221258134490239,
+              "confusion_matrix": {
+                "tn": 379,
+                "fp": 82,
+                "fn": 9,
+                "tp": 51
+              }
+            },
+            "rare_observed_af": {
+              "n": 429,
+              "positive": 60,
+              "prevalence": 0.13986013986013987,
+              "roc_auc": 0.9224932249322494,
+              "average_precision": 0.5856697774337505,
+              "f1": 0.6,
+              "precision": 0.4636363636363636,
+              "recall": 0.85,
+              "specificity": 0.8401084010840109,
+              "confusion_matrix": {
+                "tn": 310,
+                "fp": 59,
+                "fn": 9,
+                "tp": 51
+              }
+            }
+          },
+          "local_model_file": "random__biology__random_forest.joblib"
+        },
+        {
+          "algorithm": "xgboost",
+          "feature_set": "biology",
+          "parameters": {
+            "n_estimators": 200,
+            "max_depth": 3,
+            "learning_rate": 0.05
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.3193039298057556,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.9086863630042603,
+            "average_precision": 0.7465469576452675,
+            "f1": 0.703601108033241,
+            "precision": 0.6105769230769231,
+            "recall": 0.8300653594771242,
+            "specificity": 0.8433268858800773,
+            "confusion_matrix": {
+              "tn": 436,
+              "fp": 81,
+              "fn": 26,
+              "tp": 127
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.9077810710847647,
+              "average_precision": 0.7434425557935753,
+              "f1": 0.7089337175792507,
+              "precision": 0.634020618556701,
+              "recall": 0.803921568627451,
+              "specificity": 0.8624031007751938,
+              "confusion_matrix": {
+                "tn": 445,
+                "fp": 71,
+                "fn": 30,
+                "tp": 123
+              }
+            },
+            "observed_af": {
+              "n": 521,
+              "positive": 60,
+              "prevalence": 0.11516314779270634,
+              "roc_auc": 0.9046637744034707,
+              "average_precision": 0.5106463953620851,
+              "f1": 0.5294117647058824,
+              "precision": 0.4090909090909091,
+              "recall": 0.75,
+              "specificity": 0.8590021691973969,
+              "confusion_matrix": {
+                "tn": 396,
+                "fp": 65,
+                "fn": 15,
+                "tp": 45
+              }
+            },
+            "rare_observed_af": {
+              "n": 429,
+              "positive": 60,
+              "prevalence": 0.13986013986013987,
+              "roc_auc": 0.9082429990966576,
+              "average_precision": 0.557831132699571,
+              "f1": 0.5882352941176471,
+              "precision": 0.4838709677419355,
+              "recall": 0.75,
+              "specificity": 0.8699186991869918,
+              "confusion_matrix": {
+                "tn": 321,
+                "fp": 48,
+                "fn": 15,
+                "tp": 45
+              }
+            }
+          },
+          "local_model_file": "random__biology__xgboost.joblib"
+        },
+        {
+          "algorithm": "lightgbm",
+          "feature_set": "biology",
+          "parameters": {
+            "n_estimators": 200,
+            "num_leaves": 15,
+            "min_child_samples": 25,
+            "learning_rate": 0.05
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.2011695897079412,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.9085473002869748,
+            "average_precision": 0.7734605430403636,
+            "f1": 0.6989795918367347,
+            "precision": 0.5732217573221757,
+            "recall": 0.8954248366013072,
+            "specificity": 0.8027079303675049,
+            "confusion_matrix": {
+              "tn": 415,
+              "fp": 102,
+              "fn": 16,
+              "tp": 137
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.9194786441708467,
+              "average_precision": 0.7645209778858599,
+              "f1": 0.6949602122015915,
+              "precision": 0.5848214285714286,
+              "recall": 0.8562091503267973,
+              "specificity": 0.8197674418604651,
+              "confusion_matrix": {
+                "tn": 423,
+                "fp": 93,
+                "fn": 22,
+                "tp": 131
+              }
+            },
+            "observed_af": {
+              "n": 521,
+              "positive": 60,
+              "prevalence": 0.11516314779270634,
+              "roc_auc": 0.9186189443239334,
+              "average_precision": 0.5601019612969671,
+              "f1": 0.5333333333333333,
+              "precision": 0.3851851851851852,
+              "recall": 0.8666666666666667,
+              "specificity": 0.8199566160520607,
+              "confusion_matrix": {
+                "tn": 378,
+                "fp": 83,
+                "fn": 8,
+                "tp": 52
+              }
+            },
+            "rare_observed_af": {
+              "n": 429,
+              "positive": 60,
+              "prevalence": 0.13986013986013987,
+              "roc_auc": 0.9248419150858176,
+              "average_precision": 0.6125157968537464,
+              "f1": 0.6046511627906976,
+              "precision": 0.4642857142857143,
+              "recall": 0.8666666666666667,
+              "specificity": 0.8373983739837398,
+              "confusion_matrix": {
+                "tn": 309,
+                "fp": 60,
+                "fn": 8,
+                "tp": 52
+              }
+            }
+          },
+          "local_model_file": "random__biology__lightgbm.joblib"
+        },
+        {
+          "algorithm": "random_forest",
+          "feature_set": "biology_plus_af",
+          "parameters": {
+            "n_estimators": 250,
+            "max_depth": null,
+            "min_samples_leaf": 2
+          },
+          "balanced_training_weights": true,
+          "threshold": 0.6504904709658241,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.9498994955815983,
+            "average_precision": 0.8577562280299683,
+            "f1": 0.7908496732026143,
+            "precision": 0.7908496732026143,
+            "recall": 0.7908496732026143,
+            "specificity": 0.9381044487427466,
+            "confusion_matrix": {
+              "tn": 485,
+              "fp": 32,
+              "fn": 32,
+              "tp": 121
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.9504737295434971,
+              "average_precision": 0.8567266598571173,
+              "f1": 0.7973856209150327,
+              "precision": 0.7973856209150327,
+              "recall": 0.7973856209150327,
+              "specificity": 0.939922480620155,
+              "confusion_matrix": {
+                "tn": 485,
+                "fp": 31,
+                "fn": 31,
+                "tp": 122
+              }
+            },
+            "observed_af": {
+              "n": 521,
+              "positive": 60,
+              "prevalence": 0.11516314779270634,
+              "roc_auc": 0.9409255242227043,
+              "average_precision": 0.6572665421498042,
+              "f1": 0.656,
+              "precision": 0.6307692307692307,
+              "recall": 0.6833333333333333,
+              "specificity": 0.9479392624728851,
+              "confusion_matrix": {
+                "tn": 437,
+                "fp": 24,
+                "fn": 19,
+                "tp": 41
+              }
+            },
+            "rare_observed_af": {
+              "n": 429,
+              "positive": 60,
+              "prevalence": 0.13986013986013987,
+              "roc_auc": 0.9290876242095754,
+              "average_precision": 0.6579014122781707,
+              "f1": 0.656,
+              "precision": 0.6307692307692307,
+              "recall": 0.6833333333333333,
+              "specificity": 0.9349593495934959,
+              "confusion_matrix": {
+                "tn": 345,
+                "fp": 24,
+                "fn": 19,
+                "tp": 41
+              }
+            }
+          },
+          "local_model_file": "random__biology_plus_af__random_forest.joblib"
+        },
+        {
+          "algorithm": "xgboost",
+          "feature_set": "biology_plus_af",
+          "parameters": {
+            "n_estimators": 200,
+            "max_depth": 3,
+            "learning_rate": 0.05
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.4392506182193756,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.9528008495467819,
+            "average_precision": 0.867611527176588,
+            "f1": 0.7962382445141066,
+            "precision": 0.7650602409638554,
+            "recall": 0.8300653594771242,
+            "specificity": 0.9245647969052224,
+            "confusion_matrix": {
+              "tn": 478,
+              "fp": 39,
+              "fn": 26,
+              "tp": 127
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.9518670517302528,
+              "average_precision": 0.8612221931889811,
+              "f1": 0.8012820512820513,
+              "precision": 0.7861635220125787,
+              "recall": 0.8169934640522876,
+              "specificity": 0.9341085271317829,
+              "confusion_matrix": {
+                "tn": 482,
+                "fp": 34,
+                "fn": 28,
+                "tp": 125
+              }
+            },
+            "observed_af": {
+              "n": 521,
+              "positive": 60,
+              "prevalence": 0.11516314779270634,
+              "roc_auc": 0.9413051337671728,
+              "average_precision": 0.6759594313607855,
+              "f1": 0.6929133858267716,
+              "precision": 0.6567164179104478,
+              "recall": 0.7333333333333333,
+              "specificity": 0.9501084598698482,
+              "confusion_matrix": {
+                "tn": 438,
+                "fp": 23,
+                "fn": 16,
+                "tp": 44
+              }
+            },
+            "rare_observed_af": {
+              "n": 429,
+              "positive": 60,
+              "prevalence": 0.13986013986013987,
+              "roc_auc": 0.926806684733514,
+              "average_precision": 0.6759899563913107,
+              "f1": 0.6929133858267716,
+              "precision": 0.6567164179104478,
+              "recall": 0.7333333333333333,
+              "specificity": 0.9376693766937669,
+              "confusion_matrix": {
+                "tn": 346,
+                "fp": 23,
+                "fn": 16,
+                "tp": 44
+              }
+            }
+          },
+          "local_model_file": "random__biology_plus_af__xgboost.joblib"
+        },
+        {
+          "algorithm": "lightgbm",
+          "feature_set": "biology_plus_af",
+          "parameters": {
+            "n_estimators": 200,
+            "num_leaves": 15,
+            "min_child_samples": 25,
+            "learning_rate": 0.05
+          },
+          "balanced_training_weights": true,
+          "threshold": 0.6981336110395363,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.9530852960139569,
+            "average_precision": 0.8710197776840793,
+            "f1": 0.8037383177570093,
+            "precision": 0.7678571428571429,
+            "recall": 0.8431372549019608,
+            "specificity": 0.9245647969052224,
+            "confusion_matrix": {
+              "tn": 478,
+              "fp": 39,
+              "fn": 24,
+              "tp": 129
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.9569463444292446,
+              "average_precision": 0.8606676109257679,
+              "f1": 0.7936507936507936,
+              "precision": 0.7716049382716049,
+              "recall": 0.8169934640522876,
+              "specificity": 0.9282945736434108,
+              "confusion_matrix": {
+                "tn": 479,
+                "fp": 37,
+                "fn": 28,
+                "tp": 125
+              }
+            },
+            "observed_af": {
+              "n": 521,
+              "positive": 60,
+              "prevalence": 0.11516314779270634,
+              "roc_auc": 0.952060737527115,
+              "average_precision": 0.6879198265560889,
+              "f1": 0.672,
+              "precision": 0.6461538461538462,
+              "recall": 0.7,
+              "specificity": 0.9501084598698482,
+              "confusion_matrix": {
+                "tn": 438,
+                "fp": 23,
+                "fn": 18,
+                "tp": 42
+              }
+            },
+            "rare_observed_af": {
+              "n": 429,
+              "positive": 60,
+              "prevalence": 0.13986013986013987,
+              "roc_auc": 0.9401535682023486,
+              "average_precision": 0.6879310496487242,
+              "f1": 0.672,
+              "precision": 0.6461538461538462,
+              "recall": 0.7,
+              "specificity": 0.9376693766937669,
+              "confusion_matrix": {
+                "tn": 346,
+                "fp": 23,
+                "fn": 18,
+                "tp": 42
+              }
+            }
+          },
+          "local_model_file": "random__biology_plus_af__lightgbm.joblib"
+        },
+        {
+          "algorithm": "random_forest",
+          "feature_set": "biology_plus_af_and_missingness",
+          "parameters": {
+            "n_estimators": 250,
+            "max_depth": null,
+            "min_samples_leaf": 2
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.4836974299590534,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.9548299010126295,
+            "average_precision": 0.8667908278131794,
+            "f1": 0.7933333333333333,
+            "precision": 0.8095238095238095,
+            "recall": 0.7777777777777778,
+            "specificity": 0.9458413926499033,
+            "confusion_matrix": {
+              "tn": 489,
+              "fp": 28,
+              "fn": 34,
+              "tp": 119
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.9548943608451133,
+              "average_precision": 0.8772615052334529,
+              "f1": 0.7785234899328859,
+              "precision": 0.8,
+              "recall": 0.7581699346405228,
+              "specificity": 0.9437984496124031,
+              "confusion_matrix": {
+                "tn": 487,
+                "fp": 29,
+                "fn": 37,
+                "tp": 116
+              }
+            },
+            "observed_af": {
+              "n": 521,
+              "positive": 60,
+              "prevalence": 0.11516314779270634,
+              "roc_auc": 0.9394070860448301,
+              "average_precision": 0.6431900940538224,
+              "f1": 0.6126126126126126,
+              "precision": 0.6666666666666666,
+              "recall": 0.5666666666666667,
+              "specificity": 0.9631236442516269,
+              "confusion_matrix": {
+                "tn": 444,
+                "fp": 17,
+                "fn": 26,
+                "tp": 34
+              }
+            },
+            "rare_observed_af": {
+              "n": 429,
+              "positive": 60,
+              "prevalence": 0.13986013986013987,
+              "roc_auc": 0.9291779584462512,
+              "average_precision": 0.6457001969900522,
+              "f1": 0.6126126126126126,
+              "precision": 0.6666666666666666,
+              "recall": 0.5666666666666667,
+              "specificity": 0.9539295392953929,
+              "confusion_matrix": {
+                "tn": 352,
+                "fp": 17,
+                "fn": 26,
+                "tp": 34
+              }
+            }
+          },
+          "local_model_file": "random__biology_plus_af_and_missingness__random_forest.joblib"
+        },
+        {
+          "algorithm": "xgboost",
+          "feature_set": "biology_plus_af_and_missingness",
+          "parameters": {
+            "n_estimators": 200,
+            "max_depth": 3,
+            "learning_rate": 0.05
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.5598914623260498,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.9543178973717147,
+            "average_precision": 0.872104609230645,
+            "f1": 0.8013245033112583,
+            "precision": 0.8120805369127517,
+            "recall": 0.7908496732026143,
+            "specificity": 0.9458413926499033,
+            "confusion_matrix": {
+              "tn": 489,
+              "fp": 28,
+              "fn": 32,
+              "tp": 121
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.9527473780209759,
+              "average_precision": 0.8636756475787668,
+              "f1": 0.7837837837837838,
+              "precision": 0.8111888111888111,
+              "recall": 0.7581699346405228,
+              "specificity": 0.9476744186046512,
+              "confusion_matrix": {
+                "tn": 489,
+                "fp": 27,
+                "fn": 37,
+                "tp": 116
+              }
+            },
+            "observed_af": {
+              "n": 521,
+              "positive": 60,
+              "prevalence": 0.11516314779270634,
+              "roc_auc": 0.9418655097613883,
+              "average_precision": 0.6758976169736145,
+              "f1": 0.6434782608695652,
+              "precision": 0.6727272727272727,
+              "recall": 0.6166666666666667,
+              "specificity": 0.9609544468546638,
+              "confusion_matrix": {
+                "tn": 443,
+                "fp": 18,
+                "fn": 23,
+                "tp": 37
+              }
+            },
+            "rare_observed_af": {
+              "n": 429,
+              "positive": 60,
+              "prevalence": 0.13986013986013987,
+              "roc_auc": 0.9275519421860885,
+              "average_precision": 0.67594631559519,
+              "f1": 0.6434782608695652,
+              "precision": 0.6727272727272727,
+              "recall": 0.6166666666666667,
+              "specificity": 0.9512195121951219,
+              "confusion_matrix": {
+                "tn": 351,
+                "fp": 18,
+                "fn": 23,
+                "tp": 37
+              }
+            }
+          },
+          "local_model_file": "random__biology_plus_af_and_missingness__xgboost.joblib"
+        },
+        {
+          "algorithm": "lightgbm",
+          "feature_set": "biology_plus_af_and_missingness",
+          "parameters": {
+            "n_estimators": 200,
+            "num_leaves": 15,
+            "min_child_samples": 25,
+            "learning_rate": 0.05
+          },
+          "balanced_training_weights": true,
+          "threshold": 0.888394365094422,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.9535909786222678,
+            "average_precision": 0.8704968090094071,
+            "f1": 0.8042704626334519,
+            "precision": 0.8828125,
+            "recall": 0.738562091503268,
+            "specificity": 0.9709864603481625,
+            "confusion_matrix": {
+              "tn": 502,
+              "fp": 15,
+              "fn": 40,
+              "tp": 113
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.9584916654000102,
+              "average_precision": 0.8652633329059737,
+              "f1": 0.7765567765567766,
+              "precision": 0.8833333333333333,
+              "recall": 0.6928104575163399,
+              "specificity": 0.9728682170542635,
+              "confusion_matrix": {
+                "tn": 502,
+                "fp": 14,
+                "fn": 47,
+                "tp": 106
+              }
+            },
+            "observed_af": {
+              "n": 521,
+              "positive": 60,
+              "prevalence": 0.11516314779270634,
+              "roc_auc": 0.9544468546637743,
+              "average_precision": 0.7239772169943841,
+              "f1": 0.6326530612244898,
+              "precision": 0.8157894736842105,
+              "recall": 0.5166666666666667,
+              "specificity": 0.9848156182212582,
+              "confusion_matrix": {
+                "tn": 454,
+                "fp": 7,
+                "fn": 29,
+                "tp": 31
+              }
+            },
+            "rare_observed_af": {
+              "n": 429,
+              "positive": 60,
+              "prevalence": 0.13986013986013987,
+              "roc_auc": 0.943089430894309,
+              "average_precision": 0.7239772169943843,
+              "f1": 0.6326530612244898,
+              "precision": 0.8157894736842105,
+              "recall": 0.5166666666666667,
+              "specificity": 0.981029810298103,
+              "confusion_matrix": {
+                "tn": 362,
+                "fp": 7,
+                "fn": 29,
+                "tp": 31
+              }
+            }
+          },
+          "local_model_file": "random__biology_plus_af_and_missingness__lightgbm.joblib"
+        },
+        {
+          "algorithm": "random_forest",
+          "feature_set": "af_missingness_only",
+          "parameters": {
+            "n_estimators": 250,
+            "max_depth": 7,
+            "min_samples_leaf": 4
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.6119763713923629,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.7497629612773543,
+            "average_precision": 0.4689442640724526,
+            "f1": 0.6158940397350994,
+            "precision": 0.6241610738255033,
+            "recall": 0.6078431372549019,
+            "specificity": 0.8916827852998066,
+            "confusion_matrix": {
+              "tn": 461,
+              "fp": 56,
+              "fn": 60,
+              "tp": 93
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.7506269949840402,
+              "average_precision": 0.47164158355136987,
+              "f1": 0.6179401993355482,
+              "precision": 0.6283783783783784,
+              "recall": 0.6078431372549019,
+              "specificity": 0.8934108527131783,
+              "confusion_matrix": {
+                "tn": 461,
+                "fp": 55,
+                "fn": 60,
+                "tp": 93
+              }
+            },
+            "observed_af": {
+              "n": 521,
+              "positive": 60,
+              "prevalence": 0.11516314779270634,
+              "roc_auc": 0.5,
+              "average_precision": 0.11516314779270634,
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "confusion_matrix": {
+                "tn": 461,
+                "fp": 0,
+                "fn": 60,
+                "tp": 0
+              }
+            },
+            "rare_observed_af": {
+              "n": 429,
+              "positive": 60,
+              "prevalence": 0.13986013986013987,
+              "roc_auc": 0.5,
+              "average_precision": 0.13986013986013987,
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "confusion_matrix": {
+                "tn": 369,
+                "fp": 0,
+                "fn": 60,
+                "tp": 0
+              }
+            }
+          },
+          "local_model_file": "random__af_missingness_only__random_forest.joblib"
+        },
+        {
+          "algorithm": "xgboost",
+          "feature_set": "af_missingness_only",
+          "parameters": {
+            "n_estimators": 200,
+            "max_depth": 3,
+            "learning_rate": 0.05
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.6122612357139587,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.7497629612773543,
+            "average_precision": 0.4689442640724526,
+            "f1": 0.6158940397350994,
+            "precision": 0.6241610738255033,
+            "recall": 0.6078431372549019,
+            "specificity": 0.8916827852998066,
+            "confusion_matrix": {
+              "tn": 461,
+              "fp": 56,
+              "fn": 60,
+              "tp": 93
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.7506269949840402,
+              "average_precision": 0.47164158355136987,
+              "f1": 0.6179401993355482,
+              "precision": 0.6283783783783784,
+              "recall": 0.6078431372549019,
+              "specificity": 0.8934108527131783,
+              "confusion_matrix": {
+                "tn": 461,
+                "fp": 55,
+                "fn": 60,
+                "tp": 93
+              }
+            },
+            "observed_af": {
+              "n": 521,
+              "positive": 60,
+              "prevalence": 0.11516314779270634,
+              "roc_auc": 0.5,
+              "average_precision": 0.11516314779270634,
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "confusion_matrix": {
+                "tn": 461,
+                "fp": 0,
+                "fn": 60,
+                "tp": 0
+              }
+            },
+            "rare_observed_af": {
+              "n": 429,
+              "positive": 60,
+              "prevalence": 0.13986013986013987,
+              "roc_auc": 0.5,
+              "average_precision": 0.13986013986013987,
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "confusion_matrix": {
+                "tn": 369,
+                "fp": 0,
+                "fn": 60,
+                "tp": 0
+              }
+            }
+          },
+          "local_model_file": "random__af_missingness_only__xgboost.joblib"
+        },
+        {
+          "algorithm": "lightgbm",
+          "feature_set": "af_missingness_only",
+          "parameters": {
+            "n_estimators": 200,
+            "num_leaves": 15,
+            "min_child_samples": 25,
+            "learning_rate": 0.05
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.6122621077878592,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.7497629612773543,
+            "average_precision": 0.4689442640724526,
+            "f1": 0.6158940397350994,
+            "precision": 0.6241610738255033,
+            "recall": 0.6078431372549019,
+            "specificity": 0.8916827852998066,
+            "confusion_matrix": {
+              "tn": 461,
+              "fp": 56,
+              "fn": 60,
+              "tp": 93
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.7506269949840402,
+              "average_precision": 0.47164158355136987,
+              "f1": 0.6179401993355482,
+              "precision": 0.6283783783783784,
+              "recall": 0.6078431372549019,
+              "specificity": 0.8934108527131783,
+              "confusion_matrix": {
+                "tn": 461,
+                "fp": 55,
+                "fn": 60,
+                "tp": 93
+              }
+            },
+            "observed_af": {
+              "n": 521,
+              "positive": 60,
+              "prevalence": 0.11516314779270634,
+              "roc_auc": 0.5,
+              "average_precision": 0.11516314779270634,
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "confusion_matrix": {
+                "tn": 461,
+                "fp": 0,
+                "fn": 60,
+                "tp": 0
+              }
+            },
+            "rare_observed_af": {
+              "n": 429,
+              "positive": 60,
+              "prevalence": 0.13986013986013987,
+              "roc_auc": 0.5,
+              "average_precision": 0.13986013986013987,
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "confusion_matrix": {
+                "tn": 369,
+                "fp": 0,
+                "fn": 60,
+                "tp": 0
+              }
+            }
+          },
+          "local_model_file": "random__af_missingness_only__lightgbm.joblib"
+        }
+      ]
+    },
+    "gene_grouped": {
+      "validation_winner": {
+        "algorithm": "xgboost",
+        "feature_set": "biology_plus_af_and_missingness"
+      },
+      "results": [
+        {
+          "algorithm": "random_forest",
+          "feature_set": "biology",
+          "parameters": {
+            "n_estimators": 250,
+            "max_depth": null,
+            "min_samples_leaf": 2
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.40529450555821894,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.8917080694302222,
+            "average_precision": 0.7100483967124178,
+            "f1": 0.7058823529411765,
+            "precision": 0.6417112299465241,
+            "recall": 0.7843137254901961,
+            "specificity": 0.8704061895551257,
+            "confusion_matrix": {
+              "tn": 450,
+              "fp": 67,
+              "fn": 33,
+              "tp": 120
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.8822516086537974,
+              "average_precision": 0.7034004045114259,
+              "f1": 0.6037735849056604,
+              "precision": 0.7142857142857143,
+              "recall": 0.5228758169934641,
+              "specificity": 0.937984496124031,
+              "confusion_matrix": {
+                "tn": 484,
+                "fp": 32,
+                "fn": 73,
+                "tp": 80
+              }
+            },
+            "observed_af": {
+              "n": 536,
+              "positive": 81,
+              "prevalence": 0.15111940298507462,
+              "roc_auc": 0.8708723375390042,
+              "average_precision": 0.5335856593351326,
+              "f1": 0.5068493150684932,
+              "precision": 0.5692307692307692,
+              "recall": 0.4567901234567901,
+              "specificity": 0.9384615384615385,
+              "confusion_matrix": {
+                "tn": 427,
+                "fp": 28,
+                "fn": 44,
+                "tp": 37
+              }
+            },
+            "rare_observed_af": {
+              "n": 450,
+              "positive": 81,
+              "prevalence": 0.18,
+              "roc_auc": 0.8853424336712503,
+              "average_precision": 0.6051954044405894,
+              "f1": 0.5441176470588235,
+              "precision": 0.6727272727272727,
+              "recall": 0.4567901234567901,
+              "specificity": 0.9512195121951219,
+              "confusion_matrix": {
+                "tn": 351,
+                "fp": 18,
+                "fn": 44,
+                "tp": 37
+              }
+            }
+          },
+          "local_model_file": "gene_grouped__biology__random_forest.joblib"
+        },
+        {
+          "algorithm": "xgboost",
+          "feature_set": "biology",
+          "parameters": {
+            "n_estimators": 200,
+            "max_depth": 3,
+            "learning_rate": 0.05
+          },
+          "balanced_training_weights": true,
+          "threshold": 0.7461150884628296,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.8925803719295584,
+            "average_precision": 0.7170440386444389,
+            "f1": 0.7069486404833837,
+            "precision": 0.6573033707865169,
+            "recall": 0.7647058823529411,
+            "specificity": 0.8820116054158608,
+            "confusion_matrix": {
+              "tn": 456,
+              "fp": 61,
+              "fn": 36,
+              "tp": 117
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.8809532857070478,
+              "average_precision": 0.6783485165349201,
+              "f1": 0.584,
+              "precision": 0.7525773195876289,
+              "recall": 0.477124183006536,
+              "specificity": 0.9534883720930233,
+              "confusion_matrix": {
+                "tn": 492,
+                "fp": 24,
+                "fn": 80,
+                "tp": 73
+              }
+            },
+            "observed_af": {
+              "n": 536,
+              "positive": 81,
+              "prevalence": 0.15111940298507462,
+              "roc_auc": 0.8726902726902727,
+              "average_precision": 0.511459946650869,
+              "f1": 0.46616541353383456,
+              "precision": 0.5961538461538461,
+              "recall": 0.38271604938271603,
+              "specificity": 0.9538461538461539,
+              "confusion_matrix": {
+                "tn": 434,
+                "fp": 21,
+                "fn": 50,
+                "tp": 31
+              }
+            },
+            "rare_observed_af": {
+              "n": 450,
+              "positive": 81,
+              "prevalence": 0.18,
+              "roc_auc": 0.8866472615343437,
+              "average_precision": 0.5896877924639421,
+              "f1": 0.49206349206349204,
+              "precision": 0.6888888888888889,
+              "recall": 0.38271604938271603,
+              "specificity": 0.962059620596206,
+              "confusion_matrix": {
+                "tn": 355,
+                "fp": 14,
+                "fn": 50,
+                "tp": 31
+              }
+            }
+          },
+          "local_model_file": "gene_grouped__biology__xgboost.joblib"
+        },
+        {
+          "algorithm": "lightgbm",
+          "feature_set": "biology",
+          "parameters": {
+            "n_estimators": 200,
+            "num_leaves": 15,
+            "min_child_samples": 25,
+            "learning_rate": 0.05
+          },
+          "balanced_training_weights": true,
+          "threshold": 0.6926094162277414,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.8917586376910531,
+            "average_precision": 0.7255090660863324,
+            "f1": 0.7009063444108762,
+            "precision": 0.651685393258427,
+            "recall": 0.7581699346405228,
+            "specificity": 0.8800773694390716,
+            "confusion_matrix": {
+              "tn": 455,
+              "fp": 62,
+              "fn": 37,
+              "tp": 116
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.8813142828190706,
+              "average_precision": 0.6686038354749355,
+              "f1": 0.5859375,
+              "precision": 0.7281553398058253,
+              "recall": 0.49019607843137253,
+              "specificity": 0.9457364341085271,
+              "confusion_matrix": {
+                "tn": 488,
+                "fp": 28,
+                "fn": 78,
+                "tp": 75
+              }
+            },
+            "observed_af": {
+              "n": 536,
+              "positive": 81,
+              "prevalence": 0.15111940298507462,
+              "roc_auc": 0.8722832722832723,
+              "average_precision": 0.5053728866402757,
+              "f1": 0.4492753623188406,
+              "precision": 0.543859649122807,
+              "recall": 0.38271604938271603,
+              "specificity": 0.9428571428571428,
+              "confusion_matrix": {
+                "tn": 429,
+                "fp": 26,
+                "fn": 50,
+                "tp": 31
+              }
+            },
+            "rare_observed_af": {
+              "n": 450,
+              "positive": 81,
+              "prevalence": 0.18,
+              "roc_auc": 0.8869818327812908,
+              "average_precision": 0.5917945132400273,
+              "f1": 0.47692307692307695,
+              "precision": 0.6326530612244898,
+              "recall": 0.38271604938271603,
+              "specificity": 0.9512195121951219,
+              "confusion_matrix": {
+                "tn": 351,
+                "fp": 18,
+                "fn": 50,
+                "tp": 31
+              }
+            }
+          },
+          "local_model_file": "gene_grouped__biology__lightgbm.joblib"
+        },
+        {
+          "algorithm": "random_forest",
+          "feature_set": "biology_plus_af",
+          "parameters": {
+            "n_estimators": 250,
+            "max_depth": null,
+            "min_samples_leaf": 2
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.5790559457812524,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.940519083197431,
+            "average_precision": 0.8243788912741953,
+            "f1": 0.7834394904458599,
+            "precision": 0.7639751552795031,
+            "recall": 0.803921568627451,
+            "specificity": 0.9264990328820116,
+            "confusion_matrix": {
+              "tn": 479,
+              "fp": 38,
+              "fn": 30,
+              "tp": 123
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.9316258803262908,
+              "average_precision": 0.8438902362228705,
+              "f1": 0.6302521008403361,
+              "precision": 0.8823529411764706,
+              "recall": 0.49019607843137253,
+              "specificity": 0.9806201550387597,
+              "confusion_matrix": {
+                "tn": 506,
+                "fp": 10,
+                "fn": 78,
+                "tp": 75
+              }
+            },
+            "observed_af": {
+              "n": 536,
+              "positive": 81,
+              "prevalence": 0.15111940298507462,
+              "roc_auc": 0.9248405915072582,
+              "average_precision": 0.7569899374639024,
+              "f1": 0.4778761061946903,
+              "precision": 0.84375,
+              "recall": 0.3333333333333333,
+              "specificity": 0.989010989010989,
+              "confusion_matrix": {
+                "tn": 450,
+                "fp": 5,
+                "fn": 54,
+                "tp": 27
+              }
+            },
+            "rare_observed_af": {
+              "n": 450,
+              "positive": 81,
+              "prevalence": 0.18,
+              "roc_auc": 0.9215095854662251,
+              "average_precision": 0.7730497644757351,
+              "f1": 0.4778761061946903,
+              "precision": 0.84375,
+              "recall": 0.3333333333333333,
+              "specificity": 0.986449864498645,
+              "confusion_matrix": {
+                "tn": 364,
+                "fp": 5,
+                "fn": 54,
+                "tp": 27
+              }
+            }
+          },
+          "local_model_file": "gene_grouped__biology_plus_af__random_forest.joblib"
+        },
+        {
+          "algorithm": "xgboost",
+          "feature_set": "biology_plus_af",
+          "parameters": {
+            "n_estimators": 200,
+            "max_depth": 3,
+            "learning_rate": 0.05
+          },
+          "balanced_training_weights": true,
+          "threshold": 0.8573886156082153,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.954962642697311,
+            "average_precision": 0.8662766218126883,
+            "f1": 0.8143322475570033,
+            "precision": 0.8116883116883117,
+            "recall": 0.8169934640522876,
+            "specificity": 0.9439071566731141,
+            "confusion_matrix": {
+              "tn": 488,
+              "fp": 29,
+              "fn": 28,
+              "tp": 125
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.9369838374626337,
+              "average_precision": 0.8394243647309044,
+              "f1": 0.6497890295358649,
+              "precision": 0.9166666666666666,
+              "recall": 0.5032679738562091,
+              "specificity": 0.9864341085271318,
+              "confusion_matrix": {
+                "tn": 509,
+                "fp": 7,
+                "fn": 76,
+                "tp": 77
+              }
+            },
+            "observed_af": {
+              "n": 536,
+              "positive": 81,
+              "prevalence": 0.15111940298507462,
+              "roc_auc": 0.9396282729616062,
+              "average_precision": 0.7785331494776676,
+              "f1": 0.4485981308411215,
+              "precision": 0.9230769230769231,
+              "recall": 0.2962962962962963,
+              "specificity": 0.9956043956043956,
+              "confusion_matrix": {
+                "tn": 453,
+                "fp": 2,
+                "fn": 57,
+                "tp": 24
+              }
+            },
+            "rare_observed_af": {
+              "n": 450,
+              "positive": 81,
+              "prevalence": 0.18,
+              "roc_auc": 0.9256248118036736,
+              "average_precision": 0.7785577727417273,
+              "f1": 0.4485981308411215,
+              "precision": 0.9230769230769231,
+              "recall": 0.2962962962962963,
+              "specificity": 0.994579945799458,
+              "confusion_matrix": {
+                "tn": 367,
+                "fp": 2,
+                "fn": 57,
+                "tp": 24
+              }
+            }
+          },
+          "local_model_file": "gene_grouped__biology_plus_af__xgboost.joblib"
+        },
+        {
+          "algorithm": "lightgbm",
+          "feature_set": "biology_plus_af",
+          "parameters": {
+            "n_estimators": 200,
+            "num_leaves": 15,
+            "min_child_samples": 25,
+            "learning_rate": 0.05
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.6550904412772917,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.953022085687918,
+            "average_precision": 0.857827704326168,
+            "f1": 0.7908496732026143,
+            "precision": 0.7908496732026143,
+            "recall": 0.7908496732026143,
+            "specificity": 0.9381044487427466,
+            "confusion_matrix": {
+              "tn": 485,
+              "fp": 32,
+              "fn": 32,
+              "tp": 121
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.9353878502305314,
+              "average_precision": 0.8364825094338724,
+              "f1": 0.6854838709677419,
+              "precision": 0.8947368421052632,
+              "recall": 0.5555555555555556,
+              "specificity": 0.9806201550387597,
+              "confusion_matrix": {
+                "tn": 506,
+                "fp": 10,
+                "fn": 68,
+                "tp": 85
+              }
+            },
+            "observed_af": {
+              "n": 536,
+              "positive": 81,
+              "prevalence": 0.15111940298507462,
+              "roc_auc": 0.9361552028218694,
+              "average_precision": 0.7700267508999165,
+              "f1": 0.5344827586206896,
+              "precision": 0.8857142857142857,
+              "recall": 0.38271604938271603,
+              "specificity": 0.9912087912087912,
+              "confusion_matrix": {
+                "tn": 451,
+                "fp": 4,
+                "fn": 50,
+                "tp": 31
+              }
+            },
+            "rare_observed_af": {
+              "n": 450,
+              "positive": 81,
+              "prevalence": 0.18,
+              "roc_auc": 0.9214092140921409,
+              "average_precision": 0.7700680671496279,
+              "f1": 0.5344827586206896,
+              "precision": 0.8857142857142857,
+              "recall": 0.38271604938271603,
+              "specificity": 0.989159891598916,
+              "confusion_matrix": {
+                "tn": 365,
+                "fp": 4,
+                "fn": 50,
+                "tp": 31
+              }
+            }
+          },
+          "local_model_file": "gene_grouped__biology_plus_af__lightgbm.joblib"
+        },
+        {
+          "algorithm": "random_forest",
+          "feature_set": "biology_plus_af_and_missingness",
+          "parameters": {
+            "n_estimators": 250,
+            "max_depth": 7,
+            "min_samples_leaf": 4
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.6139462970423172,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.9486732152564443,
+            "average_precision": 0.8667716763759769,
+            "f1": 0.7929824561403509,
+            "precision": 0.8560606060606061,
+            "recall": 0.738562091503268,
+            "specificity": 0.9632495164410058,
+            "confusion_matrix": {
+              "tn": 498,
+              "fp": 19,
+              "fn": 40,
+              "tp": 113
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.9238739423417947,
+              "average_precision": 0.817201836291657,
+              "f1": 0.5739910313901345,
+              "precision": 0.9142857142857143,
+              "recall": 0.41830065359477125,
+              "specificity": 0.9883720930232558,
+              "confusion_matrix": {
+                "tn": 510,
+                "fp": 6,
+                "fn": 89,
+                "tp": 64
+              }
+            },
+            "observed_af": {
+              "n": 536,
+              "positive": 81,
+              "prevalence": 0.15111940298507462,
+              "roc_auc": 0.9144756478089812,
+              "average_precision": 0.7279147036253996,
+              "f1": 0.25806451612903225,
+              "precision": 1.0,
+              "recall": 0.14814814814814814,
+              "specificity": 1.0,
+              "confusion_matrix": {
+                "tn": 455,
+                "fp": 0,
+                "fn": 69,
+                "tp": 12
+              }
+            },
+            "rare_observed_af": {
+              "n": 450,
+              "positive": 81,
+              "prevalence": 0.18,
+              "roc_auc": 0.9152196460236207,
+              "average_precision": 0.7520821555301679,
+              "f1": 0.25806451612903225,
+              "precision": 1.0,
+              "recall": 0.14814814814814814,
+              "specificity": 1.0,
+              "confusion_matrix": {
+                "tn": 369,
+                "fp": 0,
+                "fn": 69,
+                "tp": 12
+              }
+            }
+          },
+          "local_model_file": "gene_grouped__biology_plus_af_and_missingness__random_forest.joblib"
+        },
+        {
+          "algorithm": "xgboost",
+          "feature_set": "biology_plus_af_and_missingness",
+          "parameters": {
+            "n_estimators": 200,
+            "max_depth": 3,
+            "learning_rate": 0.05
+          },
+          "balanced_training_weights": true,
+          "threshold": 0.8669606447219849,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.9551017054145966,
+            "average_precision": 0.8687009921615004,
+            "f1": 0.803921568627451,
+            "precision": 0.803921568627451,
+            "recall": 0.803921568627451,
+            "specificity": 0.941972920696325,
+            "confusion_matrix": {
+              "tn": 487,
+              "fp": 30,
+              "fn": 30,
+              "tp": 123
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.9409674722602219,
+              "average_precision": 0.8446530912964696,
+              "f1": 0.6497890295358649,
+              "precision": 0.9166666666666666,
+              "recall": 0.5032679738562091,
+              "specificity": 0.9864341085271318,
+              "confusion_matrix": {
+                "tn": 509,
+                "fp": 7,
+                "fn": 76,
+                "tp": 77
+              }
+            },
+            "observed_af": {
+              "n": 536,
+              "positive": 81,
+              "prevalence": 0.15111940298507462,
+              "roc_auc": 0.9464387464387465,
+              "average_precision": 0.7908459858485102,
+              "f1": 0.4485981308411215,
+              "precision": 0.9230769230769231,
+              "recall": 0.2962962962962963,
+              "specificity": 0.9956043956043956,
+              "confusion_matrix": {
+                "tn": 453,
+                "fp": 2,
+                "fn": 57,
+                "tp": 24
+              }
+            },
+            "rare_observed_af": {
+              "n": 450,
+              "positive": 81,
+              "prevalence": 0.18,
+              "roc_auc": 0.9339556358526548,
+              "average_precision": 0.7908459858485102,
+              "f1": 0.4485981308411215,
+              "precision": 0.9230769230769231,
+              "recall": 0.2962962962962963,
+              "specificity": 0.994579945799458,
+              "confusion_matrix": {
+                "tn": 367,
+                "fp": 2,
+                "fn": 57,
+                "tp": 24
+              }
+            }
+          },
+          "local_model_file": "gene_grouped__biology_plus_af_and_missingness__xgboost.joblib"
+        },
+        {
+          "algorithm": "lightgbm",
+          "feature_set": "biology_plus_af_and_missingness",
+          "parameters": {
+            "n_estimators": 200,
+            "num_leaves": 15,
+            "min_child_samples": 25,
+            "learning_rate": 0.05
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.7126831198879716,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.9551080264472003,
+            "average_precision": 0.8681663226646739,
+            "f1": 0.8013468013468014,
+            "precision": 0.8263888888888888,
+            "recall": 0.7777777777777778,
+            "specificity": 0.9516441005802708,
+            "confusion_matrix": {
+              "tn": 492,
+              "fp": 25,
+              "fn": 34,
+              "tp": 119
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.9368698383746263,
+              "average_precision": 0.839715232885889,
+              "f1": 0.6446280991735537,
+              "precision": 0.8764044943820225,
+              "recall": 0.5098039215686274,
+              "specificity": 0.9786821705426356,
+              "confusion_matrix": {
+                "tn": 505,
+                "fp": 11,
+                "fn": 75,
+                "tp": 78
+              }
+            },
+            "observed_af": {
+              "n": 536,
+              "positive": 81,
+              "prevalence": 0.15111940298507462,
+              "roc_auc": 0.9379460046126713,
+              "average_precision": 0.7827783828629487,
+              "f1": 0.4864864864864865,
+              "precision": 0.9,
+              "recall": 0.3333333333333333,
+              "specificity": 0.9934065934065934,
+              "confusion_matrix": {
+                "tn": 452,
+                "fp": 3,
+                "fn": 54,
+                "tp": 27
+              }
+            },
+            "rare_observed_af": {
+              "n": 450,
+              "positive": 81,
+              "prevalence": 0.18,
+              "roc_auc": 0.923650841446686,
+              "average_precision": 0.782838350292024,
+              "f1": 0.4864864864864865,
+              "precision": 0.9,
+              "recall": 0.3333333333333333,
+              "specificity": 0.991869918699187,
+              "confusion_matrix": {
+                "tn": 366,
+                "fp": 3,
+                "fn": 54,
+                "tp": 27
+              }
+            }
+          },
+          "local_model_file": "gene_grouped__biology_plus_af_and_missingness__lightgbm.joblib"
+        },
+        {
+          "algorithm": "random_forest",
+          "feature_set": "af_missingness_only",
+          "parameters": {
+            "n_estimators": 250,
+            "max_depth": 7,
+            "min_samples_leaf": 4
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.6155590810643801,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.8495025347340741,
+            "average_precision": 0.5908457921230869,
+            "f1": 0.7374631268436578,
+            "precision": 0.6720430107526881,
+            "recall": 0.8169934640522876,
+            "specificity": 0.8820116054158608,
+            "confusion_matrix": {
+              "tn": 456,
+              "fp": 61,
+              "fn": 28,
+              "tp": 125
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.6761855905152759,
+              "average_precision": 0.37583076657616077,
+              "f1": 0.5034965034965035,
+              "precision": 0.5413533834586466,
+              "recall": 0.47058823529411764,
+              "specificity": 0.8817829457364341,
+              "confusion_matrix": {
+                "tn": 455,
+                "fp": 61,
+                "fn": 81,
+                "tp": 72
+              }
+            },
+            "observed_af": {
+              "n": 536,
+              "positive": 81,
+              "prevalence": 0.15111940298507462,
+              "roc_auc": 0.5,
+              "average_precision": 0.15111940298507462,
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "confusion_matrix": {
+                "tn": 455,
+                "fp": 0,
+                "fn": 81,
+                "tp": 0
+              }
+            },
+            "rare_observed_af": {
+              "n": 450,
+              "positive": 81,
+              "prevalence": 0.18,
+              "roc_auc": 0.5,
+              "average_precision": 0.18,
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "confusion_matrix": {
+                "tn": 369,
+                "fp": 0,
+                "fn": 81,
+                "tp": 0
+              }
+            }
+          },
+          "local_model_file": "gene_grouped__af_missingness_only__random_forest.joblib"
+        },
+        {
+          "algorithm": "xgboost",
+          "feature_set": "af_missingness_only",
+          "parameters": {
+            "n_estimators": 200,
+            "max_depth": 3,
+            "learning_rate": 0.05
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.6160838603973389,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.8495025347340741,
+            "average_precision": 0.5908457921230869,
+            "f1": 0.7374631268436578,
+            "precision": 0.6720430107526881,
+            "recall": 0.8169934640522876,
+            "specificity": 0.8820116054158608,
+            "confusion_matrix": {
+              "tn": 456,
+              "fp": 61,
+              "fn": 28,
+              "tp": 125
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.6761855905152759,
+              "average_precision": 0.37583076657616077,
+              "f1": 0.5034965034965035,
+              "precision": 0.5413533834586466,
+              "recall": 0.47058823529411764,
+              "specificity": 0.8817829457364341,
+              "confusion_matrix": {
+                "tn": 455,
+                "fp": 61,
+                "fn": 81,
+                "tp": 72
+              }
+            },
+            "observed_af": {
+              "n": 536,
+              "positive": 81,
+              "prevalence": 0.15111940298507462,
+              "roc_auc": 0.5,
+              "average_precision": 0.15111940298507462,
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "confusion_matrix": {
+                "tn": 455,
+                "fp": 0,
+                "fn": 81,
+                "tp": 0
+              }
+            },
+            "rare_observed_af": {
+              "n": 450,
+              "positive": 81,
+              "prevalence": 0.18,
+              "roc_auc": 0.5,
+              "average_precision": 0.18,
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "confusion_matrix": {
+                "tn": 369,
+                "fp": 0,
+                "fn": 81,
+                "tp": 0
+              }
+            }
+          },
+          "local_model_file": "gene_grouped__af_missingness_only__xgboost.joblib"
+        },
+        {
+          "algorithm": "lightgbm",
+          "feature_set": "af_missingness_only",
+          "parameters": {
+            "n_estimators": 200,
+            "num_leaves": 15,
+            "min_child_samples": 25,
+            "learning_rate": 0.05
+          },
+          "balanced_training_weights": false,
+          "threshold": 0.6160855958159887,
+          "validation": {
+            "n": 670,
+            "positive": 153,
+            "prevalence": 0.22835820895522388,
+            "roc_auc": 0.8495025347340741,
+            "average_precision": 0.5908457921230869,
+            "f1": 0.7374631268436578,
+            "precision": 0.6720430107526881,
+            "recall": 0.8169934640522876,
+            "specificity": 0.8820116054158608,
+            "confusion_matrix": {
+              "tn": 456,
+              "fp": 61,
+              "fn": 28,
+              "tp": 125
+            }
+          },
+          "test": {
+            "all": {
+              "n": 669,
+              "positive": 153,
+              "prevalence": 0.22869955156950672,
+              "roc_auc": 0.6761855905152759,
+              "average_precision": 0.37583076657616077,
+              "f1": 0.5034965034965035,
+              "precision": 0.5413533834586466,
+              "recall": 0.47058823529411764,
+              "specificity": 0.8817829457364341,
+              "confusion_matrix": {
+                "tn": 455,
+                "fp": 61,
+                "fn": 81,
+                "tp": 72
+              }
+            },
+            "observed_af": {
+              "n": 536,
+              "positive": 81,
+              "prevalence": 0.15111940298507462,
+              "roc_auc": 0.5,
+              "average_precision": 0.15111940298507462,
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "confusion_matrix": {
+                "tn": 455,
+                "fp": 0,
+                "fn": 81,
+                "tp": 0
+              }
+            },
+            "rare_observed_af": {
+              "n": 450,
+              "positive": 81,
+              "prevalence": 0.18,
+              "roc_auc": 0.5,
+              "average_precision": 0.18,
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "confusion_matrix": {
+                "tn": 369,
+                "fp": 0,
+                "fn": 81,
+                "tp": 0
+              }
+            }
+          },
+          "local_model_file": "gene_grouped__af_missingness_only__lightgbm.joblib"
+        }
+      ]
+    }
+  }
+}
