@@ -23,3 +23,9 @@ Mevcut Python ortamı onarıldı. Ham ClinVar dosyaları, aday Parquet çıktıl
 dbNSFP v4.1a kromozom 22 verisinin tamamı bağımsız analiz edildi. dbNSFP ile ClinVar pilotu, NC_000022.11 dizisine ayrı ayrı doğrulandı. Sürüm sözlüğü, skor kökeni, kalite raporu, korelasyon ve çalıştırılmış Notebook kaydedildi. Sonraki ayrı aşama için kullanıcı değerlendirmesi bekleniyor.
 
 [Aşama 02 raporu](../reports/eda/dbnsfp/DBNSFP_ON_ANALIZ_RAPORU.md)
+
+## Aşama 03 · Bağımsız gnomAD ön analizi
+
+gnomAD v4.1.1 Exomes GRCh38 kromozom 22 VCF’sinin tamamı incelendi. Filtre durumları, alel türleri, anahtar tekrarları, AC/AN/AF kalitesi ve SNV referans uyumu belgelendi. Bir sonraki aşama ClinVar, dbNSFP ve gnomAD için eşleştirme ve transkript kurallarının belirlenmesidir.
+
+[Aşama 03 raporu](../reports/eda/gnomad/GNOMAD_ON_ANALIZ_RAPORU.md)
