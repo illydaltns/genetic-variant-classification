@@ -1,0 +1,2 @@
+total,invalid_chrom,invalid_pos,invalid_ref,invalid_alt,ref_equals_alt,non_acgt_ref,non_acgt_alt,missing_vcf,any_failure
+4292597,2,7,7,42,609,0,35,7,646

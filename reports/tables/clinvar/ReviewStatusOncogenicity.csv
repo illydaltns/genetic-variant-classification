@@ -1,0 +1,19 @@
+scope,category,n,pct
+GRCh38,-,4641492,99.93362148312816
+GRCh38,"criteria provided, single submitter",2283,0.04915412066766066
+GRCh38,no classification for the single variant,677,0.014576145287781983
+GRCh38,no assertion criteria provided,107,0.0023037629923082304
+GRCh38,"criteria provided, multiple submitters, no conflicts",13,0.00027989643831782243
+GRCh38,"criteria provided, conflicting classifications",3,6.459148576565133e-05
+GRCh38 SNV,-,4290462,99.95026320896184
+GRCh38 SNV,"criteria provided, single submitter",1573,0.03664448351429216
+GRCh38 SNV,no classification for the single variant,475,0.01106556240895663
+GRCh38 SNV,no assertion criteria provided,72,0.0016773063019892155
+GRCh38 SNV,"criteria provided, multiple submitters, no conflicts",13,0.0003028469711924972
+GRCh38 SNV,"criteria provided, conflicting classifications",2,4.659184172192265e-05
+Ham,-,9350279,99.93343669811821
+Ham,"criteria provided, single submitter",4568,0.04882163824598218
+Ham,no classification for the single variant,1387,0.014823908110152646
+Ham,no assertion criteria provided,241,0.0025757475519443316
+Ham,"criteria provided, multiple submitters, no conflicts",26,0.0002778814786329984
+Ham,"criteria provided, conflicting classifications",6,6.412649506915348e-05

@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="806.4pt" height="216pt" viewBox="0 0 806.4 216" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T17:33:07.137470</dc:date>
+    <dc:description>{"source": "NCBI ClinVar 2026-12", "figure": "12_class", "values": {"panel": {"categories": ["Benign", "Patojenik"], "series": {"n": [1345767, 198764]}}}}</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 216 
+L 806.4 216 
+L 806.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 54.586177 179.99976 
+L 803.39976 179.99976 
+L 803.39976 28.849548 
+L 54.586177 28.849548 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 54.586177 179.99976 
+L 54.586177 28.849548 
+" clip-path="url(#p1deacd74ca)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="54.586177" y="193.597416" transform="rotate(-0 54.586177 193.597416)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 181.045591 179.99976 
+L 181.045591 28.849548 
+" clip-path="url(#p1deacd74ca)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="181.045591" y="193.597416" transform="rotate(-0 181.045591 193.597416)">300.000</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 307.505004 179.99976 
+L 307.505004 28.849548 
+" clip-path="url(#p1deacd74ca)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="307.505004" y="193.597416" transform="rotate(-0 307.505004 193.597416)">600.000</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 433.964417 179.99976 
+L 433.964417 28.849548 
+" clip-path="url(#p1deacd74ca)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="433.964417" y="193.597416" transform="rotate(-0 433.964417 193.597416)">900.000</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 560.42383 179.99976 
+L 560.42383 28.849548 
+" clip-path="url(#p1deacd74ca)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="560.42383" y="193.597416" transform="rotate(-0 560.42383 193.597416)">1.200.000</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 686.883243 179.99976 
+L 686.883243 28.849548 
+" clip-path="url(#p1deacd74ca)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="686.883243" y="193.597416" transform="rotate(-0 686.883243 193.597416)">1.500.000</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="428.992969" y="210.597416" transform="rotate(-0 428.992969 210.597416)">Kayıt sayısı</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #182633" x="48.586177" y="66.71551" transform="rotate(-0 48.586177 66.71551)">Benign</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #182633" x="48.586177" y="149.732235" transform="rotate(-0 48.586177 149.732235)">Patojenik</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 54.586177 35.720012 
+L 621.869195 35.720012 
+L 621.869195 90.112571 
+L 54.586177 90.112571 
+z
+" clip-path="url(#p1deacd74ca)" style="fill: #225c85"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 54.586177 118.736737 
+L 138.37144 118.736737 
+L 138.37144 173.129296 
+L 54.586177 173.129296 
+z
+" clip-path="url(#p1deacd74ca)" style="fill: #ab451a"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 54.586177 179.99976 
+L 803.39976 179.99976 
+" style="fill: none; stroke: #9babba; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="625.869195" y="65.254182" transform="rotate(-0 625.869195 65.254182)">1.345.767 · %87,13</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="142.37144" y="148.270907" transform="rotate(-0 142.37144 148.270907)">198.764 · %12,87</text>
+   </g>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="20.16" y="18.765084" transform="rotate(-0 20.16 18.765084)">İkili sınıf dağılımı · benzersiz GRCh38 adayları</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1deacd74ca">
+   <rect x="54.586177" y="28.849548" width="748.813582" height="151.150212"/>
+  </clipPath>
+ </defs>
+</svg>

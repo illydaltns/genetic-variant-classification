@@ -1,0 +1,97 @@
+reason,original,normalized,n
+Belirsiz anlam,Uncertain significance,uncertain significance,2325189
+Diğer klinik etiket,drug response,drug response,1689
+Diğer klinik etiket,other,other,1472
+Diğer klinik etiket,no classification for the single variant,no classification for the single variant,447
+Diğer klinik etiket,association,association,289
+Diğer klinik etiket,risk factor,risk factor,280
+Diğer klinik etiket,Uncertain significance/Uncertain risk allele,uncertain significance/uncertain risk allele,135
+Diğer klinik etiket,no classifications from unflagged records,no classifications from unflagged records,108
+Diğer klinik etiket,Affects,affects,104
+Diğer klinik etiket,VUS-mid,vus-mid,73
+Diğer klinik etiket,Likely risk allele,likely risk allele,70
+Diğer klinik etiket,Pathogenic; other,pathogenic; other,60
+Diğer klinik etiket,VUS-high,vus-high,60
+Diğer klinik etiket,"Likely pathogenic, low penetrance","likely pathogenic, low penetrance",51
+Diğer klinik etiket,"Pathogenic, low penetrance","pathogenic, low penetrance",50
+Diğer klinik etiket,Pathogenic; drug response,pathogenic; drug response,39
+Diğer klinik etiket,Uncertain risk allele,uncertain risk allele,33
+Diğer klinik etiket,protective,protective,33
+Diğer klinik etiket,VUS-low,vus-low,27
+Diğer klinik etiket,Uncertain significance/VUS-high,uncertain significance/vus-high,23
+Diğer klinik etiket,Benign; risk factor,benign; risk factor,18
+Diğer klinik etiket,Likely pathogenic/Likely risk allele,likely pathogenic/likely risk allele,14
+Diğer klinik etiket,Uncertain significance/VUS-mid,uncertain significance/vus-mid,13
+Diğer klinik etiket,Likely pathogenic; drug response,likely pathogenic; drug response,12
+Diğer klinik etiket,Benign/Likely benign; other,benign/likely benign; other,11
+Diğer klinik etiket,Benign; other,benign; other,11
+Diğer klinik etiket,Uncertain significance; other,uncertain significance; other,10
+Diğer klinik etiket,confers sensitivity,confers sensitivity,10
+Diğer klinik etiket,Benign; association,benign; association,9
+Diğer klinik etiket,Likely benign; other,likely benign; other,9
+Diğer klinik etiket,Pathogenic; risk factor,pathogenic; risk factor,9
+Diğer klinik etiket,Uncertain significance/VUS-low,uncertain significance/vus-low,9
+Diğer klinik etiket,Pathogenic/Likely pathogenic; other,pathogenic/likely pathogenic; other,8
+Diğer klinik etiket,Uncertain significance; drug response,uncertain significance; drug response,7
+Diğer klinik etiket,"Likely pathogenic/Pathogenic, low penetrance","likely pathogenic/pathogenic, low penetrance",6
+Diğer klinik etiket,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance","pathogenic/likely pathogenic/pathogenic, low penetrance",6
+Diğer klinik etiket,Uncertain significance; association,uncertain significance; association,6
+Diğer klinik etiket,Likely pathogenic; association,likely pathogenic; association,5
+Diğer klinik etiket,Pathogenic/Likely pathogenic; risk factor,pathogenic/likely pathogenic; risk factor,5
+Diğer klinik etiket,Pathogenic/Likely risk allele,pathogenic/likely risk allele,5
+Diğer klinik etiket,Pathogenic; Affects,pathogenic; affects,5
+Diğer klinik etiket,Uncertain significance; risk factor,uncertain significance; risk factor,5
+Diğer klinik etiket,Benign; protective,benign; protective,4
+Diğer klinik etiket,Likely benign; drug response; other,likely benign; drug response; other,4
+Diğer klinik etiket,Pathogenic/Likely pathogenic/Likely risk allele,pathogenic/likely pathogenic/likely risk allele,4
+Diğer klinik etiket,Pathogenic; association,pathogenic; association,4
+Diğer klinik etiket,association not found,association not found,4
+Diğer klinik etiket,protective; risk factor,protective; risk factor,4
+Diğer klinik etiket,Benign/Likely benign; association,benign/likely benign; association,3
+Diğer klinik etiket,Benign/Likely benign; drug response,benign/likely benign; drug response,3
+Diğer klinik etiket,Benign; Affects,benign; affects,3
+Diğer klinik etiket,Likely benign; drug response,likely benign; drug response,3
+Diğer klinik etiket,"Pathogenic/Pathogenic, low penetrance","pathogenic/pathogenic, low penetrance",3
+Diğer klinik etiket,Benign; drug response,benign; drug response,2
+Diğer klinik etiket,Established risk allele,established risk allele,2
+Diğer klinik etiket,Likely benign; risk factor,likely benign; risk factor,2
+Diğer klinik etiket,"Likely pathogenic/Likely pathogenic, low penetrance","likely pathogenic/likely pathogenic, low penetrance",2
+Diğer klinik etiket,"Pathogenic/Likely pathogenic, low penetrance","pathogenic/likely pathogenic, low penetrance",2
+Diğer klinik etiket,Pathogenic/Likely pathogenic; drug response,pathogenic/likely pathogenic; drug response,2
+Diğer klinik etiket,Benign/Likely benign; drug response; other,benign/likely benign; drug response; other,1
+Diğer klinik etiket,Benign/Likely benign; other; risk factor,benign/likely benign; other; risk factor,1
+Diğer klinik etiket,Benign/Likely benign; risk factor,benign/likely benign; risk factor,1
+Diğer klinik etiket,Benign; Affects; association; other,benign; affects; association; other,1
+Diğer klinik etiket,Benign; confers sensitivity,benign; confers sensitivity,1
+Diğer klinik etiket,Established risk allele; association,established risk allele; association,1
+Diğer klinik etiket,Established risk allele; association; protective,established risk allele; association; protective,1
+Diğer klinik etiket,Likely benign; association,likely benign; association,1
+Diğer klinik etiket,Likely pathogenic; Affects,likely pathogenic; affects,1
+Diğer klinik etiket,Likely pathogenic; risk factor,likely pathogenic; risk factor,1
+Diğer klinik etiket,Pathogenic/Likely pathogenic/Established risk allele,pathogenic/likely pathogenic/established risk allele,1
+Diğer klinik etiket,"Pathogenic/Likely pathogenic/Likely pathogenic, low penetrance","pathogenic/likely pathogenic/likely pathogenic, low penetrance",1
+Diğer klinik etiket,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance/Established risk allele","pathogenic/likely pathogenic/pathogenic, low penetrance/established risk allele",1
+Diğer klinik etiket,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance/Established risk allele; risk factor","pathogenic/likely pathogenic/pathogenic, low penetrance/established risk allele; risk factor",1
+Diğer klinik etiket,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance; other","pathogenic/likely pathogenic/pathogenic, low penetrance; other",1
+Diğer klinik etiket,Pathogenic/Likely pathogenic; association,pathogenic/likely pathogenic; association,1
+Diğer klinik etiket,"Pathogenic/Pathogenic, low penetrance; other","pathogenic/pathogenic, low penetrance; other",1
+Diğer klinik etiket,"Pathogenic/Pathogenic, low penetrance; risk factor","pathogenic/pathogenic, low penetrance; risk factor",1
+Diğer klinik etiket,Pathogenic; confers sensitivity,pathogenic; confers sensitivity,1
+Diğer klinik etiket,Uncertain risk allele; risk factor,uncertain risk allele; risk factor,1
+Diğer klinik etiket,Uncertain significance; Affects,uncertain significance; affects,1
+Diğer klinik etiket,association; drug response; risk factor,association; drug response; risk factor,1
+Diğer klinik etiket,association; risk factor,association; risk factor,1
+Diğer klinik etiket,confers sensitivity; other,confers sensitivity; other,1
+Diğer klinik etiket,drug response; other,drug response; other,1
+Diğer klinik etiket,other; risk factor,other; risk factor,1
+Etiket yok / belirtilmemiş,-,-,235269
+Etiket yok / belirtilmemiş,not provided,not provided,4929
+Çelişkili sınıflandırma,Conflicting classifications of pathogenicity,conflicting classifications of pathogenicity,176674
+Çelişkili sınıflandırma,Conflicting classifications of pathogenicity; other,conflicting classifications of pathogenicity; other,18
+Çelişkili sınıflandırma,Conflicting classifications of pathogenicity; risk factor,conflicting classifications of pathogenicity; risk factor,14
+Çelişkili sınıflandırma,Conflicting classifications of pathogenicity; association,conflicting classifications of pathogenicity; association,5
+Çelişkili sınıflandırma,Conflicting classifications of pathogenicity; association; risk factor,conflicting classifications of pathogenicity; association; risk factor,2
+Çelişkili sınıflandırma,Conflicting classifications of pathogenicity; drug response,conflicting classifications of pathogenicity; drug response,2
+Çelişkili sınıflandırma,Conflicting classifications of pathogenicity; other; risk factor,conflicting classifications of pathogenicity; other; risk factor,2
+Çelişkili sınıflandırma,Conflicting classifications of pathogenicity; protective,conflicting classifications of pathogenicity; protective,2
+Çelişkili sınıflandırma,Conflicting classifications of pathogenicity; Affects,conflicting classifications of pathogenicity; affects,1

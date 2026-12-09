@@ -1,0 +1,27 @@
+{
+  "counts": [
+    9356507,
+    4644575,
+    4292597,
+    4291951,
+    1544531,
+    1544531,
+    33080
+  ],
+  "columns": 43,
+  "checks": {
+    "snv_parquet_rows_keys_scope_labels": true,
+    "chr22_parquet_rows_keys_scope_labels": true,
+    "flow_reconciles": true,
+    "source_unchanged": true,
+    "gzip_integrity": true,
+    "required_columns": true,
+    "distribution_totals": true,
+    "ncbi_published_md5_matches": true,
+    "figure_count_resolution_and_png_integrity": true,
+    "notebook_10_cells_no_errors": true,
+    "unit_tests_3_passed": true
+  },
+  "runtime_seconds": 285.39,
+  "peak_sampled_rss_bytes": 4565319680
+}

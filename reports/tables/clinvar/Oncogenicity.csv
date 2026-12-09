@@ -1,0 +1,28 @@
+scope,category,n,pct
+GRCh38,-,4641492,99.93362148312816
+GRCh38,Likely oncogenic,1300,0.027989643831782242
+GRCh38,no classification for the single variant,677,0.014576145287781983
+GRCh38,Uncertain significance,617,0.013284315572468956
+GRCh38,Oncogenic,472,0.010162393760462475
+GRCh38,Benign,6,0.00012918297153130266
+GRCh38,Likely benign,6,0.00012918297153130266
+GRCh38,Conflicting classifications of oncogenicity,3,6.459148576565133e-05
+GRCh38,Oncogenic/Likely oncogenic,2,4.3060990510434217e-05
+GRCh38 SNV,-,4290462,99.95026320896184
+GRCh38 SNV,Likely oncogenic,767,0.017867971300357336
+GRCh38 SNV,Uncertain significance,485,0.011298521617566242
+GRCh38 SNV,no classification for the single variant,475,0.01106556240895663
+GRCh38 SNV,Oncogenic,393,0.0091552968983578
+GRCh38 SNV,Benign,6,0.00013977552516576794
+GRCh38 SNV,Likely benign,5,0.00011647960430480663
+GRCh38 SNV,Conflicting classifications of oncogenicity,2,4.659184172192265e-05
+GRCh38 SNV,Oncogenic/Likely oncogenic,2,4.659184172192265e-05
+Ham,-,9350279,99.93343669811821
+Ham,Likely oncogenic,2613,0.027927088602616338
+Ham,no classification for the single variant,1387,0.014823908110152646
+Ham,Uncertain significance,1240,0.013252808980958385
+Ham,Oncogenic,954,0.010196112715995404
+Ham,Benign,12,0.00012825299013830696
+Ham,Likely benign,12,0.00012825299013830696
+Ham,Conflicting classifications of oncogenicity,6,6.412649506915348e-05
+Ham,Oncogenic/Likely oncogenic,4,4.275099671276898e-05

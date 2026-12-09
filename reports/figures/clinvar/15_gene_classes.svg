@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="806.4pt" height="216pt" viewBox="0 0 806.4 216" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T17:33:08.683990</dc:date>
+    <dc:description>{"source": "NCBI ClinVar 2026-12", "figure": "15_gene_classes", "values": {"panel": {"categories": ["Yalnız benign", "Yalnız patojenik", "İki sınıf"], "series": {"symbols": [12901, 197, 5546]}}}}</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 216 
+L 806.4 216 
+L 806.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 86.533053 179.998979 
+L 803.39976 179.998979 
+L 803.39976 26.241111 
+L 86.533053 26.241111 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 86.533053 179.998979 
+L 86.533053 26.241111 
+" clip-path="url(#p991ae6d494)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="86.533053" y="193.596635" transform="rotate(-0 86.533053 193.596635)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 212.821132 179.998979 
+L 212.821132 26.241111 
+" clip-path="url(#p991ae6d494)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="212.821132" y="193.596635" transform="rotate(-0 212.821132 193.596635)">3.000</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 339.109212 179.998979 
+L 339.109212 26.241111 
+" clip-path="url(#p991ae6d494)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="339.109212" y="193.596635" transform="rotate(-0 339.109212 193.596635)">6.000</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 465.397292 179.998979 
+L 465.397292 26.241111 
+" clip-path="url(#p991ae6d494)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="465.397292" y="193.596635" transform="rotate(-0 465.397292 193.596635)">9.000</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 591.685372 179.998979 
+L 591.685372 26.241111 
+" clip-path="url(#p991ae6d494)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="591.685372" y="193.596635" transform="rotate(-0 591.685372 193.596635)">12.000</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 717.973451 179.998979 
+L 717.973451 26.241111 
+" clip-path="url(#p991ae6d494)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="717.973451" y="193.596635" transform="rotate(-0 717.973451 193.596635)">15.000</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="444.966406" y="210.597416" transform="rotate(-0 444.966406 210.597416)">Gen sembolü sayısı</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #182633" x="80.533053" y="54.27544" transform="rotate(-0 80.533053 54.27544)">Yalnız benign</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #182633" x="80.533053" y="106.919263" transform="rotate(-0 80.533053 106.919263)">Yalnız patojenik</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15"/>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #182633" x="80.533053" y="159.563087" transform="rotate(-0 80.533053 159.563087)">Her iki sınıf</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 86.533053 33.230105 
+L 629.613892 33.230105 
+L 629.613892 67.722338 
+L 86.533053 67.722338 
+z
+" clip-path="url(#p991ae6d494)" style="fill: #225c85"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 86.533053 85.873928 
+L 94.82597 85.873928 
+L 94.82597 120.366161 
+L 86.533053 120.366161 
+z
+" clip-path="url(#p991ae6d494)" style="fill: #ab451a"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 86.533053 138.517752 
+L 319.997616 138.517752 
+L 319.997616 173.009985 
+L 86.533053 173.009985 
+z
+" clip-path="url(#p991ae6d494)" style="fill: #65758a"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 86.533053 179.998979 
+L 803.39976 179.998979 
+" style="fill: none; stroke: #9babba; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="633.613892" y="52.814112" transform="rotate(-0 633.613892 52.814112)">12.901 · %69,20</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="98.82597" y="105.457935" transform="rotate(-0 98.82597 105.457935)">197 · %1,06</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="323.997616" y="158.101759" transform="rotate(-0 323.997616 158.101759)">5.546 · %29,75</text>
+   </g>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="20.16" y="16.156646" transform="rotate(-0 20.16 16.156646)">Aday gen sembollerinin klinik sınıflara göre temsili</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p991ae6d494">
+   <rect x="86.533053" y="26.241111" width="716.866707" height="153.757868"/>
+  </clipPath>
+ </defs>
+</svg>

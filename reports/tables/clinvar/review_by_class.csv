@@ -1,0 +1,166 @@
+class,ClinicalSignificance,ReviewStatus,stars,n
+Kapsam dışı,Uncertain significance,"criteria provided, single submitter",1,1972621
+Benign,Likely benign,"criteria provided, single submitter",1,897096
+Kapsam dışı,Uncertain significance,"criteria provided, multiple submitters, no conflicts",2,319047
+Kapsam dışı,-,-,,235271
+Kapsam dışı,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",1,176399
+Benign,Likely benign,"criteria provided, multiple submitters, no conflicts",2,176341
+Benign,Benign,"criteria provided, multiple submitters, no conflicts",2,81180
+Benign,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",2,79436
+Benign,Benign,"criteria provided, single submitter",1,76380
+Patojenik,Likely pathogenic,"criteria provided, single submitter",1,64810
+Patojenik,Pathogenic,"criteria provided, single submitter",1,48599
+Patojenik,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,30165
+Kapsam dışı,Uncertain significance,no assertion criteria provided,0,29749
+Benign,Likely benign,no assertion criteria provided,0,24027
+Patojenik,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,19732
+Patojenik,Pathogenic,no assertion criteria provided,0,12023
+Patojenik,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,10800
+Benign,Benign,no assertion criteria provided,0,5915
+Patojenik,Likely pathogenic,no assertion criteria provided,0,5384
+Kapsam dışı,not provided,no classification provided,0,4939
+Patojenik,Pathogenic,reviewed by expert panel,3,4294
+Kapsam dışı,Uncertain significance,reviewed by expert panel,3,3794
+Benign,Likely benign,reviewed by expert panel,3,2823
+Benign,Benign,reviewed by expert panel,3,2622
+Patojenik,Likely pathogenic,reviewed by expert panel,3,2542
+Kapsam dışı,drug response,no assertion criteria provided,0,1580
+Kapsam dışı,other,no assertion criteria provided,0,1475
+Kapsam dışı,no classification for the single variant,no classification for the single variant,0,475
+Patojenik,Pathogenic/Likely pathogenic,no assertion criteria provided,0,403
+Benign,Benign/Likely benign,"criteria provided, single submitter",1,377
+Kapsam dışı,Conflicting classifications of pathogenicity,no assertion criteria provided,0,283
+Kapsam dışı,risk factor,no assertion criteria provided,0,282
+Kapsam dışı,association,no assertion criteria provided,0,282
+Kapsam dışı,Uncertain significance/Uncertain risk allele,"criteria provided, multiple submitters, no conflicts",2,135
+Kapsam dışı,no classifications from unflagged records,no classifications from unflagged records,0,108
+Kapsam dışı,Affects,no assertion criteria provided,0,102
+Benign,Benign/Likely benign,no assertion criteria provided,0,76
+Kapsam dışı,drug response,reviewed by expert panel,3,75
+Kapsam dışı,Pathogenic; other,no assertion criteria provided,0,60
+Kapsam dışı,VUS-mid,"criteria provided, single submitter",1,59
+Kapsam dışı,Likely risk allele,no assertion criteria provided,0,51
+Kapsam dışı,"Pathogenic, low penetrance","criteria provided, single submitter",1,50
+Kapsam dışı,VUS-high,"criteria provided, single submitter",1,49
+Kapsam dışı,"Likely pathogenic, low penetrance","criteria provided, single submitter",1,48
+Kapsam dışı,Pathogenic; drug response,reviewed by expert panel,3,38
+Kapsam dışı,protective,no assertion criteria provided,0,36
+Kapsam dışı,drug response,practice guideline,4,28
+Kapsam dışı,Uncertain significance/VUS-high,"criteria provided, multiple submitters, no conflicts",2,23
+Kapsam dışı,Uncertain risk allele,"criteria provided, single submitter",1,20
+Kapsam dışı,VUS-low,"criteria provided, single submitter",1,20
+Kapsam dışı,Likely risk allele,"criteria provided, single submitter",1,19
+Patojenik,Pathogenic,practice guideline,4,19
+Kapsam dışı,Conflicting classifications of pathogenicity; other,"criteria provided, conflicting classifications",1,18
+Kapsam dışı,Benign; risk factor,no assertion criteria provided,0,16
+Kapsam dışı,association,"criteria provided, single submitter",1,15
+Kapsam dışı,Likely pathogenic/Likely risk allele,"criteria provided, multiple submitters, no conflicts",2,14
+Patojenik,Pathogenic/Likely pathogenic,"criteria provided, single submitter",1,14
+Kapsam dışı,VUS-mid,no assertion criteria provided,0,14
+Kapsam dışı,Uncertain risk allele,no assertion criteria provided,0,13
+Kapsam dışı,Uncertain significance/VUS-mid,"criteria provided, multiple submitters, no conflicts",2,13
+Kapsam dışı,Conflicting classifications of pathogenicity; risk factor,"criteria provided, conflicting classifications",1,13
+Kapsam dışı,Benign/Likely benign; other,"criteria provided, multiple submitters, no conflicts",2,11
+Kapsam dışı,VUS-high,no assertion criteria provided,0,10
+Kapsam dışı,Likely pathogenic; drug response,reviewed by expert panel,3,10
+Kapsam dışı,drug response,"criteria provided, single submitter",1,10
+Kapsam dışı,Uncertain significance/VUS-low,"criteria provided, multiple submitters, no conflicts",2,9
+Kapsam dışı,Benign; other,"criteria provided, multiple submitters, no conflicts",2,9
+Kapsam dışı,Likely benign; other,"criteria provided, multiple submitters, no conflicts",2,9
+Kapsam dışı,Pathogenic; risk factor,no assertion criteria provided,0,9
+Kapsam dışı,risk factor,"criteria provided, single submitter",1,8
+Kapsam dışı,other,"criteria provided, single submitter",1,8
+Kapsam dışı,VUS-low,no assertion criteria provided,0,7
+Kapsam dışı,Benign; association,no assertion criteria provided,0,7
+Kapsam dışı,confers sensitivity,no assertion criteria provided,0,7
+Kapsam dışı,Pathogenic/Likely pathogenic; other,"criteria provided, multiple submitters, no conflicts",2,7
+Kapsam dışı,"Likely pathogenic/Pathogenic, low penetrance","criteria provided, multiple submitters, no conflicts",2,6
+Kapsam dışı,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance","criteria provided, multiple submitters, no conflicts",2,6
+Kapsam dışı,Uncertain significance; other,no assertion criteria provided,0,5
+Kapsam dışı,Uncertain significance; other,"criteria provided, multiple submitters, no conflicts",2,5
+Kapsam dışı,Pathogenic; Affects,no assertion criteria provided,0,5
+Kapsam dışı,Pathogenic/Likely pathogenic; risk factor,"criteria provided, multiple submitters, no conflicts",2,5
+Kapsam dışı,Uncertain significance; association,no assertion criteria provided,0,5
+Kapsam dışı,Conflicting classifications of pathogenicity; association,"criteria provided, conflicting classifications",1,5
+Kapsam dışı,Pathogenic; association,no assertion criteria provided,0,4
+Kapsam dışı,Benign; protective,no assertion criteria provided,0,4
+Kapsam dışı,protective; risk factor,no assertion criteria provided,0,4
+Kapsam dışı,Pathogenic/Likely risk allele,"criteria provided, multiple submitters, no conflicts",2,4
+Kapsam dışı,Pathogenic/Likely pathogenic/Likely risk allele,"criteria provided, multiple submitters, no conflicts",2,4
+Kapsam dışı,Likely benign; drug response; other,"criteria provided, multiple submitters, no conflicts",2,4
+Kapsam dışı,Uncertain significance; risk factor,no assertion criteria provided,0,4
+Patojenik,Pathogenic/Likely pathogenic,reviewed by expert panel,3,4
+Kapsam dışı,Likely pathogenic; association,no assertion criteria provided,0,4
+Kapsam dışı,"Likely pathogenic, low penetrance",no assertion criteria provided,0,3
+Kapsam dışı,Benign; Affects,no assertion criteria provided,0,3
+Kapsam dışı,Benign/Likely benign; drug response,"criteria provided, multiple submitters, no conflicts",2,3
+Kapsam dışı,Uncertain significance; drug response,reviewed by expert panel,3,3
+Kapsam dışı,Benign/Likely benign; association,"criteria provided, multiple submitters, no conflicts",2,3
+Kapsam dışı,Likely benign; drug response,no assertion criteria provided,0,3
+Kapsam dışı,"Pathogenic/Pathogenic, low penetrance","criteria provided, multiple submitters, no conflicts",2,3
+Kapsam dışı,confers sensitivity,"criteria provided, single submitter",1,3
+Kapsam dışı,association not found,no assertion criteria provided,0,2
+Kapsam dışı,Likely pathogenic; drug response,no assertion criteria provided,0,2
+Kapsam dışı,"Likely pathogenic/Likely pathogenic, low penetrance","criteria provided, multiple submitters, no conflicts",2,2
+Kapsam dışı,Uncertain significance; drug response,"criteria provided, multiple submitters, no conflicts",2,2
+Kapsam dışı,Conflicting classifications of pathogenicity; protective,no assertion criteria provided,0,2
+Kapsam dışı,association not found,"criteria provided, single submitter",1,2
+Kapsam dışı,Conflicting classifications of pathogenicity; association; risk factor,"criteria provided, conflicting classifications",1,2
+Kapsam dışı,"Pathogenic/Likely pathogenic, low penetrance","criteria provided, multiple submitters, no conflicts",2,2
+Kapsam dışı,Benign; association,"criteria provided, multiple submitters, no conflicts",2,2
+Kapsam dışı,Uncertain significance; drug response,no assertion criteria provided,0,2
+Kapsam dışı,Benign; other,no assertion criteria provided,0,2
+Kapsam dışı,Conflicting classifications of pathogenicity; other; risk factor,"criteria provided, conflicting classifications",1,2
+Benign,Benign/Likely benign,reviewed by expert panel,3,2
+Kapsam dışı,Benign; risk factor,"criteria provided, multiple submitters, no conflicts",2,2
+Kapsam dışı,Pathogenic/Likely pathogenic; drug response,reviewed by expert panel,3,2
+Kapsam dışı,Affects,"criteria provided, single submitter",1,2
+Kapsam dışı,Pathogenic; other,"criteria provided, multiple submitters, no conflicts",2,2
+Kapsam dışı,Benign/Likely benign; risk factor,"criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,Established risk allele; association,no assertion criteria provided,0,1
+Kapsam dışı,Uncertain significance; risk factor,"criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,"Pathogenic/Pathogenic, low penetrance; risk factor","criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,Benign; drug response,no assertion criteria provided,0,1
+Kapsam dışı,association; drug response; risk factor,no assertion criteria provided,0,1
+Kapsam dışı,drug response; risk factor,no assertion criteria provided,0,1
+Kapsam dışı,Pathogenic; risk factor,"criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,Benign/Likely benign; drug response; other,"criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,Conflicting classifications of pathogenicity; Affects,"criteria provided, conflicting classifications",1,1
+Kapsam dışı,Conflicting classifications of pathogenicity; drug response,"criteria provided, conflicting classifications",1,1
+Kapsam dışı,Likely benign; risk factor,no assertion criteria provided,0,1
+Kapsam dışı,Conflicting classifications of pathogenicity; drug response,reviewed by expert panel,3,1
+Kapsam dışı,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance/Established risk allele; risk factor","criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,Pathogenic/Likely pathogenic; other,no assertion criteria provided,0,1
+Kapsam dışı,Pathogenic/Likely risk allele,no assertion criteria provided,0,1
+Kapsam dışı,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance/Established risk allele","criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,not provided,reviewed by expert panel,3,1
+Kapsam dışı,Uncertain risk allele; risk factor,no assertion criteria provided,0,1
+Kapsam dışı,Benign; Affects; association; other,no assertion criteria provided,0,1
+Kapsam dışı,Uncertain significance; Affects,"criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,VUS-high,reviewed by expert panel,3,1
+Kapsam dışı,Established risk allele; association; protective,no assertion criteria provided,0,1
+Kapsam dışı,Pathogenic/Likely pathogenic/Established risk allele,"criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,confers sensitivity; other,no assertion criteria provided,0,1
+Kapsam dışı,Established risk allele,no assertion criteria provided,0,1
+Kapsam dışı,Likely benign; risk factor,"criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,Pathogenic/Likely pathogenic; association,"criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,Established risk allele,"criteria provided, single submitter",1,1
+Kapsam dışı,Benign; drug response,"criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,Likely pathogenic; Affects,no assertion criteria provided,0,1
+Kapsam dışı,Benign/Likely benign; other; risk factor,"criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,"Pathogenic/Likely pathogenic/Likely pathogenic, low penetrance","criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,protective,"criteria provided, single submitter",1,1
+Kapsam dışı,drug response; other,"criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,Uncertain significance; association,"criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,Likely pathogenic; association,"criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,Likely benign; association,"criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,Likely pathogenic; risk factor,no assertion criteria provided,0,1
+Kapsam dışı,other; risk factor,no assertion criteria provided,0,1
+Kapsam dışı,Conflicting classifications of pathogenicity; risk factor,no assertion criteria provided,0,1
+Kapsam dışı,Pathogenic; drug response,no assertion criteria provided,0,1
+Kapsam dışı,"Pathogenic/Pathogenic, low penetrance; other","criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,Pathogenic; confers sensitivity,no assertion criteria provided,0,1
+Kapsam dışı,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance; other","criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,Benign; confers sensitivity,"criteria provided, multiple submitters, no conflicts",2,1
+Kapsam dışı,association; risk factor,no assertion criteria provided,0,1
+Kapsam dışı,Conflicting classifications of pathogenicity,reviewed by expert panel,3,1

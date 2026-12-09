@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="806.4pt" height="320.4pt" viewBox="0 0 806.4 320.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T17:33:06.814361</dc:date>
+    <dc:description>{"source": "NCBI ClinVar 2026-12", "figure": "11_missing", "values": {"panel": {"categories": ["ReviewStatus", "ClinicalSignificance", "AlternateAlleleVCF", "PositionVCF", "ReferenceAlleleVCF", "GeneSymbol", "Chromosome", "Assembly", "AlleleID", "VariationID"], "series": {"pct": [5.23717878905023, 5.23717878905023, 1.1621537823890904, 1.1621537823890904, 1.1621537823890904, 0.106962993775348, 0.10237794937790352, 0.10237794937790352, 0.0, 0.0]}}}}</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 320.4 
+L 806.4 320.4 
+L 806.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 106.415865 284.398979 
+L 803.39976 284.398979 
+L 803.39976 28.849548 
+L 106.415865 28.849548 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 106.415865 284.398979 
+L 106.415865 28.849548 
+" clip-path="url(#p0cf5805d79)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="106.415865" y="297.996635" transform="rotate(-0 106.415865 297.996635)">%0,00</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 257.647508 284.398979 
+L 257.647508 28.849548 
+" clip-path="url(#p0cf5805d79)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="257.647508" y="297.996635" transform="rotate(-0 257.647508 297.996635)">%1,50</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 408.879151 284.398979 
+L 408.879151 28.849548 
+" clip-path="url(#p0cf5805d79)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="408.879151" y="297.996635" transform="rotate(-0 408.879151 297.996635)">%3,00</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 560.110794 284.398979 
+L 560.110794 28.849548 
+" clip-path="url(#p0cf5805d79)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="560.110794" y="297.996635" transform="rotate(-0 560.110794 297.996635)">%4,50</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 711.342437 284.398979 
+L 711.342437 28.849548 
+" clip-path="url(#p0cf5805d79)" style="fill: none; stroke: #dce4eb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="711.342437" y="297.996635" transform="rotate(-0 711.342437 297.996635)">%6,00</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #182633" x="454.907812" y="314.997416" transform="rotate(-0 454.907812 314.997416)">Eksik kayıt payı</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #182633" x="100.415865" y="52.147166" transform="rotate(-0 100.415865 52.147166)">ReviewStatus</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #182633" x="100.415865" y="76.20857" transform="rotate(-0 100.415865 76.20857)">ClinicalSignificance</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #182633" x="100.415865" y="100.269973" transform="rotate(-0 100.415865 100.269973)">AlternateAlleleVCF</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14"/>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #182633" x="100.415865" y="124.331377" transform="rotate(-0 100.415865 124.331377)">PositionVCF</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15"/>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #182633" x="100.415865" y="148.39278" transform="rotate(-0 100.415865 148.39278)">ReferenceAlleleVCF</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16"/>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #182633" x="100.415865" y="172.454184" transform="rotate(-0 100.415865 172.454184)">GeneSymbol</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_17"/>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #182633" x="100.415865" y="196.515588" transform="rotate(-0 100.415865 196.515588)">Chromosome</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_18"/>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #182633" x="100.415865" y="220.576991" transform="rotate(-0 100.415865 220.576991)">Assembly</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_19"/>
+     <g id="text_15">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #182633" x="100.415865" y="244.638395" transform="rotate(-0 100.415865 244.638395)">AlleleID</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_20"/>
+     <g id="text_16">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #182633" x="100.415865" y="268.699798" transform="rotate(-0 100.415865 268.699798)">VariationID</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 106.415865 40.465431 
+L 634.433967 40.465431 
+L 634.433967 56.230463 
+L 106.415865 56.230463 
+z
+" clip-path="url(#p0cf5805d79)" style="fill: #568797"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 106.415865 64.526835 
+L 634.433967 64.526835 
+L 634.433967 80.291867 
+L 106.415865 80.291867 
+z
+" clip-path="url(#p0cf5805d79)" style="fill: #568797"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 106.415865 88.588239 
+L 223.585482 88.588239 
+L 223.585482 104.35327 
+L 106.415865 104.35327 
+z
+" clip-path="url(#p0cf5805d79)" style="fill: #568797"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 106.415865 112.649642 
+L 223.585482 112.649642 
+L 223.585482 128.414674 
+L 106.415865 128.414674 
+z
+" clip-path="url(#p0cf5805d79)" style="fill: #568797"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 106.415865 136.711046 
+L 223.585482 136.711046 
+L 223.585482 152.476077 
+L 106.415865 152.476077 
+z
+" clip-path="url(#p0cf5805d79)" style="fill: #568797"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 106.415865 160.772449 
+L 117.199991 160.772449 
+L 117.199991 176.537481 
+L 106.415865 176.537481 
+z
+" clip-path="url(#p0cf5805d79)" style="fill: #568797"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 106.415865 184.833853 
+L 116.737722 184.833853 
+L 116.737722 200.598885 
+L 106.415865 200.598885 
+z
+" clip-path="url(#p0cf5805d79)" style="fill: #568797"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 106.415865 208.895257 
+L 116.737722 208.895257 
+L 116.737722 224.660288 
+L 106.415865 224.660288 
+z
+" clip-path="url(#p0cf5805d79)" style="fill: #568797"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 106.415865 232.95666 
+L 106.415865 232.95666 
+L 106.415865 248.721692 
+L 106.415865 248.721692 
+z
+" clip-path="url(#p0cf5805d79)" style="fill: #568797"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 106.415865 257.018064 
+L 106.415865 257.018064 
+L 106.415865 272.783096 
+L 106.415865 272.783096 
+z
+" clip-path="url(#p0cf5805d79)" style="fill: #568797"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 106.415865 284.398979 
+L 803.39976 284.398979 
+" style="fill: none; stroke: #9babba; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="638.433967" y="50.685838" transform="rotate(-0 638.433967 50.685838)">%5,24</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="638.433967" y="74.747241" transform="rotate(-0 638.433967 74.747241)">%5,24</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="227.585482" y="98.808645" transform="rotate(-0 227.585482 98.808645)">%1,16</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="227.585482" y="122.870049" transform="rotate(-0 227.585482 122.870049)">%1,16</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="227.585482" y="146.931452" transform="rotate(-0 227.585482 146.931452)">%1,16</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="121.199991" y="170.992856" transform="rotate(-0 121.199991 170.992856)">%0,11</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="120.737722" y="195.054259" transform="rotate(-0 120.737722 195.054259)">%0,10</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="120.737722" y="219.115663" transform="rotate(-0 120.737722 219.115663)">%0,10</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="110.415865" y="243.177067" transform="rotate(-0 110.415865 243.177067)">%0,00</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="110.415865" y="267.23847" transform="rotate(-0 110.415865 267.23847)">%0,00</text>
+   </g>
+  </g>
+  <g id="text_27">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182633" x="20.16" y="18.765084" transform="rotate(-0 20.16 18.765084)">Önemli alanlarda eksiklik · ham ClinVar</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0cf5805d79">
+   <rect x="106.415865" y="28.849548" width="696.983895" height="255.549431"/>
+  </clipPath>
+ </defs>
+</svg>

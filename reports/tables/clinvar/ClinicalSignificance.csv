@@ -1,0 +1,318 @@
+scope,category,n,pct
+GRCh38,Uncertain significance,2398625,51.64358418154514
+GRCh38,Likely benign,1145654,24.666498011120503
+GRCh38,-,244637,5.267155767750547
+GRCh38,Pathogenic,198103,4.265255701544275
+GRCh38,Benign,195895,4.2177163680207554
+GRCh38,Conflicting classifications of pathogenicity,184268,3.967381299688346
+GRCh38,Likely pathogenic,133417,2.872534085465301
+GRCh38,Benign/Likely benign,84710,1.8238482530694413
+GRCh38,Pathogenic/Likely pathogenic,45835,0.9868502500228762
+GRCh38,not provided,7071,0.15224213194964017
+GRCh38,drug response,1891,0.04071416652761555
+GRCh38,other,1519,0.03270482229267479
+GRCh38,no classification for the single variant,677,0.014576145287781983
+GRCh38,risk factor,351,0.007557203834581205
+GRCh38,association,333,0.007169654919987297
+GRCh38,no classifications from unflagged records,190,0.004090794098491251
+GRCh38,Uncertain significance/Uncertain risk allele,139,0.002992738840475178
+GRCh38,Affects,133,0.0028635558689438755
+GRCh38,conflicting data from submitters,132,0.0028420253736886583
+GRCh38,Likely risk allele,86,0.0018516225919486713
+GRCh38,"Pathogenic, low penetrance",80,0.0017224396204173686
+GRCh38,VUS-mid,78,0.0016793786299069344
+GRCh38,VUS-high,73,0.001571726153630849
+GRCh38,Pathogenic; other,68,0.0014640736773547634
+GRCh38,"Likely pathogenic, low penetrance",59,0.0012702992200578093
+GRCh38,Pathogenic; drug response,40,0.0008612198102086843
+GRCh38,protective,40,0.0008612198102086843
+GRCh38,Uncertain risk allele,36,0.0007750978291878159
+GRCh38,Uncertain significance/VUS-high,29,0.0006243843624012961
+GRCh38,VUS-low,29,0.0006243843624012961
+GRCh38,Pathogenic; risk factor,22,0.0004736708956147764
+GRCh38,Conflicting classifications of pathogenicity; other,19,0.00040907940984912503
+GRCh38,Benign; risk factor,18,0.00038754891459390797
+GRCh38,Likely pathogenic; drug response,17,0.00036601841933869085
+GRCh38,Conflicting classifications of pathogenicity; risk factor,16,0.00034448792408347373
+GRCh38,Likely pathogenic/Likely risk allele,15,0.0003229574288282566
+GRCh38,Uncertain significance/VUS-mid,14,0.0003014269335730395
+GRCh38,Benign; other,12,0.0002583659430626053
+GRCh38,Benign/Likely benign; other,11,0.0002368354478073882
+GRCh38,Likely benign; other,11,0.0002368354478073882
+GRCh38,Uncertain significance; other,11,0.0002368354478073882
+GRCh38,confers sensitivity,10,0.00021530495255217108
+GRCh38,Benign; association,9,0.00019377445729695398
+GRCh38,Uncertain significance/VUS-low,9,0.00019377445729695398
+GRCh38,"Likely pathogenic/Pathogenic, low penetrance",8,0.00017224396204173687
+GRCh38,Pathogenic/Likely pathogenic; other,8,0.00017224396204173687
+GRCh38,Pathogenic/Likely risk allele,8,0.00017224396204173687
+GRCh38,Pathogenic; Affects,8,0.00017224396204173687
+GRCh38,Uncertain significance; drug response,8,0.00017224396204173687
+GRCh38,Conflicting classifications of pathogenicity; association,7,0.00015071346678651975
+GRCh38,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance",7,0.00015071346678651975
+GRCh38,Uncertain significance; risk factor,7,0.00015071346678651975
+GRCh38,Uncertain significance; association,6,0.00012918297153130266
+GRCh38,Likely pathogenic; association,5,0.00010765247627608554
+GRCh38,Pathogenic/Likely pathogenic/Likely risk allele,5,0.00010765247627608554
+GRCh38,Pathogenic/Likely pathogenic; risk factor,5,0.00010765247627608554
+GRCh38,"Pathogenic/Pathogenic, low penetrance",5,0.00010765247627608554
+GRCh38,Benign; Affects,4,8.612198102086843e-05
+GRCh38,Benign; protective,4,8.612198102086843e-05
+GRCh38,Likely benign; drug response; other,4,8.612198102086843e-05
+GRCh38,"Likely pathogenic/Likely pathogenic, low penetrance",4,8.612198102086843e-05
+GRCh38,Likely pathogenic; risk factor,4,8.612198102086843e-05
+GRCh38,Pathogenic; association,4,8.612198102086843e-05
+GRCh38,association not found,4,8.612198102086843e-05
+GRCh38,protective; risk factor,4,8.612198102086843e-05
+GRCh38,Benign/Likely benign; association,3,6.459148576565133e-05
+GRCh38,Benign/Likely benign; drug response,3,6.459148576565133e-05
+GRCh38,Benign/Likely benign; drug response; other,3,6.459148576565133e-05
+GRCh38,Benign; drug response,3,6.459148576565133e-05
+GRCh38,Conflicting classifications of pathogenicity; drug response,3,6.459148576565133e-05
+GRCh38,Likely benign; drug response,3,6.459148576565133e-05
+GRCh38,"Pathogenic/Likely pathogenic, low penetrance",3,6.459148576565133e-05
+GRCh38,Conflicting classifications of pathogenicity; association; risk factor,2,4.3060990510434217e-05
+GRCh38,Conflicting classifications of pathogenicity; other; risk factor,2,4.3060990510434217e-05
+GRCh38,Conflicting classifications of pathogenicity; protective,2,4.3060990510434217e-05
+GRCh38,Established risk allele,2,4.3060990510434217e-05
+GRCh38,Likely benign; risk factor,2,4.3060990510434217e-05
+GRCh38,Pathogenic/Likely pathogenic; drug response,2,4.3060990510434217e-05
+GRCh38,Pathogenic; protective,2,4.3060990510434217e-05
+GRCh38,drug response; risk factor,2,4.3060990510434217e-05
+GRCh38,Benign/Likely benign; other; risk factor,1,2.1530495255217108e-05
+GRCh38,Benign/Likely benign; risk factor,1,2.1530495255217108e-05
+GRCh38,Benign; Affects; association; other,1,2.1530495255217108e-05
+GRCh38,Benign; confers sensitivity,1,2.1530495255217108e-05
+GRCh38,Conflicting classifications of pathogenicity; Affects,1,2.1530495255217108e-05
+GRCh38,Conflicting classifications of pathogenicity; drug response; other,1,2.1530495255217108e-05
+GRCh38,Established risk allele; association,1,2.1530495255217108e-05
+GRCh38,Established risk allele; association; protective,1,2.1530495255217108e-05
+GRCh38,Likely benign; association,1,2.1530495255217108e-05
+GRCh38,Likely pathogenic; Affects,1,2.1530495255217108e-05
+GRCh38,Pathogenic/Likely pathogenic/Established risk allele,1,2.1530495255217108e-05
+GRCh38,"Pathogenic/Likely pathogenic/Likely pathogenic, low penetrance",1,2.1530495255217108e-05
+GRCh38,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance/Established risk allele",1,2.1530495255217108e-05
+GRCh38,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance/Established risk allele; risk factor",1,2.1530495255217108e-05
+GRCh38,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance; other",1,2.1530495255217108e-05
+GRCh38,Pathogenic/Likely pathogenic; association,1,2.1530495255217108e-05
+GRCh38,"Pathogenic/Pathogenic, low penetrance; other",1,2.1530495255217108e-05
+GRCh38,"Pathogenic/Pathogenic, low penetrance; risk factor",1,2.1530495255217108e-05
+GRCh38,Pathogenic; confers sensitivity,1,2.1530495255217108e-05
+GRCh38,Uncertain risk allele; risk factor,1,2.1530495255217108e-05
+GRCh38,Uncertain significance; Affects,1,2.1530495255217108e-05
+GRCh38,Uncertain significance; Pathogenic/Likely pathogenic,1,2.1530495255217108e-05
+GRCh38,association; drug response; risk factor,1,2.1530495255217108e-05
+GRCh38,association; risk factor,1,2.1530495255217108e-05
+GRCh38,confers sensitivity; other,1,2.1530495255217108e-05
+GRCh38,drug response; other,1,2.1530495255217108e-05
+GRCh38,other; risk factor,1,2.1530495255217108e-05
+GRCh38 SNV,Uncertain significance,2325211,54.16793144103674
+GRCh38 SNV,Likely benign,1100287,25.632198876344553
+GRCh38 SNV,-,235271,5.480854596879232
+GRCh38 SNV,Conflicting classifications of pathogenicity,176683,4.11599318547723
+GRCh38 SNV,Benign,166097,3.8693825672430933
+GRCh38 SNV,Pathogenic,84667,1.9723957315350125
+GRCh38 SNV,Likely pathogenic,83536,1.9460480450412652
+GRCh38 SNV,Benign/Likely benign,79891,1.8611344135030612
+GRCh38 SNV,Pathogenic/Likely pathogenic,30586,0.7125290354533631
+GRCh38 SNV,not provided,4940,0.11508184905314894
+GRCh38 SNV,drug response,1693,0.039439994017607526
+GRCh38 SNV,other,1483,0.03454785063680565
+GRCh38 SNV,no classification for the single variant,475,0.01106556240895663
+GRCh38 SNV,association,297,0.006918888495705514
+GRCh38 SNV,risk factor,290,0.006755817049678784
+GRCh38 SNV,Uncertain significance/Uncertain risk allele,135,0.0031449493162297787
+GRCh38 SNV,no classifications from unflagged records,108,0.002515959452983823
+GRCh38 SNV,Affects,104,0.0024227757695399776
+GRCh38 SNV,VUS-mid,73,0.0017006022228501767
+GRCh38 SNV,Likely risk allele,70,0.0016307144602672927
+GRCh38 SNV,Pathogenic; other,62,0.0014443470933796021
+GRCh38 SNV,VUS-high,60,0.0013977552516576796
+GRCh38 SNV,"Likely pathogenic, low penetrance",51,0.0011880919639090275
+GRCh38 SNV,"Pathogenic, low penetrance",50,0.0011647960430480663
+GRCh38 SNV,Pathogenic; drug response,39,0.0009085409135774917
+GRCh38 SNV,protective,37,0.000861949071855569
+GRCh38 SNV,Uncertain risk allele,33,0.0007687653884117237
+GRCh38 SNV,VUS-low,27,0.0006289898632459558
+GRCh38 SNV,Uncertain significance/VUS-high,23,0.0005358061798021105
+GRCh38 SNV,Benign; risk factor,18,0.00041932657549730387
+GRCh38 SNV,Conflicting classifications of pathogenicity; other,18,0.00041932657549730387
+GRCh38 SNV,Conflicting classifications of pathogenicity; risk factor,14,0.0003261428920534585
+GRCh38 SNV,Likely pathogenic/Likely risk allele,14,0.0003261428920534585
+GRCh38 SNV,Uncertain significance/VUS-mid,13,0.0003028469711924972
+GRCh38 SNV,Likely pathogenic; drug response,12,0.0002795510503315359
+GRCh38 SNV,Benign/Likely benign; other,11,0.00025625512947057455
+GRCh38 SNV,Benign; other,11,0.00025625512947057455
+GRCh38 SNV,Pathogenic; risk factor,10,0.00023295920860961326
+GRCh38 SNV,Uncertain significance; other,10,0.00023295920860961326
+GRCh38 SNV,confers sensitivity,10,0.00023295920860961326
+GRCh38 SNV,Benign; association,9,0.00020966328774865193
+GRCh38 SNV,Likely benign; other,9,0.00020966328774865193
+GRCh38 SNV,Uncertain significance/VUS-low,9,0.00020966328774865193
+GRCh38 SNV,Pathogenic/Likely pathogenic; other,8,0.0001863673668876906
+GRCh38 SNV,Uncertain significance; drug response,7,0.00016307144602672926
+GRCh38 SNV,"Likely pathogenic/Pathogenic, low penetrance",6,0.00013977552516576794
+GRCh38 SNV,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance",6,0.00013977552516576794
+GRCh38 SNV,Uncertain significance; association,6,0.00013977552516576794
+GRCh38 SNV,Conflicting classifications of pathogenicity; association,5,0.00011647960430480663
+GRCh38 SNV,Likely pathogenic; association,5,0.00011647960430480663
+GRCh38 SNV,Pathogenic/Likely pathogenic; risk factor,5,0.00011647960430480663
+GRCh38 SNV,Pathogenic/Likely risk allele,5,0.00011647960430480663
+GRCh38 SNV,Pathogenic; Affects,5,0.00011647960430480663
+GRCh38 SNV,Uncertain significance; risk factor,5,0.00011647960430480663
+GRCh38 SNV,Benign; protective,4,9.31836834438453e-05
+GRCh38 SNV,Likely benign; drug response; other,4,9.31836834438453e-05
+GRCh38 SNV,Pathogenic/Likely pathogenic/Likely risk allele,4,9.31836834438453e-05
+GRCh38 SNV,Pathogenic; association,4,9.31836834438453e-05
+GRCh38 SNV,association not found,4,9.31836834438453e-05
+GRCh38 SNV,protective; risk factor,4,9.31836834438453e-05
+GRCh38 SNV,Benign/Likely benign; association,3,6.988776258288397e-05
+GRCh38 SNV,Benign/Likely benign; drug response,3,6.988776258288397e-05
+GRCh38 SNV,Benign; Affects,3,6.988776258288397e-05
+GRCh38 SNV,Likely benign; drug response,3,6.988776258288397e-05
+GRCh38 SNV,"Pathogenic/Pathogenic, low penetrance",3,6.988776258288397e-05
+GRCh38 SNV,Benign; drug response,2,4.659184172192265e-05
+GRCh38 SNV,Conflicting classifications of pathogenicity; association; risk factor,2,4.659184172192265e-05
+GRCh38 SNV,Conflicting classifications of pathogenicity; drug response,2,4.659184172192265e-05
+GRCh38 SNV,Conflicting classifications of pathogenicity; other; risk factor,2,4.659184172192265e-05
+GRCh38 SNV,Conflicting classifications of pathogenicity; protective,2,4.659184172192265e-05
+GRCh38 SNV,Established risk allele,2,4.659184172192265e-05
+GRCh38 SNV,Likely benign; risk factor,2,4.659184172192265e-05
+GRCh38 SNV,"Likely pathogenic/Likely pathogenic, low penetrance",2,4.659184172192265e-05
+GRCh38 SNV,"Pathogenic/Likely pathogenic, low penetrance",2,4.659184172192265e-05
+GRCh38 SNV,Pathogenic/Likely pathogenic; drug response,2,4.659184172192265e-05
+GRCh38 SNV,Benign/Likely benign; drug response; other,1,2.3295920860961326e-05
+GRCh38 SNV,Benign/Likely benign; other; risk factor,1,2.3295920860961326e-05
+GRCh38 SNV,Benign/Likely benign; risk factor,1,2.3295920860961326e-05
+GRCh38 SNV,Benign; Affects; association; other,1,2.3295920860961326e-05
+GRCh38 SNV,Benign; confers sensitivity,1,2.3295920860961326e-05
+GRCh38 SNV,Conflicting classifications of pathogenicity; Affects,1,2.3295920860961326e-05
+GRCh38 SNV,Established risk allele; association,1,2.3295920860961326e-05
+GRCh38 SNV,Established risk allele; association; protective,1,2.3295920860961326e-05
+GRCh38 SNV,Likely benign; association,1,2.3295920860961326e-05
+GRCh38 SNV,Likely pathogenic; Affects,1,2.3295920860961326e-05
+GRCh38 SNV,Likely pathogenic; risk factor,1,2.3295920860961326e-05
+GRCh38 SNV,Pathogenic/Likely pathogenic/Established risk allele,1,2.3295920860961326e-05
+GRCh38 SNV,"Pathogenic/Likely pathogenic/Likely pathogenic, low penetrance",1,2.3295920860961326e-05
+GRCh38 SNV,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance/Established risk allele",1,2.3295920860961326e-05
+GRCh38 SNV,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance/Established risk allele; risk factor",1,2.3295920860961326e-05
+GRCh38 SNV,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance; other",1,2.3295920860961326e-05
+GRCh38 SNV,Pathogenic/Likely pathogenic; association,1,2.3295920860961326e-05
+GRCh38 SNV,"Pathogenic/Pathogenic, low penetrance; other",1,2.3295920860961326e-05
+GRCh38 SNV,"Pathogenic/Pathogenic, low penetrance; risk factor",1,2.3295920860961326e-05
+GRCh38 SNV,Pathogenic; confers sensitivity,1,2.3295920860961326e-05
+GRCh38 SNV,Uncertain risk allele; risk factor,1,2.3295920860961326e-05
+GRCh38 SNV,Uncertain significance; Affects,1,2.3295920860961326e-05
+GRCh38 SNV,association; drug response; risk factor,1,2.3295920860961326e-05
+GRCh38 SNV,association; risk factor,1,2.3295920860961326e-05
+GRCh38 SNV,confers sensitivity; other,1,2.3295920860961326e-05
+GRCh38 SNV,drug response; other,1,2.3295920860961326e-05
+GRCh38 SNV,drug response; risk factor,1,2.3295920860961326e-05
+GRCh38 SNV,other; risk factor,1,2.3295920860961326e-05
+Ham,Uncertain significance,4832392,51.64739362670279
+Ham,Likely benign,2294741,24.525616236914054
+Ham,-,490017,5.23717878905023
+Ham,Pathogenic,417148,4.4583731941845395
+Ham,Benign,393827,4.209124195599918
+Ham,Conflicting classifications of pathogenicity,368577,3.9392585288505635
+Ham,Likely pathogenic,271074,2.897170920729285
+Ham,Benign/Likely benign,169500,1.8115734857035857
+Ham,Pathogenic/Likely pathogenic,91681,0.9798635324058433
+Ham,not provided,14567,0.15568844227872644
+Ham,drug response,3796,0.04057069588041777
+Ham,other,3055,0.03265107373937731
+Ham,no classification for the single variant,1387,0.014823908110152646
+Ham,risk factor,744,0.007951685388575032
+Ham,association,678,0.007246293942814343
+Ham,no classifications from unflagged records,465,0.004969803367859395
+Ham,conflicting data from submitters,312,0.003334577743595981
+Ham,Uncertain significance/Uncertain risk allele,278,0.0029711942715374444
+Ham,Affects,267,0.0028536290305773296
+Ham,Likely risk allele,172,0.0018382928586490664
+Ham,"Pathogenic, low penetrance",163,0.0017421031160453362
+Ham,VUS-mid,157,0.0016779766209761827
+Ham,VUS-high,146,0.001560411380016068
+Ham,Pathogenic; other,140,0.0014962848849469144
+Ham,"Likely pathogenic, low penetrance",117,0.001250466653848493
+Ham,protective,82,0.0008763954326117642
+Ham,Pathogenic; drug response,81,0.000865707683433572
+Ham,Uncertain risk allele,72,0.0007695179408298417
+Ham,Uncertain significance/VUS-high,58,0.0006198894523351503
+Ham,VUS-low,58,0.0006198894523351503
+Ham,Pathogenic; risk factor,45,0.0004809487130186511
+Ham,Conflicting classifications of pathogenicity; other,38,0.00040613446877130535
+Ham,Benign; risk factor,36,0.00038475897041492086
+Ham,Likely pathogenic; drug response,34,0.00036338347205853636
+Ham,Conflicting classifications of pathogenicity; risk factor,32,0.00034200797370215186
+Ham,Likely pathogenic/Likely risk allele,30,0.0003206324753457674
+Ham,Uncertain significance/VUS-mid,28,0.0002992569769893829
+Ham,Benign; other,24,0.0002565059802766139
+Ham,Benign/Likely benign; other,22,0.00023513048192022942
+Ham,Likely benign; other,22,0.00023513048192022942
+Ham,Uncertain significance; other,22,0.00023513048192022942
+Ham,confers sensitivity,20,0.00021375498356384493
+Ham,Benign; association,18,0.00019237948520746043
+Ham,Uncertain significance/VUS-low,18,0.00019237948520746043
+Ham,"Likely pathogenic/Pathogenic, low penetrance",16,0.00017100398685107593
+Ham,Pathogenic/Likely pathogenic; other,16,0.00017100398685107593
+Ham,Pathogenic/Likely risk allele,16,0.00017100398685107593
+Ham,Pathogenic; Affects,16,0.00017100398685107593
+Ham,Uncertain significance; drug response,16,0.00017100398685107593
+Ham,Conflicting classifications of pathogenicity; association,14,0.00014962848849469146
+Ham,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance",14,0.00014962848849469146
+Ham,Uncertain significance; risk factor,14,0.00014962848849469146
+Ham,Uncertain significance; association,12,0.00012825299013830696
+Ham,Likely pathogenic; association,10,0.00010687749178192246
+Ham,Pathogenic/Likely pathogenic/Likely risk allele,10,0.00010687749178192246
+Ham,Pathogenic/Likely pathogenic; risk factor,10,0.00010687749178192246
+Ham,"Pathogenic/Pathogenic, low penetrance",10,0.00010687749178192246
+Ham,Benign; Affects,8,8.550199342553796e-05
+Ham,Benign; protective,8,8.550199342553796e-05
+Ham,Likely benign; drug response; other,8,8.550199342553796e-05
+Ham,"Likely pathogenic/Likely pathogenic, low penetrance",8,8.550199342553796e-05
+Ham,Likely pathogenic; risk factor,8,8.550199342553796e-05
+Ham,Pathogenic; association,8,8.550199342553796e-05
+Ham,association not found,8,8.550199342553796e-05
+Ham,protective; risk factor,8,8.550199342553796e-05
+Ham,Benign/Likely benign; association,6,6.412649506915348e-05
+Ham,Benign/Likely benign; drug response,6,6.412649506915348e-05
+Ham,Benign/Likely benign; drug response; other,6,6.412649506915348e-05
+Ham,Benign; drug response,6,6.412649506915348e-05
+Ham,Conflicting classifications of pathogenicity; drug response,6,6.412649506915348e-05
+Ham,Likely benign; drug response,6,6.412649506915348e-05
+Ham,"Pathogenic/Likely pathogenic, low penetrance",6,6.412649506915348e-05
+Ham,Conflicting classifications of pathogenicity; association; risk factor,4,4.275099671276898e-05
+Ham,Conflicting classifications of pathogenicity; other; risk factor,4,4.275099671276898e-05
+Ham,Conflicting classifications of pathogenicity; protective,4,4.275099671276898e-05
+Ham,Established risk allele,4,4.275099671276898e-05
+Ham,Likely benign; risk factor,4,4.275099671276898e-05
+Ham,Pathogenic/Likely pathogenic; drug response,4,4.275099671276898e-05
+Ham,Pathogenic; protective,4,4.275099671276898e-05
+Ham,drug response; risk factor,4,4.275099671276898e-05
+Ham,Benign/Likely benign; other; risk factor,2,2.137549835638449e-05
+Ham,Benign/Likely benign; risk factor,2,2.137549835638449e-05
+Ham,Benign; Affects; association; other,2,2.137549835638449e-05
+Ham,Benign; confers sensitivity,2,2.137549835638449e-05
+Ham,Conflicting classifications of pathogenicity; Affects,2,2.137549835638449e-05
+Ham,Conflicting classifications of pathogenicity; drug response; other,2,2.137549835638449e-05
+Ham,Established risk allele; association,2,2.137549835638449e-05
+Ham,Established risk allele; association; protective,2,2.137549835638449e-05
+Ham,Likely benign; association,2,2.137549835638449e-05
+Ham,Likely pathogenic; Affects,2,2.137549835638449e-05
+Ham,Pathogenic/Likely pathogenic/Established risk allele,2,2.137549835638449e-05
+Ham,"Pathogenic/Likely pathogenic/Likely pathogenic, low penetrance",2,2.137549835638449e-05
+Ham,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance/Established risk allele",2,2.137549835638449e-05
+Ham,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance/Established risk allele; risk factor",2,2.137549835638449e-05
+Ham,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance; other",2,2.137549835638449e-05
+Ham,Pathogenic/Likely pathogenic; association,2,2.137549835638449e-05
+Ham,"Pathogenic/Pathogenic, low penetrance; other",2,2.137549835638449e-05
+Ham,"Pathogenic/Pathogenic, low penetrance; risk factor",2,2.137549835638449e-05
+Ham,Pathogenic; confers sensitivity,2,2.137549835638449e-05
+Ham,Uncertain risk allele; risk factor,2,2.137549835638449e-05
+Ham,Uncertain significance; Affects,2,2.137549835638449e-05
+Ham,Uncertain significance; Pathogenic/Likely pathogenic,2,2.137549835638449e-05
+Ham,association; drug response; risk factor,2,2.137549835638449e-05
+Ham,association; risk factor,2,2.137549835638449e-05
+Ham,confers sensitivity; other,2,2.137549835638449e-05
+Ham,drug response; other,2,2.137549835638449e-05
+Ham,other; risk factor,2,2.137549835638449e-05

@@ -1,0 +1,23 @@
+{
+  "baseline_artifacts": {
+    "csv": 34,
+    "png": 14,
+    "svg": 14
+  },
+  "flow": [
+    9356507,
+    4644575,
+    4292597,
+    4291951,
+    1544531,
+    1544531,
+    33080
+  ],
+  "excluded_by_reason": {
+    "Belirsiz anlam": 2325189,
+    "Diğer klinik etiket": 5313,
+    "Etiket yok / belirtilmemiş": 240198,
+    "Çelişkili sınıflandırma": 176720
+  },
+  "checked_genes": 18644
+}

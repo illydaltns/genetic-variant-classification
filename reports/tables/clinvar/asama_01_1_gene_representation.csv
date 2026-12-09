@@ -1,0 +1,4 @@
+category,symbols,symbols_one_candidate,symbols_at_least_10_candidates,variant_gene_pairs
+Yalnız benign,12901,2501,3048,144466
+Yalnız patojenik,197,149,0,288
+İki sınıf,5546,0,4880,1406429

@@ -1,0 +1,104 @@
+original,normalized,label,n
+Uncertain significance,uncertain significance,,2325211
+Likely benign,likely benign,0,1100287
+-,-,,235271
+Conflicting classifications of pathogenicity,conflicting classifications of pathogenicity,,176683
+Benign,benign,0,166097
+Pathogenic,pathogenic,1,84667
+Likely pathogenic,likely pathogenic,1,83536
+Benign/Likely benign,benign/likely benign,0,79891
+Pathogenic/Likely pathogenic,pathogenic/likely pathogenic,1,30586
+not provided,not provided,,4940
+drug response,drug response,,1693
+other,other,,1483
+no classification for the single variant,no classification for the single variant,,475
+association,association,,297
+risk factor,risk factor,,290
+Uncertain significance/Uncertain risk allele,uncertain significance/uncertain risk allele,,135
+no classifications from unflagged records,no classifications from unflagged records,,108
+Affects,affects,,104
+VUS-mid,vus-mid,,73
+Likely risk allele,likely risk allele,,70
+Pathogenic; other,pathogenic; other,,62
+VUS-high,vus-high,,60
+"Likely pathogenic, low penetrance","likely pathogenic, low penetrance",,51
+"Pathogenic, low penetrance","pathogenic, low penetrance",,50
+Pathogenic; drug response,pathogenic; drug response,,39
+protective,protective,,37
+Uncertain risk allele,uncertain risk allele,,33
+VUS-low,vus-low,,27
+Uncertain significance/VUS-high,uncertain significance/vus-high,,23
+Benign; risk factor,benign; risk factor,,18
+Conflicting classifications of pathogenicity; other,conflicting classifications of pathogenicity; other,,18
+Conflicting classifications of pathogenicity; risk factor,conflicting classifications of pathogenicity; risk factor,,14
+Likely pathogenic/Likely risk allele,likely pathogenic/likely risk allele,,14
+Uncertain significance/VUS-mid,uncertain significance/vus-mid,,13
+Likely pathogenic; drug response,likely pathogenic; drug response,,12
+Benign; other,benign; other,,11
+Benign/Likely benign; other,benign/likely benign; other,,11
+Uncertain significance; other,uncertain significance; other,,10
+confers sensitivity,confers sensitivity,,10
+Pathogenic; risk factor,pathogenic; risk factor,,10
+Uncertain significance/VUS-low,uncertain significance/vus-low,,9
+Likely benign; other,likely benign; other,,9
+Benign; association,benign; association,,9
+Pathogenic/Likely pathogenic; other,pathogenic/likely pathogenic; other,,8
+Uncertain significance; drug response,uncertain significance; drug response,,7
+"Pathogenic/Likely pathogenic/Pathogenic, low penetrance","pathogenic/likely pathogenic/pathogenic, low penetrance",,6
+"Likely pathogenic/Pathogenic, low penetrance","likely pathogenic/pathogenic, low penetrance",,6
+Uncertain significance; association,uncertain significance; association,,6
+Pathogenic/Likely pathogenic; risk factor,pathogenic/likely pathogenic; risk factor,,5
+Pathogenic/Likely risk allele,pathogenic/likely risk allele,,5
+Conflicting classifications of pathogenicity; association,conflicting classifications of pathogenicity; association,,5
+Pathogenic; Affects,pathogenic; affects,,5
+Likely pathogenic; association,likely pathogenic; association,,5
+Uncertain significance; risk factor,uncertain significance; risk factor,,5
+Pathogenic/Likely pathogenic/Likely risk allele,pathogenic/likely pathogenic/likely risk allele,,4
+Pathogenic; association,pathogenic; association,,4
+protective; risk factor,protective; risk factor,,4
+Likely benign; drug response; other,likely benign; drug response; other,,4
+association not found,association not found,,4
+Benign; protective,benign; protective,,4
+Benign/Likely benign; drug response,benign/likely benign; drug response,,3
+"Pathogenic/Pathogenic, low penetrance","pathogenic/pathogenic, low penetrance",,3
+Likely benign; drug response,likely benign; drug response,,3
+Benign/Likely benign; association,benign/likely benign; association,,3
+Benign; Affects,benign; affects,,3
+Conflicting classifications of pathogenicity; protective,conflicting classifications of pathogenicity; protective,,2
+"Pathogenic/Likely pathogenic, low penetrance","pathogenic/likely pathogenic, low penetrance",,2
+Conflicting classifications of pathogenicity; other; risk factor,conflicting classifications of pathogenicity; other; risk factor,,2
+Pathogenic/Likely pathogenic; drug response,pathogenic/likely pathogenic; drug response,,2
+Established risk allele,established risk allele,,2
+Conflicting classifications of pathogenicity; drug response,conflicting classifications of pathogenicity; drug response,,2
+Conflicting classifications of pathogenicity; association; risk factor,conflicting classifications of pathogenicity; association; risk factor,,2
+Benign; drug response,benign; drug response,,2
+"Likely pathogenic/Likely pathogenic, low penetrance","likely pathogenic/likely pathogenic, low penetrance",,2
+Likely benign; risk factor,likely benign; risk factor,,2
+Conflicting classifications of pathogenicity; Affects,conflicting classifications of pathogenicity; affects,,1
+"Pathogenic/Likely pathogenic/Pathogenic, low penetrance/Established risk allele","pathogenic/likely pathogenic/pathogenic, low penetrance/established risk allele",,1
+Benign; Affects; association; other,benign; affects; association; other,,1
+Uncertain significance; Affects,uncertain significance; affects,,1
+confers sensitivity; other,confers sensitivity; other,,1
+Uncertain risk allele; risk factor,uncertain risk allele; risk factor,,1
+association; drug response; risk factor,association; drug response; risk factor,,1
+Established risk allele; association; protective,established risk allele; association; protective,,1
+Pathogenic/Likely pathogenic/Established risk allele,pathogenic/likely pathogenic/established risk allele,,1
+"Pathogenic/Pathogenic, low penetrance; risk factor","pathogenic/pathogenic, low penetrance; risk factor",,1
+Likely pathogenic; risk factor,likely pathogenic; risk factor,,1
+other; risk factor,other; risk factor,,1
+Established risk allele; association,established risk allele; association,,1
+association; risk factor,association; risk factor,,1
+Likely pathogenic; Affects,likely pathogenic; affects,,1
+Pathogenic; confers sensitivity,pathogenic; confers sensitivity,,1
+Likely benign; association,likely benign; association,,1
+Benign/Likely benign; risk factor,benign/likely benign; risk factor,,1
+Benign/Likely benign; drug response; other,benign/likely benign; drug response; other,,1
+Pathogenic/Likely pathogenic; association,pathogenic/likely pathogenic; association,,1
+Benign/Likely benign; other; risk factor,benign/likely benign; other; risk factor,,1
+"Pathogenic/Likely pathogenic/Likely pathogenic, low penetrance","pathogenic/likely pathogenic/likely pathogenic, low penetrance",,1
+drug response; risk factor,drug response; risk factor,,1
+drug response; other,drug response; other,,1
+"Pathogenic/Likely pathogenic/Pathogenic, low penetrance/Established risk allele; risk factor","pathogenic/likely pathogenic/pathogenic, low penetrance/established risk allele; risk factor",,1
+"Pathogenic/Pathogenic, low penetrance; other","pathogenic/pathogenic, low penetrance; other",,1
+"Pathogenic/Likely pathogenic/Pathogenic, low penetrance; other","pathogenic/likely pathogenic/pathogenic, low penetrance; other",,1
+Benign; confers sensitivity,benign; confers sensitivity,,1

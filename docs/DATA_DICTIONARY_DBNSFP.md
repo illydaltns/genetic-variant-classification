@@ -1,0 +1,385 @@
+# dbNSFP 4.1a veri sözlüğü
+
+Kromozom 22 dosyasındaki tüm sütunlar. Sütun numarası sürüm README’sine başvuru sağlar.
+Ham alanlar metin olarak saklanır. Skor ayırıcıları ve ANNOVAR, snpEff ve VEP hizalaması ayrı değerlendirilir.
+A temel biyolojik özellikler, B popülasyon, C hazır tahmin, D kimlik ve denetim alanlarıdır.
+[Resmi 4.1a README](https://zenodo.org/records/4323592/files/dbNSFP4.1a.readme.txt)
+
+## Grup A
+
+- **aaref** — Referans amino asit Metin / kategorik. Eksik %2.697. README alanı 5.0.
+- **aaalt** — Alternatif amino asit Metin / kategorik. Eksik %2.697. README alanı 6.0.
+- **aapos** — Proteindeki amino asit konumu. -1 splice-site belirteci. Sayısal liste. Eksik %0.000. README alanı 12.0.
+- **cds_strand** — cds_strand · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %0.000. README alanı 29.0.
+- **refcodon** — refcodon · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %2.697. README alanı 30.0.
+- **codonpos** — codonpos · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal liste. Eksik %2.697. README alanı 31.0.
+- **codon_degeneracy** — codon_degeneracy · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal liste. Eksik %2.697. README alanı 32.0.
+- **Ancestral_allele** — Ancestral_allele · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / kategorik. Eksik %3.530. README alanı 33.0.
+- **GERP++_NR** — GERP++_NR · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.442. README alanı 151.0.
+- **GERP++_RS** — GERP++_RS · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.442. README alanı 152.0.
+- **GERP++_RS_rankscore** — GERP++_RS_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.442. README alanı 153.0.
+- **phyloP100way_vertebrate** — phyloP100way_vertebrate · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.004. README alanı 154.0.
+- **phyloP100way_vertebrate_rankscore** — phyloP100way_vertebrate_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.004. README alanı 155.0.
+- **phyloP30way_mammalian** — phyloP30way_mammalian · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.004. README alanı 156.0.
+- **phyloP30way_mammalian_rankscore** — phyloP30way_mammalian_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.004. README alanı 157.0.
+- **phyloP17way_primate** — phyloP17way_primate · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.004. README alanı 158.0.
+- **phyloP17way_primate_rankscore** — phyloP17way_primate_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.004. README alanı 159.0.
+- **phastCons100way_vertebrate** — phastCons100way_vertebrate · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.004. README alanı 160.0.
+- **phastCons100way_vertebrate_rankscore** — phastCons100way_vertebrate_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.004. README alanı 161.0.
+- **phastCons30way_mammalian** — phastCons30way_mammalian · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.004. README alanı 162.0.
+- **phastCons30way_mammalian_rankscore** — phastCons30way_mammalian_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.004. README alanı 163.0.
+- **phastCons17way_primate** — phastCons17way_primate · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.004. README alanı 164.0.
+- **phastCons17way_primate_rankscore** — phastCons17way_primate_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.004. README alanı 165.0.
+- **SiPhy_29way_pi** — SiPhy_29way_pi · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal liste. Eksik %1.076. README alanı 166.0.
+- **SiPhy_29way_logOdds** — SiPhy_29way_logOdds · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %1.076. README alanı 167.0.
+- **SiPhy_29way_logOdds_rankscore** — SiPhy_29way_logOdds_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %1.076. README alanı 168.0.
+- **bStatistic** — bStatistic · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %1.277. README alanı 169.0.
+- **bStatistic_converted_rankscore** — bStatistic_converted_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %1.277. README alanı 170.0.
+- **Interpro_domain** — Interpro_domain · evrimsel veya biyolojik anotasyon. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %68.902. README alanı 364.0.
+
+## Grup B
+
+- **1000Gp3_AC** — 1000Gp3_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.154. README alanı 171.0.
+- **1000Gp3_AF** — 1000Gp3_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.154. README alanı 172.0.
+- **1000Gp3_AFR_AC** — 1000Gp3_AFR_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.154. README alanı 173.0.
+- **1000Gp3_AFR_AF** — 1000Gp3_AFR_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.154. README alanı 174.0.
+- **1000Gp3_EUR_AC** — 1000Gp3_EUR_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.154. README alanı 175.0.
+- **1000Gp3_EUR_AF** — 1000Gp3_EUR_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.154. README alanı 176.0.
+- **1000Gp3_AMR_AC** — 1000Gp3_AMR_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.154. README alanı 177.0.
+- **1000Gp3_AMR_AF** — 1000Gp3_AMR_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.154. README alanı 178.0.
+- **1000Gp3_EAS_AC** — 1000Gp3_EAS_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.154. README alanı 179.0.
+- **1000Gp3_EAS_AF** — 1000Gp3_EAS_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.154. README alanı 180.0.
+- **1000Gp3_SAS_AC** — 1000Gp3_SAS_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.154. README alanı 181.0.
+- **1000Gp3_SAS_AF** — 1000Gp3_SAS_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.154. README alanı 182.0.
+- **UK10K_AC** — UK10K_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.628. README alanı 187.0.
+- **UK10K_AF** — UK10K_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.628. README alanı 188.0.
+- **ESP6500_AA_AC** — ESP6500_AA_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.040. README alanı 189.0.
+- **ESP6500_AA_AF** — ESP6500_AA_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.040. README alanı 190.0.
+- **ESP6500_EA_AC** — ESP6500_EA_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.040. README alanı 191.0.
+- **ESP6500_EA_AF** — ESP6500_EA_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %99.040. README alanı 192.0.
+- **ExAC_AC** — ExAC_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.052. README alanı 193.0.
+- **ExAC_AF** — ExAC_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.052. README alanı 194.0.
+- **ExAC_Adj_AC** — ExAC_Adj_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.052. README alanı 195.0.
+- **ExAC_Adj_AF** — ExAC_Adj_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.052. README alanı 196.0.
+- **ExAC_AFR_AC** — ExAC_AFR_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.052. README alanı 197.0.
+- **ExAC_AFR_AF** — ExAC_AFR_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.052. README alanı 198.0.
+- **ExAC_AMR_AC** — ExAC_AMR_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.052. README alanı 199.0.
+- **ExAC_AMR_AF** — ExAC_AMR_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.052. README alanı 200.0.
+- **ExAC_EAS_AC** — ExAC_EAS_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.052. README alanı 201.0.
+- **ExAC_EAS_AF** — ExAC_EAS_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.052. README alanı 202.0.
+- **ExAC_FIN_AC** — ExAC_FIN_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.052. README alanı 203.0.
+- **ExAC_FIN_AF** — ExAC_FIN_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.052. README alanı 204.0.
+- **ExAC_NFE_AC** — ExAC_NFE_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.052. README alanı 205.0.
+- **ExAC_NFE_AF** — ExAC_NFE_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.052. README alanı 206.0.
+- **ExAC_SAS_AC** — ExAC_SAS_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.052. README alanı 207.0.
+- **ExAC_SAS_AF** — ExAC_SAS_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.052. README alanı 208.0.
+- **ExAC_nonTCGA_AC** — ExAC_nonTCGA_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.469. README alanı 209.0.
+- **ExAC_nonTCGA_AF** — ExAC_nonTCGA_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.469. README alanı 210.0.
+- **ExAC_nonTCGA_Adj_AC** — ExAC_nonTCGA_Adj_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.469. README alanı 211.0.
+- **ExAC_nonTCGA_Adj_AF** — ExAC_nonTCGA_Adj_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.469. README alanı 212.0.
+- **ExAC_nonTCGA_AFR_AC** — ExAC_nonTCGA_AFR_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.469. README alanı 213.0.
+- **ExAC_nonTCGA_AFR_AF** — ExAC_nonTCGA_AFR_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.469. README alanı 214.0.
+- **ExAC_nonTCGA_AMR_AC** — ExAC_nonTCGA_AMR_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.469. README alanı 215.0.
+- **ExAC_nonTCGA_AMR_AF** — ExAC_nonTCGA_AMR_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.469. README alanı 216.0.
+- **ExAC_nonTCGA_EAS_AC** — ExAC_nonTCGA_EAS_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.469. README alanı 217.0.
+- **ExAC_nonTCGA_EAS_AF** — ExAC_nonTCGA_EAS_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.469. README alanı 218.0.
+- **ExAC_nonTCGA_FIN_AC** — ExAC_nonTCGA_FIN_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.469. README alanı 219.0.
+- **ExAC_nonTCGA_FIN_AF** — ExAC_nonTCGA_FIN_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.469. README alanı 220.0.
+- **ExAC_nonTCGA_NFE_AC** — ExAC_nonTCGA_NFE_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.469. README alanı 221.0.
+- **ExAC_nonTCGA_NFE_AF** — ExAC_nonTCGA_NFE_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.469. README alanı 222.0.
+- **ExAC_nonTCGA_SAS_AC** — ExAC_nonTCGA_SAS_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.469. README alanı 223.0.
+- **ExAC_nonTCGA_SAS_AF** — ExAC_nonTCGA_SAS_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.469. README alanı 224.0.
+- **ExAC_nonpsych_AC** — ExAC_nonpsych_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.546. README alanı 225.0.
+- **ExAC_nonpsych_AF** — ExAC_nonpsych_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.546. README alanı 226.0.
+- **ExAC_nonpsych_Adj_AC** — ExAC_nonpsych_Adj_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.546. README alanı 227.0.
+- **ExAC_nonpsych_Adj_AF** — ExAC_nonpsych_Adj_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.546. README alanı 228.0.
+- **ExAC_nonpsych_AFR_AC** — ExAC_nonpsych_AFR_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.546. README alanı 229.0.
+- **ExAC_nonpsych_AFR_AF** — ExAC_nonpsych_AFR_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.546. README alanı 230.0.
+- **ExAC_nonpsych_AMR_AC** — ExAC_nonpsych_AMR_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.546. README alanı 231.0.
+- **ExAC_nonpsych_AMR_AF** — ExAC_nonpsych_AMR_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.546. README alanı 232.0.
+- **ExAC_nonpsych_EAS_AC** — ExAC_nonpsych_EAS_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.546. README alanı 233.0.
+- **ExAC_nonpsych_EAS_AF** — ExAC_nonpsych_EAS_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.546. README alanı 234.0.
+- **ExAC_nonpsych_FIN_AC** — ExAC_nonpsych_FIN_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.546. README alanı 235.0.
+- **ExAC_nonpsych_FIN_AF** — ExAC_nonpsych_FIN_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.546. README alanı 236.0.
+- **ExAC_nonpsych_NFE_AC** — ExAC_nonpsych_NFE_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.546. README alanı 237.0.
+- **ExAC_nonpsych_NFE_AF** — ExAC_nonpsych_NFE_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.546. README alanı 238.0.
+- **ExAC_nonpsych_SAS_AC** — ExAC_nonpsych_SAS_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.546. README alanı 239.0.
+- **ExAC_nonpsych_SAS_AF** — ExAC_nonpsych_SAS_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %95.546. README alanı 240.0.
+- **gnomAD_exomes_flag** — gnomAD_exomes_flag · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Metin / liste. Eksik %98.921. README alanı 241.0.
+- **gnomAD_exomes_AC** — gnomAD_exomes_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 242.0.
+- **gnomAD_exomes_AN** — gnomAD_exomes_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 243.0.
+- **gnomAD_exomes_AF** — gnomAD_exomes_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 244.0.
+- **gnomAD_exomes_nhomalt** — gnomAD_exomes_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 245.0.
+- **gnomAD_exomes_AFR_AC** — gnomAD_exomes_AFR_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 246.0.
+- **gnomAD_exomes_AFR_AN** — gnomAD_exomes_AFR_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 247.0.
+- **gnomAD_exomes_AFR_AF** — gnomAD_exomes_AFR_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 248.0.
+- **gnomAD_exomes_AFR_nhomalt** — gnomAD_exomes_AFR_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 249.0.
+- **gnomAD_exomes_AMR_AC** — gnomAD_exomes_AMR_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 250.0.
+- **gnomAD_exomes_AMR_AN** — gnomAD_exomes_AMR_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 251.0.
+- **gnomAD_exomes_AMR_AF** — gnomAD_exomes_AMR_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 252.0.
+- **gnomAD_exomes_AMR_nhomalt** — gnomAD_exomes_AMR_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 253.0.
+- **gnomAD_exomes_ASJ_AC** — gnomAD_exomes_ASJ_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 254.0.
+- **gnomAD_exomes_ASJ_AN** — gnomAD_exomes_ASJ_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 255.0.
+- **gnomAD_exomes_ASJ_AF** — gnomAD_exomes_ASJ_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 256.0.
+- **gnomAD_exomes_ASJ_nhomalt** — gnomAD_exomes_ASJ_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 257.0.
+- **gnomAD_exomes_EAS_AC** — gnomAD_exomes_EAS_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 258.0.
+- **gnomAD_exomes_EAS_AN** — gnomAD_exomes_EAS_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 259.0.
+- **gnomAD_exomes_EAS_AF** — gnomAD_exomes_EAS_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 260.0.
+- **gnomAD_exomes_EAS_nhomalt** — gnomAD_exomes_EAS_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 261.0.
+- **gnomAD_exomes_FIN_AC** — gnomAD_exomes_FIN_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 262.0.
+- **gnomAD_exomes_FIN_AN** — gnomAD_exomes_FIN_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 263.0.
+- **gnomAD_exomes_FIN_AF** — gnomAD_exomes_FIN_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 264.0.
+- **gnomAD_exomes_FIN_nhomalt** — gnomAD_exomes_FIN_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 265.0.
+- **gnomAD_exomes_NFE_AC** — gnomAD_exomes_NFE_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 266.0.
+- **gnomAD_exomes_NFE_AN** — gnomAD_exomes_NFE_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 267.0.
+- **gnomAD_exomes_NFE_AF** — gnomAD_exomes_NFE_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 268.0.
+- **gnomAD_exomes_NFE_nhomalt** — gnomAD_exomes_NFE_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 269.0.
+- **gnomAD_exomes_SAS_AC** — gnomAD_exomes_SAS_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 270.0.
+- **gnomAD_exomes_SAS_AN** — gnomAD_exomes_SAS_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 271.0.
+- **gnomAD_exomes_SAS_AF** — gnomAD_exomes_SAS_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 272.0.
+- **gnomAD_exomes_SAS_nhomalt** — gnomAD_exomes_SAS_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 273.0.
+- **gnomAD_exomes_POPMAX_AC** — gnomAD_exomes_POPMAX_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 274.0.
+- **gnomAD_exomes_POPMAX_AN** — gnomAD_exomes_POPMAX_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 275.0.
+- **gnomAD_exomes_POPMAX_AF** — gnomAD_exomes_POPMAX_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 276.0.
+- **gnomAD_exomes_POPMAX_nhomalt** — gnomAD_exomes_POPMAX_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 277.0.
+- **gnomAD_exomes_controls_AC** — gnomAD_exomes_controls_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 278.0.
+- **gnomAD_exomes_controls_AN** — gnomAD_exomes_controls_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 279.0.
+- **gnomAD_exomes_controls_AF** — gnomAD_exomes_controls_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 280.0.
+- **gnomAD_exomes_controls_nhomalt** — gnomAD_exomes_controls_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 281.0.
+- **gnomAD_exomes_controls_AFR_AC** — gnomAD_exomes_controls_AFR_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 282.0.
+- **gnomAD_exomes_controls_AFR_AN** — gnomAD_exomes_controls_AFR_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 283.0.
+- **gnomAD_exomes_controls_AFR_AF** — gnomAD_exomes_controls_AFR_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 284.0.
+- **gnomAD_exomes_controls_AFR_nhomalt** — gnomAD_exomes_controls_AFR_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 285.0.
+- **gnomAD_exomes_controls_AMR_AC** — gnomAD_exomes_controls_AMR_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 286.0.
+- **gnomAD_exomes_controls_AMR_AN** — gnomAD_exomes_controls_AMR_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 287.0.
+- **gnomAD_exomes_controls_AMR_AF** — gnomAD_exomes_controls_AMR_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 288.0.
+- **gnomAD_exomes_controls_AMR_nhomalt** — gnomAD_exomes_controls_AMR_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 289.0.
+- **gnomAD_exomes_controls_ASJ_AC** — gnomAD_exomes_controls_ASJ_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 290.0.
+- **gnomAD_exomes_controls_ASJ_AN** — gnomAD_exomes_controls_ASJ_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 291.0.
+- **gnomAD_exomes_controls_ASJ_AF** — gnomAD_exomes_controls_ASJ_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 292.0.
+- **gnomAD_exomes_controls_ASJ_nhomalt** — gnomAD_exomes_controls_ASJ_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 293.0.
+- **gnomAD_exomes_controls_EAS_AC** — gnomAD_exomes_controls_EAS_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 294.0.
+- **gnomAD_exomes_controls_EAS_AN** — gnomAD_exomes_controls_EAS_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 295.0.
+- **gnomAD_exomes_controls_EAS_AF** — gnomAD_exomes_controls_EAS_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 296.0.
+- **gnomAD_exomes_controls_EAS_nhomalt** — gnomAD_exomes_controls_EAS_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 297.0.
+- **gnomAD_exomes_controls_FIN_AC** — gnomAD_exomes_controls_FIN_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 298.0.
+- **gnomAD_exomes_controls_FIN_AN** — gnomAD_exomes_controls_FIN_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 299.0.
+- **gnomAD_exomes_controls_FIN_AF** — gnomAD_exomes_controls_FIN_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 300.0.
+- **gnomAD_exomes_controls_FIN_nhomalt** — gnomAD_exomes_controls_FIN_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 301.0.
+- **gnomAD_exomes_controls_NFE_AC** — gnomAD_exomes_controls_NFE_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 302.0.
+- **gnomAD_exomes_controls_NFE_AN** — gnomAD_exomes_controls_NFE_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 303.0.
+- **gnomAD_exomes_controls_NFE_AF** — gnomAD_exomes_controls_NFE_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 304.0.
+- **gnomAD_exomes_controls_NFE_nhomalt** — gnomAD_exomes_controls_NFE_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 305.0.
+- **gnomAD_exomes_controls_SAS_AC** — gnomAD_exomes_controls_SAS_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 306.0.
+- **gnomAD_exomes_controls_SAS_AN** — gnomAD_exomes_controls_SAS_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 307.0.
+- **gnomAD_exomes_controls_SAS_AF** — gnomAD_exomes_controls_SAS_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 308.0.
+- **gnomAD_exomes_controls_SAS_nhomalt** — gnomAD_exomes_controls_SAS_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 309.0.
+- **gnomAD_exomes_controls_POPMAX_AC** — gnomAD_exomes_controls_POPMAX_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 310.0.
+- **gnomAD_exomes_controls_POPMAX_AN** — gnomAD_exomes_controls_POPMAX_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 311.0.
+- **gnomAD_exomes_controls_POPMAX_AF** — gnomAD_exomes_controls_POPMAX_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 312.0.
+- **gnomAD_exomes_controls_POPMAX_nhomalt** — gnomAD_exomes_controls_POPMAX_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %92.735. README alanı 313.0.
+- **gnomAD_genomes_flag** — gnomAD_genomes_flag · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Metin / kategorik. Eksik %99.974. README alanı 314.0.
+- **gnomAD_genomes_AC** — gnomAD_genomes_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 315.0.
+- **gnomAD_genomes_AN** — gnomAD_genomes_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 316.0.
+- **gnomAD_genomes_AF** — gnomAD_genomes_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 317.0.
+- **gnomAD_genomes_nhomalt** — gnomAD_genomes_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 318.0.
+- **gnomAD_genomes_AFR_AC** — gnomAD_genomes_AFR_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 319.0.
+- **gnomAD_genomes_AFR_AN** — gnomAD_genomes_AFR_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 320.0.
+- **gnomAD_genomes_AFR_AF** — gnomAD_genomes_AFR_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 321.0.
+- **gnomAD_genomes_AFR_nhomalt** — gnomAD_genomes_AFR_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 322.0.
+- **gnomAD_genomes_AMR_AC** — gnomAD_genomes_AMR_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 323.0.
+- **gnomAD_genomes_AMR_AN** — gnomAD_genomes_AMR_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 324.0.
+- **gnomAD_genomes_AMR_AF** — gnomAD_genomes_AMR_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 325.0.
+- **gnomAD_genomes_AMR_nhomalt** — gnomAD_genomes_AMR_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 326.0.
+- **gnomAD_genomes_ASJ_AC** — gnomAD_genomes_ASJ_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 327.0.
+- **gnomAD_genomes_ASJ_AN** — gnomAD_genomes_ASJ_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 328.0.
+- **gnomAD_genomes_ASJ_AF** — gnomAD_genomes_ASJ_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 329.0.
+- **gnomAD_genomes_ASJ_nhomalt** — gnomAD_genomes_ASJ_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 330.0.
+- **gnomAD_genomes_EAS_AC** — gnomAD_genomes_EAS_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 331.0.
+- **gnomAD_genomes_EAS_AN** — gnomAD_genomes_EAS_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 332.0.
+- **gnomAD_genomes_EAS_AF** — gnomAD_genomes_EAS_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 333.0.
+- **gnomAD_genomes_EAS_nhomalt** — gnomAD_genomes_EAS_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 334.0.
+- **gnomAD_genomes_FIN_AC** — gnomAD_genomes_FIN_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 335.0.
+- **gnomAD_genomes_FIN_AN** — gnomAD_genomes_FIN_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 336.0.
+- **gnomAD_genomes_FIN_AF** — gnomAD_genomes_FIN_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 337.0.
+- **gnomAD_genomes_FIN_nhomalt** — gnomAD_genomes_FIN_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 338.0.
+- **gnomAD_genomes_NFE_AC** — gnomAD_genomes_NFE_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 339.0.
+- **gnomAD_genomes_NFE_AN** — gnomAD_genomes_NFE_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 340.0.
+- **gnomAD_genomes_NFE_AF** — gnomAD_genomes_NFE_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 341.0.
+- **gnomAD_genomes_NFE_nhomalt** — gnomAD_genomes_NFE_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 342.0.
+- **gnomAD_genomes_AMI_AC** — gnomAD_genomes_AMI_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 343.0.
+- **gnomAD_genomes_AMI_AN** — gnomAD_genomes_AMI_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 344.0.
+- **gnomAD_genomes_AMI_AF** — gnomAD_genomes_AMI_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 345.0.
+- **gnomAD_genomes_AMI_nhomalt** — gnomAD_genomes_AMI_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 346.0.
+- **gnomAD_genomes_SAS_AC** — gnomAD_genomes_SAS_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 347.0.
+- **gnomAD_genomes_SAS_AN** — gnomAD_genomes_SAS_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 348.0.
+- **gnomAD_genomes_SAS_AF** — gnomAD_genomes_SAS_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 349.0.
+- **gnomAD_genomes_SAS_nhomalt** — gnomAD_genomes_SAS_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 350.0.
+- **gnomAD_genomes_POPMAX_AC** — gnomAD_genomes_POPMAX_AC · alternatif alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 351.0.
+- **gnomAD_genomes_POPMAX_AN** — gnomAD_genomes_POPMAX_AN · toplam genotiplenmiş alel sayısı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 352.0.
+- **gnomAD_genomes_POPMAX_AF** — gnomAD_genomes_POPMAX_AF · alel frekansı. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 353.0.
+- **gnomAD_genomes_POPMAX_nhomalt** — gnomAD_genomes_POPMAX_nhomalt · popülasyon kaynaklı anotasyon. Popülasyon ve alt grup sütun adında belirtilir. Sayısal skaler. Eksik %94.516. README alanı 354.0.
+
+## Grup C
+
+- **SIFT_score** — SIFT_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal liste. Eksik %14.448. README alanı 37.0.
+- **SIFT_converted_rankscore** — SIFT_converted_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %14.448. README alanı 38.0.
+- **SIFT_pred** — SIFT_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %14.448. README alanı 39.0.
+- **SIFT4G_score** — SIFT4G_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal liste. Eksik %10.169. README alanı 40.0.
+- **SIFT4G_converted_rankscore** — SIFT4G_converted_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %10.169. README alanı 41.0.
+- **SIFT4G_pred** — SIFT4G_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %10.169. README alanı 42.0.
+- **Polyphen2_HDIV_score** — Polyphen2_HDIV_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal liste. Eksik %22.322. README alanı 43.0.
+- **Polyphen2_HDIV_rankscore** — Polyphen2_HDIV_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %22.322. README alanı 44.0.
+- **Polyphen2_HDIV_pred** — Polyphen2_HDIV_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %22.322. README alanı 45.0.
+- **Polyphen2_HVAR_score** — Polyphen2_HVAR_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal liste. Eksik %22.322. README alanı 46.0.
+- **Polyphen2_HVAR_rankscore** — Polyphen2_HVAR_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %22.322. README alanı 47.0.
+- **Polyphen2_HVAR_pred** — Polyphen2_HVAR_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %22.322. README alanı 48.0.
+- **LRT_score** — LRT_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %16.278. README alanı 49.0.
+- **LRT_converted_rankscore** — LRT_converted_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %16.278. README alanı 50.0.
+- **LRT_pred** — LRT_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / kategorik. Eksik %16.278. README alanı 51.0.
+- **LRT_Omega** — LRT_Omega · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %16.278. README alanı 52.0.
+- **MutationTaster_score** — MutationTaster_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal liste. Eksik %2.051. README alanı 53.0.
+- **MutationTaster_converted_rankscore** — MutationTaster_converted_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %2.051. README alanı 54.0.
+- **MutationTaster_pred** — MutationTaster_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %2.051. README alanı 55.0.
+- **MutationTaster_model** — MutationTaster_model · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %2.051. README alanı 56.0.
+- **MutationTaster_AAE** — MutationTaster_AAE · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %6.455. README alanı 57.0.
+- **MutationAssessor_score** — MutationAssessor_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal liste. Eksik %24.468. README alanı 58.0.
+- **MutationAssessor_rankscore** — MutationAssessor_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %24.468. README alanı 59.0.
+- **MutationAssessor_pred** — MutationAssessor_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %24.468. README alanı 60.0.
+- **FATHMM_score** — FATHMM_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal liste. Eksik %20.586. README alanı 61.0.
+- **FATHMM_converted_rankscore** — FATHMM_converted_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %20.586. README alanı 62.0.
+- **FATHMM_pred** — FATHMM_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %20.586. README alanı 63.0.
+- **PROVEAN_score** — PROVEAN_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal liste. Eksik %14.259. README alanı 64.0.
+- **PROVEAN_converted_rankscore** — PROVEAN_converted_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %14.259. README alanı 65.0.
+- **PROVEAN_pred** — PROVEAN_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %14.259. README alanı 66.0.
+- **VEST4_score** — VEST4_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal liste. Eksik %5.213. README alanı 67.0.
+- **VEST4_rankscore** — VEST4_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %5.213. README alanı 68.0.
+- **MetaSVM_score** — MetaSVM_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %9.674. README alanı 69.0.
+- **MetaSVM_rankscore** — MetaSVM_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %9.674. README alanı 70.0.
+- **MetaSVM_pred** — MetaSVM_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / kategorik. Eksik %9.674. README alanı 71.0.
+- **MetaLR_score** — MetaLR_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %9.674. README alanı 72.0.
+- **MetaLR_rankscore** — MetaLR_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %9.674. README alanı 73.0.
+- **MetaLR_pred** — MetaLR_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / kategorik. Eksik %9.674. README alanı 74.0.
+- **Reliability_index** — Reliability_index · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %9.674. README alanı 75.0.
+- **M-CAP_score** — M-CAP_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %11.241. README alanı 76.0.
+- **M-CAP_rankscore** — M-CAP_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %11.241. README alanı 77.0.
+- **M-CAP_pred** — M-CAP_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / kategorik. Eksik %11.241. README alanı 78.0.
+- **REVEL_score** — REVEL_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %9.674. README alanı 79.0.
+- **REVEL_rankscore** — REVEL_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %9.674. README alanı 80.0.
+- **MutPred_score** — MutPred_score · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / kategorik. Eksik %16.151. README alanı 81.0.
+- **MutPred_rankscore** — MutPred_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %17.200. README alanı 82.0.
+- **MutPred_protID** — MutPred_protID · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / kategorik. Eksik %16.151. README alanı 83.0.
+- **MutPred_AAchange** — MutPred_AAchange · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / kategorik. Eksik %16.151. README alanı 84.0.
+- **MutPred_Top5features** — MutPred_Top5features · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %16.151. README alanı 85.0.
+- **MVP_score** — MVP_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal liste. Eksik %9.467. README alanı 86.0.
+- **MVP_rankscore** — MVP_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %9.467. README alanı 87.0.
+- **MPC_score** — MPC_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal liste. Eksik %28.496. README alanı 88.0.
+- **MPC_rankscore** — MPC_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %28.496. README alanı 89.0.
+- **PrimateAI_score** — PrimateAI_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %16.934. README alanı 90.0.
+- **PrimateAI_rankscore** — PrimateAI_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %16.934. README alanı 91.0.
+- **PrimateAI_pred** — PrimateAI_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / kategorik. Eksik %16.934. README alanı 92.0.
+- **DEOGEN2_score** — DEOGEN2_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal liste. Eksik %15.593. README alanı 93.0.
+- **DEOGEN2_rankscore** — DEOGEN2_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %15.593. README alanı 94.0.
+- **DEOGEN2_pred** — DEOGEN2_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %15.593. README alanı 95.0.
+- **BayesDel_addAF_score** — BayesDel_addAF_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %1.802. README alanı 96.0.
+- **BayesDel_addAF_rankscore** — BayesDel_addAF_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %1.802. README alanı 97.0.
+- **BayesDel_addAF_pred** — BayesDel_addAF_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / kategorik. Eksik %1.802. README alanı 98.0.
+- **BayesDel_noAF_score** — BayesDel_noAF_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %1.802. README alanı 99.0.
+- **BayesDel_noAF_rankscore** — BayesDel_noAF_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %1.802. README alanı 100.0.
+- **BayesDel_noAF_pred** — BayesDel_noAF_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / kategorik. Eksik %1.802. README alanı 101.0.
+- **ClinPred_score** — ClinPred_score · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %9.619. README alanı 102.0.
+- **ClinPred_rankscore** — ClinPred_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %9.619. README alanı 103.0.
+- **ClinPred_pred** — ClinPred_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / kategorik. Eksik %9.619. README alanı 104.0.
+- **LIST-S2_score** — LIST-S2_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal liste. Eksik %11.525. README alanı 105.0.
+- **LIST-S2_rankscore** — LIST-S2_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %11.525. README alanı 106.0.
+- **LIST-S2_pred** — LIST-S2_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %11.525. README alanı 107.0.
+- **Aloft_Fraction_transcripts_affected** — Aloft_Fraction_transcripts_affected · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %95.819. README alanı 108.0.
+- **Aloft_prob_Tolerant** — Aloft_prob_Tolerant · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %95.819. README alanı 109.0.
+- **Aloft_prob_Recessive** — Aloft_prob_Recessive · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %95.819. README alanı 110.0.
+- **Aloft_prob_Dominant** — Aloft_prob_Dominant · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %95.819. README alanı 111.0.
+- **Aloft_pred** — Aloft_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %95.819. README alanı 112.0.
+- **Aloft_Confidence** — Aloft_Confidence · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / liste. Eksik %95.819. README alanı 113.0.
+- **CADD_raw** — CADD_raw · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.000. README alanı 114.0.
+- **CADD_raw_rankscore** — CADD_raw_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.000. README alanı 115.0.
+- **CADD_phred** — CADD_phred · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.000. README alanı 116.0.
+- **CADD_raw_hg19** — CADD_raw_hg19 · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 117.0.
+- **CADD_raw_rankscore_hg19** — CADD_raw_rankscore_hg19 · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 118.0.
+- **CADD_phred_hg19** — CADD_phred_hg19 · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 119.0.
+- **DANN_score** — DANN_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 120.0.
+- **DANN_rankscore** — DANN_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 121.0.
+- **fathmm-MKL_coding_score** — fathmm-MKL_coding_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 122.0.
+- **fathmm-MKL_coding_rankscore** — fathmm-MKL_coding_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 123.0.
+- **fathmm-MKL_coding_pred** — fathmm-MKL_coding_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / kategorik. Eksik %0.046. README alanı 124.0.
+- **fathmm-MKL_coding_group** — fathmm-MKL_coding_group · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / kategorik. Eksik %0.046. README alanı 125.0.
+- **fathmm-XF_coding_score** — fathmm-XF_coding_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %5.921. README alanı 126.0.
+- **fathmm-XF_coding_rankscore** — fathmm-XF_coding_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %5.921. README alanı 127.0.
+- **fathmm-XF_coding_pred** — fathmm-XF_coding_pred · kategorik tahmin. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Metin / kategorik. Eksik %5.921. README alanı 128.0.
+- **Eigen-raw_coding** — Eigen-raw_coding · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %1.926. README alanı 129.0.
+- **Eigen-raw_coding_rankscore** — Eigen-raw_coding_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %1.926. README alanı 130.0.
+- **Eigen-phred_coding** — Eigen-phred_coding · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %1.926. README alanı 131.0.
+- **Eigen-PC-raw_coding** — Eigen-PC-raw_coding · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %1.926. README alanı 132.0.
+- **Eigen-PC-raw_coding_rankscore** — Eigen-PC-raw_coding_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %1.926. README alanı 133.0.
+- **Eigen-PC-phred_coding** — Eigen-PC-phred_coding · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %1.926. README alanı 134.0.
+- **GenoCanyon_score** — GenoCanyon_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 135.0.
+- **GenoCanyon_rankscore** — GenoCanyon_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı eşleştirilemedi.
+- **integrated_fitCons_score** — integrated_fitCons_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 137.0.
+- **integrated_fitCons_rankscore** — integrated_fitCons_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 138.0.
+- **integrated_confidence_value** — integrated_confidence_value · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 139.0.
+- **GM12878_fitCons_score** — GM12878_fitCons_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 140.0.
+- **GM12878_fitCons_rankscore** — GM12878_fitCons_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 141.0.
+- **GM12878_confidence_value** — GM12878_confidence_value · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 142.0.
+- **H1-hESC_fitCons_score** — H1-hESC_fitCons_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 143.0.
+- **H1-hESC_fitCons_rankscore** — H1-hESC_fitCons_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 144.0.
+- **H1-hESC_confidence_value** — H1-hESC_confidence_value · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 145.0.
+- **HUVEC_fitCons_score** — HUVEC_fitCons_score · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 146.0.
+- **HUVEC_fitCons_rankscore** — HUVEC_fitCons_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 147.0.
+- **HUVEC_confidence_value** — HUVEC_confidence_value · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %0.046. README alanı 148.0.
+- **LINSIGHT** — LINSIGHT · araçtan alınan ham skor. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %95.601. README alanı 149.0.
+- **LINSIGHT_rankscore** — LINSIGHT_rankscore · rank/yüzdelik sıra temsili. Aynı araçtan türeyen alanlar birlikte değerlendirilir. Sayısal skaler. Eksik %95.601. README alanı 150.0.
+
+## Grup D
+
+- **#chr** — GRCh38 kromozom adı Sayısal skaler. Eksik %0.000. README alanı 1.0.
+- **pos(1-based)** — GRCh38 bir tabanlı genomik konum Sayısal skaler. Eksik %0.000. README alanı 2.0.
+- **ref** — Artı iplik referans nükleotidi Metin / kategorik. Eksik %0.000. README alanı 3.0.
+- **alt** — Artı iplik alternatif nükleotidi Metin / kategorik. Eksik %0.000. README alanı 4.0.
+- **rs_dbSNP151** — rs_dbSNP151 · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Metin / liste. Eksik %88.993. README alanı 7.0.
+- **hg19_chr** — hg19_chr · alternatif genom montajına ait koordinat veya kromozom. Sayısal skaler. Eksik %0.046. README alanı 8.0.
+- **hg19_pos(1-based)** — hg19_pos(1-based) · alternatif genom montajına ait koordinat veya kromozom. Sayısal skaler. Eksik %0.046. README alanı 9.0.
+- **hg18_chr** — hg18_chr · alternatif genom montajına ait koordinat veya kromozom. Sayısal skaler. Eksik %0.084. README alanı 10.0.
+- **hg18_pos(1-based)** — hg18_pos(1-based) · alternatif genom montajına ait koordinat veya kromozom. Sayısal skaler. Eksik %0.084. README alanı 11.0.
+- **genename** — İlişkili gen sembolleri Metin / liste. Eksik %0.000. README alanı 13.0.
+- **Ensembl_geneid** — Ensembl_geneid · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Metin / liste. Eksik %0.000. README alanı 14.0.
+- **Ensembl_transcriptid** — Ensembl_transcriptid · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Metin / liste. Eksik %0.000. README alanı 15.0.
+- **Ensembl_proteinid** — Ensembl_proteinid · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Metin / liste. Eksik %0.000. README alanı 16.0.
+- **Uniprot_acc** — Uniprot_acc · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Metin / liste. Eksik %1.817. README alanı 17.0.
+- **Uniprot_entry** — Uniprot_entry · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Metin / liste. Eksik %1.817. README alanı 18.0.
+- **HGVSc_ANNOVAR** — HGVSc_ANNOVAR · aracın kodlayıcı DNA veya protein HGVS gösterimi. Metin / liste. Eksik %5.258. README alanı 19.0.
+- **HGVSp_ANNOVAR** — HGVSp_ANNOVAR · aracın kodlayıcı DNA veya protein HGVS gösterimi. Metin / liste. Eksik %5.258. README alanı 20.0.
+- **HGVSc_snpEff** — HGVSc_snpEff · aracın kodlayıcı DNA veya protein HGVS gösterimi. Metin / liste. Eksik %0.649. README alanı 21.0.
+- **HGVSp_snpEff** — HGVSp_snpEff · aracın kodlayıcı DNA veya protein HGVS gösterimi. Metin / liste. Eksik %3.477. README alanı 22.0.
+- **HGVSc_VEP** — HGVSc_VEP · aracın kodlayıcı DNA veya protein HGVS gösterimi. Metin / liste. Eksik %0.000. README alanı 23.0.
+- **HGVSp_VEP** — HGVSp_VEP · aracın kodlayıcı DNA veya protein HGVS gösterimi. Metin / liste. Eksik %2.695. README alanı 24.0.
+- **APPRIS** — APPRIS transkript öncelik işareti Metin / liste. Eksik %4.162. README alanı 25.0.
+- **GENCODE_basic** — GENCODE_basic · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Metin / liste. Eksik %1.104. README alanı 26.0.
+- **TSL** — Transkript kanıt desteği. NA özgün düzey kodu. Metin / liste. Eksik %0.587. README alanı 27.0.
+- **VEP_canonical** — Ensembl VEP canonical transkript işareti Metin / liste. Eksik %5.252. README alanı 28.0.
+- **AltaiNeandertal** — AltaiNeandertal · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Metin / kategorik. Eksik %0.000. README alanı 34.0.
+- **Denisova** — Denisova · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Metin / kategorik. Eksik %0.000. README alanı 35.0.
+- **VindijiaNeandertal** — VindijiaNeandertal · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Metin / kategorik. Eksik %0.000. README alanı 36.0.
+- **TWINSUK_AC** — TWINSUK_AC · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Sayısal skaler. Eksik %99.628. README alanı 183.0.
+- **TWINSUK_AF** — TWINSUK_AF · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Sayısal skaler. Eksik %99.628. README alanı 184.0.
+- **ALSPAC_AC** — ALSPAC_AC · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Sayısal skaler. Eksik %99.628. README alanı 185.0.
+- **ALSPAC_AF** — ALSPAC_AF · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Sayısal skaler. Eksik %99.628. README alanı 186.0.
+- **clinvar_id** — clinvar_id · dbNSFP içindeki ClinVar 20200609 denetim alanı. Sayısal skaler. Eksik %99.654. README alanı 355.0.
+- **clinvar_clnsig** — clinvar_clnsig · dbNSFP içindeki ClinVar 20200609 denetim alanı. Metin / kategorik. Eksik %99.655. README alanı 356.0.
+- **clinvar_trait** — clinvar_trait · dbNSFP içindeki ClinVar 20200609 denetim alanı. Metin / kategorik. Eksik %99.654. README alanı 357.0.
+- **clinvar_review** — clinvar_review · dbNSFP içindeki ClinVar 20200609 denetim alanı. Metin / liste. Eksik %99.654. README alanı 358.0.
+- **clinvar_hgvs** — clinvar_hgvs · dbNSFP içindeki ClinVar 20200609 denetim alanı. Metin / kategorik. Eksik %99.654. README alanı 359.0.
+- **clinvar_var_source** — clinvar_var_source · dbNSFP içindeki ClinVar 20200609 denetim alanı. Metin / kategorik. Eksik %99.921. README alanı 360.0.
+- **clinvar_MedGen_id** — clinvar_MedGen_id · dbNSFP içindeki ClinVar 20200609 denetim alanı. Metin / kategorik. Eksik %99.655. README alanı 361.0.
+- **clinvar_OMIM_id** — clinvar_OMIM_id · dbNSFP içindeki ClinVar 20200609 denetim alanı. Metin / kategorik. Eksik %99.803. README alanı 362.0.
+- **clinvar_Orphanet_id** — clinvar_Orphanet_id · dbNSFP içindeki ClinVar 20200609 denetim alanı. Metin / kategorik. Eksik %99.821. README alanı 363.0.
+- **GTEx_V8_gene** — GTEx_V8_gene · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Metin / kategorik. Eksik %99.962. README alanı 365.0.
+- **GTEx_V8_tissue** — GTEx_V8_tissue · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Metin / kategorik. Eksik %99.962. README alanı 366.0.
+- **Geuvadis_eQTL_target_gene** — Geuvadis_eQTL_target_gene · kimlik veya yardımcı anotasyon. Sürüme özgü ayrıntı README alan numarasıyla izlenir. Metin / liste. Eksik %99.991. README alanı 367.0.

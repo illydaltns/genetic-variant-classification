@@ -1,0 +1,25 @@
+# Proje ilerleme kaydı
+
+## Aşama 01 · ClinVar
+
+- Tam ClinVar arşivinin ham, GRCh38 ve GRCh38 SNV kayıtları analiz edildi.
+- Koordinat ve klinik etiket kuralları, inceleme eşiği karşılaştırması, eksiklik ve aynı anahtar denetimi uygulandı.
+- Tüm kromozomlar ve kromozom 22 pilotu için aday çıktılar [ön analiz raporunda](../reports/eda/clinvar/CLINVAR_ON_ANALIZ_RAPORU.md) belgelenmiştir.
+- Ölçümler, başarısız ilk denemeler ve başarılı doğrulamalar logs altında saklanır.
+
+## Aşama 01.1 · Doğrulama
+
+Mevcut Python ortamı onarıldı. Ham ClinVar dosyaları, aday Parquet çıktıları, önceki tablo ve grafikler doğrulandı. Etiket, alel eksikliği, pilot eşik ve gen temsili ayrıntıları [doğrulama raporunda](../reports/eda/clinvar/ASAMA_01_1_DOGRULAMA_RAPORU.md) yer alıyor.
+
+## Onay sonrasında
+
+- Referans alel doğrulaması ve transkript bazlı missense anotasyonu.
+- Bağımsız veri kaynaklarının analizi ve 22. kromozom ölçeğinde veri entegrasyonu.
+- Nihai örnek kapsamı, gen bazlı ve rastgele ayrım, eğitim ve açıklanabilirlik.
+
+
+## Aşama 02 · dbNSFP ve GRCh38 referansı
+
+dbNSFP v4.1a kromozom 22 verisinin tamamı bağımsız analiz edildi. dbNSFP ile ClinVar pilotu, NC_000022.11 dizisine ayrı ayrı doğrulandı. Sürüm sözlüğü, skor kökeni, kalite raporu, korelasyon ve çalıştırılmış Notebook kaydedildi. Sonraki ayrı aşama için kullanıcı değerlendirmesi bekleniyor.
+
+[Aşama 02 raporu](../reports/eda/dbnsfp/DBNSFP_ON_ANALIZ_RAPORU.md)

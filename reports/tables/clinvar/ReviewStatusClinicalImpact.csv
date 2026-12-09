@@ -1,0 +1,16 @@
+scope,category,n,pct
+GRCh38,-,4642579,99.95702513147059
+GRCh38,"criteria provided, single submitter",1215,0.026159551735088788
+GRCh38,no classification for the single variant,677,0.014576145287781983
+GRCh38,no assertion criteria provided,95,0.0020453970492456254
+GRCh38,"criteria provided, multiple submitters",9,0.00019377445729695398
+GRCh38 SNV,-,4291142,99.9661044351473
+GRCh38 SNV,"criteria provided, single submitter",916,0.021339063508640572
+GRCh38 SNV,no classification for the single variant,475,0.01106556240895663
+GRCh38 SNV,no assertion criteria provided,56,0.001304571568213834
+GRCh38 SNV,"criteria provided, multiple submitters",8,0.0001863673668876906
+Ham,-,9352488,99.95704593605285
+Ham,"criteria provided, single submitter",2424,0.025907104007938005
+Ham,no classification for the single variant,1387,0.014823908110152646
+Ham,no assertion criteria provided,190,0.002030672343856527
+Ham,"criteria provided, multiple submitters",18,0.00019237948520746043
