@@ -1,0 +1,4 @@
+category,genes,variants,pathogenic
+Yalnız benign,270,1714,0
+Yalnız patojenik,8,34,34
+İki sınıf,72,2431,819

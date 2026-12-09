@@ -1,0 +1,24 @@
+tool,column_pattern,clinical_training,af_input,risk,note,recommendation,max_oriented_auc_in_pilot
+ClinPred,ClinPred,ClinVar,Evet (gnomAD AF),Yüksek,Doğrudan ClinVar etiketleriyle eğitildi.,Ana modelden çıkar; yalnız karşılaştırma (hazır skor) deneyinde kullan,0.9847207682770193
+BayesDel (addAF),BayesDel_addAF,ClinVar ile kalibrasyon,Evet (MaxAF),Yüksek,AF girdisi BA1 döngüselliği taşır.,Ana modelden çıkar; yalnız karşılaştırma (hazır skor) deneyinde kullan,0.9836580991086169
+MetaSVM,MetaSVM,HGMD/UniProt + nötr derlem,Evet (MAF),Yüksek,Diğer tahmincileri ve frekansı birleştirir.,Ana modelden çıkar; yalnız karşılaştırma (hazır skor) deneyinde kullan,0.9163117758460428
+MetaLR,MetaLR,HGMD/UniProt + nötr derlem,Evet (MAF),Yüksek,Diğer tahmincileri ve frekansı birleştirir.,Ana modelden çıkar; yalnız karşılaştırma (hazır skor) deneyinde kullan,0.9256881760818116
+M-CAP,M-CAP,"HGMD, ClinVar",Nadir varyant kapsamı,Yüksek,Klinik veri kümeleriyle eğitildi.,Ana modelden çıkar; yalnız karşılaştırma (hazır skor) deneyinde kullan,0.9366251918464665
+REVEL,REVEL,"HGMD (pozitif), ESP/ExAC (negatif)",Negatif örnek seçimi,Yüksek,Topluluk modeli; HGMD ile ClinVar örtüşür.,Ana modelden çıkar; yalnız karşılaştırma (hazır skor) deneyinde kullan,0.9612970797606581
+MVP,MVP,"HGMD, ClinVar, UniProt",Hayır,Yüksek,Klinik veri kümeleriyle eğitildi.,Ana modelden çıkar; yalnız karşılaştırma (hazır skor) deneyinde kullan,0.9234739726989478
+MPC,MPC,ClinVar,ExAC kısıt modeli,Yüksek,ClinVar patojenik varyantlarıyla ağırlıklandırıldı.,Ana modelden çıkar; yalnız karşılaştırma (hazır skor) deneyinde kullan,0.8920259936245253
+VEST4,VEST4,HGMD,Hayır,Yüksek,HGMD ile eğitildi.,Ana modelden çıkar; yalnız karşılaştırma (hazır skor) deneyinde kullan,0.9615226249211384
+MutPred,MutPred,"HGMD, SwissVar",Hayır,Yüksek,Klinik veri kümeleriyle eğitildi.,Ana modelden çıkar; yalnız karşılaştırma (hazır skor) deneyinde kullan,
+fathmm-MKL,fathmm-MKL,HGMD,Hayır,Yüksek,HGMD ile eğitildi.,Ana modelden çıkar; yalnız karşılaştırma (hazır skor) deneyinde kullan,0.8894689010728098
+fathmm-XF,fathmm-XF,HGMD/ClinVar,Hayır,Yüksek,Klinik veri kümeleriyle eğitildi.,Ana modelden çıkar; yalnız karşılaştırma (hazır skor) deneyinde kullan,0.9293562049884686
+FATHMM,FATHMM,HGMD,Hayır,Orta,Hastalık varyantlarıyla ağırlıklandırıldı.,Ayrı grup; sızıntı duyarlılık analizi ile kullan,0.8260160235797189
+MutationTaster,MutationTaster,"HGMD, ClinVar",Evet (1000G/ExAC),Orta,Klinik kaynak ve popülasyon bilgisi kullanır.,Ayrı grup; sızıntı duyarlılık analizi ile kullan,0.8722872102440378
+PolyPhen-2 HDIV/HVAR,Polyphen2,UniProt hastalık mutasyonları,Hayır,Orta,Hastalık mutasyonları ClinVar ile örtüşebilir.,Ayrı grup; sızıntı duyarlılık analizi ile kullan,0.9324903576437588
+DEOGEN2,DEOGEN2,Humsavar (UniProt),Hayır,Orta,Klinik kaynaklı etiketler.,Ayrı grup; sızıntı duyarlılık analizi ile kullan,0.9103533889066981
+BayesDel (noAF),BayesDel_noAF,ClinVar ile kalibrasyon,Hayır,Orta,Eşik ClinVar ile ayarlandı.,Ayrı grup; sızıntı duyarlılık analizi ile kullan,0.9702845936982246
+CADD / DANN,CADD|DANN,Simüle ve gözlenen varyantlar,Dolaylı,Düşük,Klinik etiketle eğitilmedi.,Ana modelde kullanılabilir,0.9444745615030676
+PrimateAI,PrimateAI,Primat yaygın varyantları (benign),Yaygın varyant tasarımı,Düşük,Klinik etiketle eğitilmedi.,Ana modelde kullanılabilir,0.8657353769426837
+SIFT / SIFT4G / PROVEAN / LRT / MutationAssessor / LIST-S2,SIFT|PROVEAN|LRT|MutationAssessor|LIST-S2,Yok (dizi korunmuşluğu),Hayır,Düşük,Denetimsiz veya klinik dışı.,Ana modelde kullanılabilir,0.9251304529082307
+Eigen / GenoCanyon / fitCons / LINSIGHT,Eigen|GenoCanyon|fitCons|LINSIGHT,Yok,Hayır,Düşük,Denetimsiz veya fonksiyonel genomik.,Ana modelde kullanılabilir,0.9362964179032192
+"Korunmuşluk (phyloP, phastCons, GERP++, SiPhy)",phyloP|phastCons|GERP|SiPhy|bStatistic,Yok,Hayır,Düşük,Biyolojik özellik.,Ana modelde kullanılabilir,0.8790093187427346
+gnomAD v4.1.1 AF,gnomad_,Yok,Kendisi,Orta (BA1),ClinVar benign etiketleri AF≥%5 (BA1) ile verilmiş olabilir; döngüsellik.,"Kullan, ancak BA1 varyantları çıkarılmış duyarlılık analizi yap",0.8134082745291104

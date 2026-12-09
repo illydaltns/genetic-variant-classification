@@ -1,0 +1,13 @@
+# Stages 03-05 need no package beyond requirements.txt.
+# ROC-AUC and PR-AUC are computed with numpy/pandas (src/data_processing/stage_common.py),
+# so scikit-learn is not required for the descriptive analysis.
+#
+# Local deviation recorded on 2026-12-09: on the analysis laptop Windows App Control
+# (Device Guard) blocked a compiled extension of pandas 3.1.2 (pandas/_libs/tslibs/timedeltas),
+# so stages 01-05 were run with:
+#   Python 3.12.16 (uv-managed interpreter, standard venv)
+#   pandas==2.3.3
+# with every other version as pinned in requirements.txt. The stage 01 record flow
+# (9,356,507 -> ... -> 33,080) was reproduced with identical counts in this environment.
+# On machines without that policy, keep pandas==3.1.2 from requirements.txt.
+-r requirements.txt

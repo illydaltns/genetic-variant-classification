@@ -1,0 +1,183 @@
+{
+  "stage": "03",
+  "source": {
+    "name": "gnomAD v4.1.1 exomes sites, chromosome 22",
+    "version": "4.1.1",
+    "dataset": "exomes",
+    "assembly": "GRCh38",
+    "path": "data/raw/gnomad/gnomad.exomes.v4.1.1.sites.chr22.vcf.bgz",
+    "url": "https://storage.googleapis.com/gcp-public-data--gnomad/release/4.1.1/vcf/exomes/gnomad.exomes.v4.1.1.sites.chr22.vcf.bgz",
+    "bytes": 5079291100,
+    "sha256": "936d6e288f2af1450289ec9fa7cceefc5d5d16cef53b35d6058969154d22a7d0",
+    "md5": "4543f706701bc746bf291884fd277934",
+    "md5_base64_google_cloud": "RUP3BnAbx0a/KRiE/Sd5NA==",
+    "last_modified": "2026-03-26T00:02:04Z",
+    "format": "bgzip VCF 4.2 (BGZF), sites only",
+    "samples_note": "gnomAD v4.1 exomes: 730.947 exomes",
+    "license": "CC0 1.0 (gnomAD data release terms)",
+    "release_notes": "https://gnomad.broadinstitute.org/news/2024-04-gnomad-v4-1/",
+    "genomes_alternative": {
+      "url": "https://storage.googleapis.com/gcp-public-data--gnomad/release/4.1/vcf/genomes/gnomad.genomes.v4.1.sites.chr22.vcf.bgz",
+      "bytes": 8731339280,
+      "used": false,
+      "reason": "Missense variants are coding; the exome callset has ~10x more individuals and the genome file is 1.7x larger. See docs/ASAMA_03_05_KARARLAR.md."
+    },
+    "team_pilot": "origin/burak/gnomad-chr22-pilot scripts/gnomad_chr22_pilot.py used the same release (first 100 kb window)",
+    "downloaded": "2026-12-09"
+  },
+  "ingest": {
+    "bgzf_blocks": 752291,
+    "groups": 241,
+    "workers": 10,
+    "vcf_rows": 4845199,
+    "header_lines": 461,
+    "allele_records": 4845199,
+    "unique_keys": 4845199,
+    "parquet": "data\\interim\\gnomad\\gnomad_exomes_chr22.parquet",
+    "parquet_bytes": 125415586,
+    "parquet_sha256": "1a1a7f8f47580ea732f654d1fdef62d85d0a49260d77ffb4ec03135cbfaa633f",
+    "seconds": 616.6
+  },
+  "overview": {
+    "allele_records": 4845199,
+    "unique_keys": 4845199,
+    "positions": 3107195,
+    "snv": 4442419,
+    "non_snv": 402780,
+    "split_from_multiallelic_rows": 0,
+    "originally_multiallelic_site": 4189527,
+    "pass": 1621586,
+    "pass_snv": 1478349,
+    "max_an": 1461894
+  },
+  "af_bins": [
+    {
+      "af_bin": "1 · AF yok (AN=0)",
+      "all_alleles": 27382,
+      "snv": 23613,
+      "pass": 0,
+      "pass_snv": 0
+    },
+    {
+      "af_bin": "2 · AC=0 (gözlenmedi)",
+      "all_alleles": 2974272,
+      "snv": 2755886,
+      "pass": 0,
+      "pass_snv": 0
+    },
+    {
+      "af_bin": "3 · Ultra nadir (<1e-4)",
+      "all_alleles": 1737413,
+      "snv": 1574198,
+      "pass": 1533231,
+      "pass_snv": 1403874
+    },
+    {
+      "af_bin": "4 · Nadir (1e-4–1e-2)",
+      "all_alleles": 81731,
+      "snv": 69473,
+      "pass": 67966,
+      "pass_snv": 58488
+    },
+    {
+      "af_bin": "5 · Yaygın (≥1e-2)",
+      "all_alleles": 24401,
+      "snv": 19249,
+      "pass": 20389,
+      "pass_snv": 15987
+    }
+  ],
+  "concordance": {
+    "pairs": 110519,
+    "pearson_log10": 0.869222011874816,
+    "spearman": 0.7578878313108006,
+    "median_abs_log10_ratio": 0.46342048644014255,
+    "within_2fold": 0.3606891122793366,
+    "pass_pairs": 107659,
+    "by_bin": [
+      {
+        "bin": "<1e-4",
+        "pairs": 102531,
+        "within_2fold": 0.3481386117369381,
+        "median_v2": 7.265858e-06,
+        "median_v4": 2.84734e-06
+      },
+      {
+        "bin": "1e-4–1e-2",
+        "pairs": 7155,
+        "within_2fold": 0.4813417190775681,
+        "median_v2": 0.0002664122,
+        "median_v4": 0.000172404
+      },
+      {
+        "bin": "≥1e-2",
+        "pairs": 833,
+        "within_2fold": 0.8691476590636255,
+        "median_v2": 0.06837283,
+        "median_v4": 0.0661928
+      }
+    ],
+    "class_switch": {
+      "v2_common_v4_not": 92,
+      "v4_common_v2_not": 44
+    }
+  },
+  "figures": {
+    "01_filter": {
+      "title": "gnomAD FILTER bileşenleri",
+      "note": "PASS dışındaki kayıtlarda AC0 ve AS_VQSR baskındır."
+    },
+    "02_af_bins": {
+      "title": "Alel frekansı sınıfları",
+      "note": "Ultra nadir eşik 1e-4, nadir eşik 1e-2. AF yok: AN=0."
+    },
+    "03_af_log_hist": {
+      "title": "AF dağılımı (log ölçek)",
+      "note": "Kesikli çizgiler 1e-4 ve 1e-2 eşikleridir."
+    },
+    "04_an_coverage": {
+      "title": "AN kapsamı",
+      "note": "AN, genotiplenmiş alel sayısıdır; düşük AN düşük kapsamı gösterir."
+    },
+    "05_population_af": {
+      "title": "Popülasyonlara göre yaygın alel sayısı",
+      "note": "Her popülasyon kendi AF değeriyle değerlendirildi."
+    },
+    "06_nhomalt": {
+      "title": "nhomalt dağılımı",
+      "note": "PASS SNV kayıtları."
+    },
+    "07_missing": {
+      "title": "Alan eksiklikleri",
+      "note": "VCF \".\" değerleri eksik sayıldı, 0 ile doldurulmadı."
+    },
+    "08_v2_v4_concordance": {
+      "title": "v2.1 ve v4.1 AF tutarlılığı",
+      "note": "dbNSFP missense anahtarları; iki sürümde AF>0 olan çiftlerden sabit tohumlu örnek."
+    }
+  },
+  "resources": {
+    "runtime_seconds": 9.12,
+    "peak_sampled_rss_bytes": 570175488,
+    "min_available_ram_bytes": 6675730432,
+    "initial_available_ram_bytes": 7071105024,
+    "physical_ram_bytes": 16835268608,
+    "free_disk_bytes": 113436082176,
+    "logical_cpu_count": 12,
+    "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+    "checkpoint_error": null,
+    "packages": {
+      "pandas": "2.3.3",
+      "numpy": "2.5.5",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2",
+      "pyarrow": "26.0.1",
+      "duckdb": "2.0.1",
+      "psutil": "7.2.2",
+      "jupyter": "1.1.1",
+      "ipykernel": "7.4.0"
+    }
+  }
+}

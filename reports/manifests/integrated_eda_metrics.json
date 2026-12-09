@@ -1,0 +1,156 @@
+{
+  "stage": "05",
+  "input": {
+    "path": "data/processed/pilot_chr22_integrated.parquet",
+    "sha256": "4c26b966f9caa646475a6f540149de105f520c8353b5e08aff3b594169dd5824",
+    "rows": 4179
+  },
+  "features": 104,
+  "class_counts": {
+    "0": 3326,
+    "1": 853
+  },
+  "gene_categories": [
+    {
+      "category": "Yalnız benign",
+      "genes": 270,
+      "variants": 1714,
+      "pathogenic": 0
+    },
+    {
+      "category": "Yalnız patojenik",
+      "genes": 8,
+      "variants": 34,
+      "pathogenic": 34
+    },
+    {
+      "category": "İki sınıf",
+      "genes": 72,
+      "variants": 2431,
+      "pathogenic": 819
+    }
+  ],
+  "top_univariate": [
+    {
+      "feature": "ClinPred_rankscore",
+      "roc_auc_oriented": 0.9847207682770193,
+      "pr_auc_oriented": 0.938174567916389
+    },
+    {
+      "feature": "ClinPred_score",
+      "roc_auc_oriented": 0.9847205826669934,
+      "pr_auc_oriented": 0.9377042541861492
+    },
+    {
+      "feature": "BayesDel_addAF_score",
+      "roc_auc_oriented": 0.9836580991086169,
+      "pr_auc_oriented": 0.9453877306100115
+    },
+    {
+      "feature": "BayesDel_addAF_rankscore",
+      "roc_auc_oriented": 0.9836580991086169,
+      "pr_auc_oriented": 0.9453831128373931
+    },
+    {
+      "feature": "LINSIGHT_rankscore",
+      "roc_auc_oriented": 0.9736842105263158,
+      "pr_auc_oriented": 0.8333333333333333
+    },
+    {
+      "feature": "BayesDel_noAF_score",
+      "roc_auc_oriented": 0.9702845936982246,
+      "pr_auc_oriented": 0.9141095858772973
+    },
+    {
+      "feature": "BayesDel_noAF_rankscore",
+      "roc_auc_oriented": 0.9702840419176655,
+      "pr_auc_oriented": 0.9141042552013063
+    },
+    {
+      "feature": "VEST4_score",
+      "roc_auc_oriented": 0.9615226249211384,
+      "pr_auc_oriented": 0.8829494640735205
+    },
+    {
+      "feature": "VEST4_rankscore",
+      "roc_auc_oriented": 0.9615226249211384,
+      "pr_auc_oriented": 0.8829494640735205
+    },
+    {
+      "feature": "REVEL_score",
+      "roc_auc_oriented": 0.9612970797606581,
+      "pr_auc_oriented": 0.8995907555214756
+    }
+  ],
+  "high_correlation_pairs": 70,
+  "figures": {
+    "01_class_balance": {
+      "title": "Sınıf dengesi",
+      "note": "Birleşik pilot veri seti."
+    },
+    "02_genes": {
+      "title": "Gen başına dağılım",
+      "note": "Tek sınıflı genler gene göre bölmede katlar arası dengesizlik yaratır."
+    },
+    "03_split_balance": {
+      "title": "Beş katlı bölmede patojenik oranı",
+      "note": "Betimsel benzetim; model eğitimi yapılmadı."
+    },
+    "04_stars": {
+      "title": "İnceleme yıldızı",
+      "note": "Logaritmik ölçek."
+    },
+    "05_missing_by_class": {
+      "title": "Sınıfa göre eksiklik",
+      "note": "En çok eksik 30 özellik."
+    },
+    "06_distributions": {
+      "title": "Sınıfa göre özellik dağılımları",
+      "note": "Yoğunluk histogramları; eksik değerler çıkarıldı."
+    },
+    "07_gnomad_by_class": {
+      "title": "gnomAD frekans sınıfları",
+      "note": "Her sınıf kendi toplamına bölündü."
+    },
+    "08_correlation": {
+      "title": "Özellikler arası Spearman korelasyonu",
+      "note": "En az %50 kapsamlı sayısal özellikler."
+    },
+    "09_univariate_auc": {
+      "title": "Tek değişkenli ayırt edicilik",
+      "note": "İlk 35 özellik; model değil, tek özelliğin sıralama gücü."
+    },
+    "10_aa_matrix": {
+      "title": "Amino asit değişim matrisi",
+      "note": "Sol: varyant sayısı; sağ: patojenik oranı. Tek nükleotit değişimiyle oluşamayan hücreler boştur."
+    },
+    "11_aa_volume": {
+      "title": "Amino asit hacim farkı",
+      "note": "Hacimler: Zamyatnin 1972."
+    }
+  },
+  "resources": {
+    "runtime_seconds": 6.53,
+    "peak_sampled_rss_bytes": 273444864,
+    "min_available_ram_bytes": 6992809984,
+    "initial_available_ram_bytes": 7117598720,
+    "physical_ram_bytes": 16835268608,
+    "free_disk_bytes": 113431916544,
+    "logical_cpu_count": 12,
+    "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+    "checkpoint_error": null,
+    "packages": {
+      "pandas": "2.3.3",
+      "numpy": "2.5.5",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2",
+      "pyarrow": "26.0.1",
+      "duckdb": "2.0.1",
+      "psutil": "7.2.2",
+      "jupyter": "1.1.1",
+      "ipykernel": "7.4.0"
+    }
+  }
+}

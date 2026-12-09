@@ -1,0 +1,25 @@
+{
+  "name": "gnomAD v4.1.1 exomes sites, chromosome 22",
+  "version": "4.1.1",
+  "dataset": "exomes",
+  "assembly": "GRCh38",
+  "path": "data/raw/gnomad/gnomad.exomes.v4.1.1.sites.chr22.vcf.bgz",
+  "url": "https://storage.googleapis.com/gcp-public-data--gnomad/release/4.1.1/vcf/exomes/gnomad.exomes.v4.1.1.sites.chr22.vcf.bgz",
+  "bytes": 5079291100,
+  "sha256": "936d6e288f2af1450289ec9fa7cceefc5d5d16cef53b35d6058969154d22a7d0",
+  "md5": "4543f706701bc746bf291884fd277934",
+  "md5_base64_google_cloud": "RUP3BnAbx0a/KRiE/Sd5NA==",
+  "last_modified": "2026-03-26T00:02:04Z",
+  "format": "bgzip VCF 4.2 (BGZF), sites only",
+  "samples_note": "gnomAD v4.1 exomes: 730.947 exomes",
+  "license": "CC0 1.0 (gnomAD data release terms)",
+  "release_notes": "https://gnomad.broadinstitute.org/news/2024-04-gnomad-v4-1/",
+  "genomes_alternative": {
+    "url": "https://storage.googleapis.com/gcp-public-data--gnomad/release/4.1/vcf/genomes/gnomad.genomes.v4.1.sites.chr22.vcf.bgz",
+    "bytes": 8731339280,
+    "used": false,
+    "reason": "Missense variants are coding; the exome callset has ~10x more individuals and the genome file is 1.7x larger. See docs/ASAMA_03_05_KARARLAR.md."
+  },
+  "team_pilot": "origin/burak/gnomad-chr22-pilot scripts/gnomad_chr22_pilot.py used the same release (first 100 kb window)",
+  "downloaded": "2026-12-09"
+}
