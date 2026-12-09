@@ -35,3 +35,9 @@ gnomAD v4.1.1 Exomes GRCh38 kromozom 22 VCF’sinin tamamı incelendi. Filtre du
 ClinVar, dbNSFP ve bağımsız gnomAD GRCh38 kromozom 22’de birleştirildi. Çıktı ClinVar anahtarı başına bir satır içerir. Missense kohortu, transkript seçimi ve gnomAD frekans kapsamı sınıf bazında belgelenmiştir. Sonraki aşama birleşik veri setinin keşifsel analizidir.
 
 [Entegrasyon kuralları](CHR22_INTEGRATION.md) · [Aşama 04 raporu](../reports/eda/integration/CHR22_ENTEGRASYON_RAPORU.md)
+
+## Aşama 05 · Birleşik keşifsel analiz
+
+4.463 missense adayında sınıf ve gen dağılımı, gnomAD kapsaması, klinik inceleme eşiği duyarlılığı, eksik değerler ve özellik korelasyonları ölçüldü. Sonraki aşama gen bazlı ayrımın, eksik değer yönetiminin ve özellik deneylerinin tasarlanmasıdır.
+
+[Aşama 05 raporu](../reports/eda/integration/CHR22_BIRLESIK_ON_ANALIZ_RAPORU.md)

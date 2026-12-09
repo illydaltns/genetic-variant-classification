@@ -1,0 +1,612 @@
+{
+  "scope": "GRCh38 chr22 integrated missense cohort",
+  "by_label": [
+    {
+      "label": 0,
+      "n": 3443,
+      "gerp_rs": 5,
+      "phylop100": 0,
+      "phastcons100": 0,
+      "siphy_logodds": 9,
+      "gnomad_pass_af": 370,
+      "canonical_transcript": 3148,
+      "multiple_missense_transcripts": 2219
+    },
+    {
+      "label": 1,
+      "n": 1020,
+      "gerp_rs": 0,
+      "phylop100": 0,
+      "phastcons100": 0,
+      "siphy_logodds": 0,
+      "gnomad_pass_af": 595,
+      "canonical_transcript": 992,
+      "multiple_missense_transcripts": 830
+    }
+  ],
+  "gnomad_status_by_label": [
+    {
+      "label": 0,
+      "gnomad_status": "filtered",
+      "n": 131
+    },
+    {
+      "label": 0,
+      "gnomad_status": "not_observed",
+      "n": 239
+    },
+    {
+      "label": 0,
+      "gnomad_status": "pass_af",
+      "n": 3073
+    },
+    {
+      "label": 1,
+      "gnomad_status": "filtered",
+      "n": 54
+    },
+    {
+      "label": 1,
+      "gnomad_status": "not_observed",
+      "n": 541
+    },
+    {
+      "label": 1,
+      "gnomad_status": "pass_af",
+      "n": 425
+    }
+  ],
+  "af_bins_by_label": [
+    {
+      "label": 0,
+      "af_group": "ge_0.01",
+      "n": 228
+    },
+    {
+      "label": 0,
+      "af_group": "lt_0.0001",
+      "n": 1833
+    },
+    {
+      "label": 0,
+      "af_group": "lt_0.001",
+      "n": 615
+    },
+    {
+      "label": 0,
+      "af_group": "lt_0.01",
+      "n": 397
+    },
+    {
+      "label": 1,
+      "af_group": "lt_0.0001",
+      "n": 411
+    },
+    {
+      "label": 1,
+      "af_group": "lt_0.001",
+      "n": 14
+    }
+  ],
+  "af_quantiles_by_label": [
+    {
+      "label": 0,
+      "n": 3073,
+      "minimum": 6.84044e-07,
+      "q1": 8.21017e-06,
+      "median": 4.37823e-05,
+      "q3": 0.000513228,
+      "maximum": 0.999985
+    },
+    {
+      "label": 1,
+      "n": 425,
+      "minimum": 6.84046e-07,
+      "q1": 7.46799e-07,
+      "median": 2.78231e-06,
+      "q3": 1.23135e-05,
+      "maximum": 0.000513042
+    }
+  ],
+  "conservation_quantiles_by_label": [
+    {
+      "label": 0,
+      "feature": "gerp_rs",
+      "n": 3438,
+      "q1": -2.4875000000000003,
+      "median": 1.2850000000000001,
+      "q3": 4.14
+    },
+    {
+      "label": 1,
+      "feature": "gerp_rs",
+      "n": 1020,
+      "q1": 4.09,
+      "median": 4.85,
+      "q3": 5.4
+    },
+    {
+      "label": 0,
+      "feature": "phastcons100",
+      "n": 3443,
+      "q1": 0.0,
+      "median": 0.465,
+      "q3": 1.0
+    },
+    {
+      "label": 1,
+      "feature": "phastcons100",
+      "n": 1020,
+      "q1": 1.0,
+      "median": 1.0,
+      "q3": 1.0
+    },
+    {
+      "label": 0,
+      "feature": "phylop100",
+      "n": 3443,
+      "q1": -0.193,
+      "median": 0.67,
+      "q3": 2.9314999999999998
+    },
+    {
+      "label": 1,
+      "feature": "phylop100",
+      "n": 1020,
+      "q1": 4.30975,
+      "median": 7.013,
+      "q3": 8.0035
+    },
+    {
+      "label": 0,
+      "feature": "siphy_logodds",
+      "n": 3434,
+      "q1": 5.262824999999999,
+      "median": 8.463049999999999,
+      "q3": 12.457725
+    },
+    {
+      "label": 1,
+      "feature": "siphy_logodds",
+      "n": 1020,
+      "q1": 12.469999999999999,
+      "median": 15.072199999999999,
+      "q3": 17.11015
+    }
+  ],
+  "review_thresholds": [
+    {
+      "star_threshold": 0,
+      "label": 0,
+      "n": 3443,
+      "af_available": 3073
+    },
+    {
+      "star_threshold": 0,
+      "label": 1,
+      "n": 1020,
+      "af_available": 425
+    },
+    {
+      "star_threshold": 1,
+      "label": 0,
+      "n": 3326,
+      "af_available": 2972
+    },
+    {
+      "star_threshold": 1,
+      "label": 1,
+      "n": 853,
+      "af_available": 370
+    },
+    {
+      "star_threshold": 2,
+      "label": 0,
+      "n": 1041,
+      "af_available": 1016
+    },
+    {
+      "star_threshold": 2,
+      "label": 1,
+      "n": 340,
+      "af_available": 223
+    }
+  ],
+  "genes": {
+    "clinvar": {
+      "by_label": [
+        {
+          "label": 0,
+          "no_gene": 0,
+          "multiple_genes": 9,
+          "distinct_genes": 346
+        },
+        {
+          "label": 1,
+          "no_gene": 0,
+          "multiple_genes": 5,
+          "distinct_genes": 103
+        }
+      ],
+      "label_overlap": {
+        "both_labels": 93,
+        "only_benign": 253,
+        "only_pathogenic": 10
+      },
+      "top_genes": [
+        {
+          "gene": "EP300",
+          "n": 271,
+          "benign": 224,
+          "pathogenic": 47
+        },
+        {
+          "gene": "ARSA",
+          "n": 186,
+          "benign": 9,
+          "pathogenic": 177
+        },
+        {
+          "gene": "TCF20",
+          "n": 155,
+          "benign": 151,
+          "pathogenic": 4
+        },
+        {
+          "gene": "MYH9",
+          "n": 135,
+          "benign": 91,
+          "pathogenic": 44
+        },
+        {
+          "gene": "TUBGCP6",
+          "n": 107,
+          "benign": 101,
+          "pathogenic": 6
+        },
+        {
+          "gene": "CELSR1",
+          "n": 88,
+          "benign": 87,
+          "pathogenic": 1
+        },
+        {
+          "gene": "TRIOBP",
+          "n": 84,
+          "benign": 82,
+          "pathogenic": 2
+        },
+        {
+          "gene": "DEPDC5",
+          "n": 82,
+          "benign": 69,
+          "pathogenic": 13
+        },
+        {
+          "gene": "SHANK3",
+          "n": 79,
+          "benign": 62,
+          "pathogenic": 17
+        },
+        {
+          "gene": "PLA2G6",
+          "n": 74,
+          "benign": 9,
+          "pathogenic": 65
+        }
+      ]
+    },
+    "dbnsfp": {
+      "by_label": [
+        {
+          "label": 0,
+          "no_gene": 0,
+          "multiple_genes": 38,
+          "distinct_genes": 351
+        },
+        {
+          "label": 1,
+          "no_gene": 0,
+          "multiple_genes": 8,
+          "distinct_genes": 100
+        }
+      ],
+      "label_overlap": {
+        "both_labels": 91,
+        "only_benign": 260,
+        "only_pathogenic": 9
+      },
+      "top_genes": [
+        {
+          "gene": "EP300",
+          "n": 271,
+          "benign": 224,
+          "pathogenic": 47
+        },
+        {
+          "gene": "ARSA",
+          "n": 186,
+          "benign": 9,
+          "pathogenic": 177
+        },
+        {
+          "gene": "TCF20",
+          "n": 155,
+          "benign": 151,
+          "pathogenic": 4
+        },
+        {
+          "gene": "MYH9",
+          "n": 135,
+          "benign": 91,
+          "pathogenic": 44
+        },
+        {
+          "gene": "TUBGCP6",
+          "n": 107,
+          "benign": 101,
+          "pathogenic": 6
+        },
+        {
+          "gene": "CELSR1",
+          "n": 88,
+          "benign": 87,
+          "pathogenic": 1
+        },
+        {
+          "gene": "TRIOBP",
+          "n": 84,
+          "benign": 82,
+          "pathogenic": 2
+        },
+        {
+          "gene": "DEPDC5",
+          "n": 82,
+          "benign": 69,
+          "pathogenic": 13
+        },
+        {
+          "gene": "SHANK3",
+          "n": 79,
+          "benign": 62,
+          "pathogenic": 17
+        },
+        {
+          "gene": "PLA2G6",
+          "n": 74,
+          "benign": 9,
+          "pathogenic": 65
+        }
+      ]
+    }
+  },
+  "disjoint_source_gene_symbols": [
+    {
+      "label": 0,
+      "disjoint_gene_symbols": 24
+    },
+    {
+      "label": 1,
+      "disjoint_gene_symbols": 1
+    }
+  ],
+  "correlations": {
+    "all": [
+      {
+        "x": "gerp_rs",
+        "y": "phylop100",
+        "n": 4458,
+        "pearson": 0.7425547211063502,
+        "spearman": 0.8460196565481576
+      },
+      {
+        "x": "gerp_rs",
+        "y": "phastcons100",
+        "n": 4458,
+        "pearson": 0.7096674638855177,
+        "spearman": 0.7692476010768534
+      },
+      {
+        "x": "gerp_rs",
+        "y": "siphy_logodds",
+        "n": 4453,
+        "pearson": 0.5619908834884142,
+        "spearman": 0.699223325288276
+      },
+      {
+        "x": "gerp_rs",
+        "y": "gnomad_pass_af",
+        "n": 3495,
+        "pearson": -0.0002730231409256804,
+        "spearman": -0.023809511488574922
+      },
+      {
+        "x": "phylop100",
+        "y": "phastcons100",
+        "n": 4463,
+        "pearson": 0.739359249944933,
+        "spearman": 0.8805157670975176
+      },
+      {
+        "x": "phylop100",
+        "y": "siphy_logodds",
+        "n": 4454,
+        "pearson": 0.7094618881808784,
+        "spearman": 0.7027287826162599
+      },
+      {
+        "x": "phylop100",
+        "y": "gnomad_pass_af",
+        "n": 3498,
+        "pearson": -0.03795704690014072,
+        "spearman": -0.06314899588717789
+      },
+      {
+        "x": "phastcons100",
+        "y": "siphy_logodds",
+        "n": 4454,
+        "pearson": 0.5821304098863073,
+        "spearman": 0.6344872534383783
+      },
+      {
+        "x": "phastcons100",
+        "y": "gnomad_pass_af",
+        "n": 3498,
+        "pearson": -0.01591063458828416,
+        "spearman": -0.07398536283403212
+      },
+      {
+        "x": "siphy_logodds",
+        "y": "gnomad_pass_af",
+        "n": 3492,
+        "pearson": -0.077113220148441,
+        "spearman": -0.12130078093441199
+      }
+    ],
+    "benign": [
+      {
+        "x": "gerp_rs",
+        "y": "phylop100",
+        "n": 3438,
+        "pearson": 0.7317825468663133,
+        "spearman": 0.8392712130325664
+      },
+      {
+        "x": "gerp_rs",
+        "y": "phastcons100",
+        "n": 3438,
+        "pearson": 0.661354794583682,
+        "spearman": 0.7366310648484591
+      },
+      {
+        "x": "gerp_rs",
+        "y": "siphy_logodds",
+        "n": 3433,
+        "pearson": 0.46867110474150153,
+        "spearman": 0.5623574780824445
+      },
+      {
+        "x": "gerp_rs",
+        "y": "gnomad_pass_af",
+        "n": 3070,
+        "pearson": 0.018333424978934063,
+        "spearman": 0.11379851483675925
+      },
+      {
+        "x": "phylop100",
+        "y": "phastcons100",
+        "n": 3443,
+        "pearson": 0.7241956908482398,
+        "spearman": 0.867534368322486
+      },
+      {
+        "x": "phylop100",
+        "y": "siphy_logodds",
+        "n": 3434,
+        "pearson": 0.6261146598072111,
+        "spearman": 0.5854553498224824
+      },
+      {
+        "x": "phylop100",
+        "y": "gnomad_pass_af",
+        "n": 3073,
+        "pearson": -0.012465335557567087,
+        "spearman": 0.09969847203054555
+      },
+      {
+        "x": "phastcons100",
+        "y": "siphy_logodds",
+        "n": 3434,
+        "pearson": 0.5077152803105239,
+        "spearman": 0.5393441011670871
+      },
+      {
+        "x": "phastcons100",
+        "y": "gnomad_pass_af",
+        "n": 3073,
+        "pearson": 0.0029982040818478327,
+        "spearman": 0.05372049369545406
+      },
+      {
+        "x": "siphy_logodds",
+        "y": "gnomad_pass_af",
+        "n": 3067,
+        "pearson": -0.06391806069493597,
+        "spearman": -0.018573700323528022
+      }
+    ],
+    "pathogenic": [
+      {
+        "x": "gerp_rs",
+        "y": "phylop100",
+        "n": 1020,
+        "pearson": 0.5949885686519207,
+        "spearman": 0.49013000746578705
+      },
+      {
+        "x": "gerp_rs",
+        "y": "phastcons100",
+        "n": 1020,
+        "pearson": 0.5415549330483744,
+        "spearman": 0.3821104698173744
+      },
+      {
+        "x": "gerp_rs",
+        "y": "siphy_logodds",
+        "n": 1020,
+        "pearson": 0.6317871030730621,
+        "spearman": 0.6792939856098807
+      },
+      {
+        "x": "gerp_rs",
+        "y": "gnomad_pass_af",
+        "n": 425,
+        "pearson": 0.007235611968226137,
+        "spearman": 0.009858010650419005
+      },
+      {
+        "x": "phylop100",
+        "y": "phastcons100",
+        "n": 1020,
+        "pearson": 0.5358452871739274,
+        "spearman": 0.55994359521191
+      },
+      {
+        "x": "phylop100",
+        "y": "siphy_logodds",
+        "n": 1020,
+        "pearson": 0.6569905668827347,
+        "spearman": 0.5894625156789212
+      },
+      {
+        "x": "phylop100",
+        "y": "gnomad_pass_af",
+        "n": 425,
+        "pearson": -0.0329872082835287,
+        "spearman": -0.06384921765645124
+      },
+      {
+        "x": "phastcons100",
+        "y": "siphy_logodds",
+        "n": 1020,
+        "pearson": 0.4312961077244363,
+        "spearman": 0.4072405589177925
+      },
+      {
+        "x": "phastcons100",
+        "y": "gnomad_pass_af",
+        "n": 425,
+        "pearson": 0.00844500630945078,
+        "spearman": -0.05437214708115115
+      },
+      {
+        "x": "siphy_logodds",
+        "y": "gnomad_pass_af",
+        "n": 425,
+        "pearson": -6.084730410237352e-05,
+        "spearman": 0.021424220304485635
+      }
+    ]
+  },
+  "input_parquet_sha256": "9466eeb664409c6aabe574f38052a864664017e74d4613883aadebdbeebf02e2"
+}
