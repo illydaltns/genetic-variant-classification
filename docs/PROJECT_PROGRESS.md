@@ -41,3 +41,9 @@ ClinVar, dbNSFP ve bağımsız gnomAD GRCh38 kromozom 22’de birleştirildi. Ç
 4.463 missense adayında sınıf ve gen dağılımı, gnomAD kapsaması, klinik inceleme eşiği duyarlılığı, eksik değerler ve özellik korelasyonları ölçüldü. Sonraki aşama gen bazlı ayrımın, eksik değer yönetiminin ve özellik deneylerinin tasarlanmasıdır.
 
 [Aşama 05 raporu](../reports/eda/integration/CHR22_BIRLESIK_ON_ANALIZ_RAPORU.md)
+
+## Aşama 06 · Model verisi ve deney ayrımları
+
+4.463 aday için rastgele tabakalı ve gen bazlı eğitim, doğrulama ve test ayrımları üretildi. Gen bazlı bölümlerde gen, transkript, protein ve bağlı bileşen örtüşmesi sıfırdır. Eksik sayısal değerlerin doldurulması her protokolün eğitim bölümüne göre hesaplandı. Biyolojik özellikler, frekans ve frekans eksikliği için dört deney tanımlandı.
+
+[Aşama 06 raporu](../reports/modeling/CHR22_VERI_HAZIRLAMA_RAPORU.md)

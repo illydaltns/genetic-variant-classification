@@ -8,7 +8,7 @@ Bilgisayar mühendisliği bitirme projesi, insan missense SNV’lerinin klinik p
 - dbNSFP 4.1a, 16 Haziran 2020, akademik kromozom 22 pilotu. Aşama 02 tamamlandı. 1.731.139 satır, 367 sütun, 1.713.387 benzersiz anahtar, 1.578.711 hizalanmış missense adayı ve 17 grafik.
 - NCBI RefSeq NC_000022.11, GRCh38.p14 kromozom 22, 50.818.468 baz. Referans doğrulaması ClinVar, dbNSFP ve gnomAD için ayrı yürütüldü.
 - gnomAD v4.1.1 Exomes, GRCh38 kromozom 22. Aşama 03 bağımsız ön analizi tamamlandı.
-- Aşama 04’te kromozom 22 pilot entegrasyonu ve Aşama 05’te birleşik keşifsel analiz tamamlandı. Veri hazırlama, özellik seçimi ve model eğitimi planlanan aşamalardır.
+- Aşama 04’te kromozom 22 pilot entegrasyonu, Aşama 05’te birleşik keşifsel analiz ve Aşama 06’da ilk model verisi hazırlığı tamamlandı. Model eğitimi ve değerlendirmesi planlanan aşamalardır.
 
 [Veri indirme ve lisans kılavuzu](docs/DATA_DOWNLOAD_GUIDE.md) · [Kaynak manifesti](configs/data_sources.json) · [Proje ilerlemesi](docs/PROJECT_PROGRESS.md)
 
@@ -61,6 +61,8 @@ gnomAD ön analizini bağımsız çalıştırmak için gnomAD ve referans girdil
 Kromozom 22 entegrasyonu için sabit ham kaynakları indirdikten sonra `python scripts/build_chr22_integration.py` çalıştırın. [Eşleştirme ve transkript kuralları](docs/CHR22_INTEGRATION.md) · [Entegrasyon raporu](reports/eda/integration/CHR22_ENTEGRASYON_RAPORU.md)
 
 Birleşik keşifsel analiz için `python scripts/chr22_combined_eda.py` çalıştırın. [Birleşik ön analiz raporu](reports/eda/integration/CHR22_BIRLESIK_ON_ANALIZ_RAPORU.md)
+
+Rastgele ve gen bazlı model ayrımlarını hazırlamak için `python scripts/prepare_chr22_model_data.py` çalıştırın. [Model verisi hazırlığı ve özellik deneyleri](reports/modeling/CHR22_VERI_HAZIRLAMA_RAPORU.md)
 
 ## Klasörler ve sonuçlar
 
