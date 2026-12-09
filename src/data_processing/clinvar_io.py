@@ -27,7 +27,7 @@ def ident(column):
     return '"' + column.replace('"', '""') + '"'
 
 
-def load_raw(db, verify_gzip=True):
+def load_raw(db, verify_gzip=True, chromosome=None):
     pinned = json.loads((ROOT / 'configs/data_sources.json').read_text(encoding='utf-8'))['clinvar']
     path = ROOT / pinned['path']
     original_hash = sha(path)
@@ -55,9 +55,10 @@ def load_raw(db, verify_gzip=True):
     else:
         metadata.update(archive_version=None, archive_release_date=None)
     schema = '{' + ','.join(sql_string(col) + ":'VARCHAR'" for col in columns) + '}'
+    predicate = f" WHERE trim(Chromosome)={sql_string(chromosome)}" if chromosome is not None else ""
     db.execute(f"""CREATE TABLE raw AS SELECT * FROM read_csv({sql_string(path)},
                columns={schema}, delim='\t', header=true, quote='', escape='',
-               force_not_null={json.dumps(columns)}, parallel=false, auto_detect=false)""")
+               force_not_null={json.dumps(columns)}, parallel=false, auto_detect=false){predicate}""")
     return path, metadata, columns
 
 

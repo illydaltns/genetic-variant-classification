@@ -29,3 +29,9 @@ dbNSFP v4.1a kromozom 22 verisinin tamamı bağımsız analiz edildi. dbNSFP ile
 gnomAD v4.1.1 Exomes GRCh38 kromozom 22 VCF’sinin tamamı incelendi. Filtre durumları, alel türleri, anahtar tekrarları, AC/AN/AF kalitesi ve SNV referans uyumu belgelendi. Bir sonraki aşama ClinVar, dbNSFP ve gnomAD için eşleştirme ve transkript kurallarının belirlenmesidir.
 
 [Aşama 03 raporu](../reports/eda/gnomad/GNOMAD_ON_ANALIZ_RAPORU.md)
+
+## Aşama 04 · Kromozom 22 pilot entegrasyonu
+
+ClinVar, dbNSFP ve bağımsız gnomAD GRCh38 kromozom 22’de birleştirildi. Çıktı ClinVar anahtarı başına bir satır içerir. Missense kohortu, transkript seçimi ve gnomAD frekans kapsamı sınıf bazında belgelenmiştir. Sonraki aşama birleşik veri setinin keşifsel analizidir.
+
+[Entegrasyon kuralları](CHR22_INTEGRATION.md) · [Aşama 04 raporu](../reports/eda/integration/CHR22_ENTEGRASYON_RAPORU.md)

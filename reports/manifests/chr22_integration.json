@@ -1,0 +1,50 @@
+{
+  "scope": "human GRCh38 chr22",
+  "policy": "chr22 integration v1",
+  "by_label": [
+    {
+      "label": 0,
+      "clinvar_candidates": 29452,
+      "reference_match": 29451,
+      "dbnsfp_key_match": 3491,
+      "missense_cohort": 3443,
+      "missense_min_one_star": 3326,
+      "missense_min_two_stars": 1041,
+      "missense_multiple_transcripts": 2219,
+      "missense_selected_canonical": 3148,
+      "transcript_conflict_keys": 0,
+      "conservation_conflict_keys": 0,
+      "gnomad_key_match": 23146,
+      "cohort_gnomad_not_observed": 239,
+      "cohort_gnomad_filtered": 131,
+      "cohort_gnomad_pass_no_af": 0,
+      "cohort_gnomad_pass_af": 3073,
+      "cohort_gerp_missing": 5,
+      "cohort_phylop_missing": 0,
+      "cohort_phastcons_missing": 0,
+      "cohort_siphy_missing": 9
+    },
+    {
+      "label": 1,
+      "clinvar_candidates": 3628,
+      "reference_match": 3628,
+      "dbnsfp_key_match": 3540,
+      "missense_cohort": 1020,
+      "missense_min_one_star": 853,
+      "missense_min_two_stars": 340,
+      "missense_multiple_transcripts": 830,
+      "missense_selected_canonical": 992,
+      "transcript_conflict_keys": 0,
+      "conservation_conflict_keys": 0,
+      "gnomad_key_match": 1617,
+      "cohort_gnomad_not_observed": 541,
+      "cohort_gnomad_filtered": 54,
+      "cohort_gnomad_pass_no_af": 0,
+      "cohort_gnomad_pass_af": 425,
+      "cohort_gerp_missing": 0,
+      "cohort_phylop_missing": 0,
+      "cohort_phastcons_missing": 0,
+      "cohort_siphy_missing": 0
+    }
+  ]
+}
