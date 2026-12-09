@@ -2,7 +2,7 @@
 
 ## Git durumu
 
-İnceleme başlangıcında proje Git deposu değildi. Önceki commit, izlenen dosya, uzak depo veya büyük dosya geçmişi bulunamadı. Yerel depo main dalıyla başlatıldı. GitHub hesabı veya uzak adres tanımlı değildir. Paylaşım için önerilen isim genetic-variant-classification ve görünürlük private. İlk yerel commit kişisel hesap içermeyen proje yazarı kimliğiyle hazırlanır.
+İnceleme başlangıcında proje Git deposu değildi. Önceki commit, izlenen dosya, uzak depo veya büyük dosya geçmişi bulunamadı. Yerel depo main dalıyla başlatıldı. GitHub hesabı veya uzak adres tanımlı değildir. Paylaşım için önerilen isim genetic-variant-classification ve görünürlük private. İlk yerel commit ffa3bf9, kişisel hesap içermeyen proje yazarı kimliğiyle oluşturuldu.
 
 ## Taşınabilirlik ve kurulum
 
@@ -26,11 +26,11 @@ Sabitlenen resmi kaynaklar, hash değerleri, boyutlar ve referans erişim numara
 
 Farklı konumdaki yalıtılmış Windows proje kopyasında yeni Python 3.12 sanal ortamına sabit paketler kuruldu. PowerShell kurulumu, pip check, 11 birim testi ve proje Jupyter çekirdeği geçti. Taşınmış dizindeki test Notebook’u başarıyla yürütüldü. Dört gerçek kaynak yeniden indirilmeden SHA-256 ve ilgili MD5 ile doğrulandı. Resmi dbNSFP README dosyası ayrıca temiz konuma indirildi, doğrulandı ve ikinci çağrıda yeniden kullanıldı. Rapor bağlantıları ve Notebook yapıları denetlendi.
 
-Git Bash sözdizimi denemesi bu Windows çalışma ortamında tamamlanamadı. Linux ve macOS kurulumları doğrulanmadı. Büyük kaynakların tam ağdan indirilmesi ve tam bilimsel iş akışları temiz ortam testinde yeniden çalıştırılmadı. Yerel veri kopyalama denemesinde sabit bağlantı oluşturma yetkisi yoktu; doğrulama, mevcut dosyaları salt okunur açarak tamamlandı.
+Git Bash sözdizimi ve kabuk tabanlı yerel Git aktarımı, Windows ortamında MSYS başlatma hatasıyla durdu. Yerel Git bundle üzerinden main dalı ayrı konuma klonlandı ve 11 test başarılı oldu. Linux ve macOS kurulumları doğrulanmadı. Büyük kaynakların tam ağdan indirilmesi ve tam bilimsel iş akışları temiz ortam testinde yeniden çalıştırılmadı. Yerel veri kopyalama denemesinde sabit bağlantı oluşturma yetkisi yoktu; doğrulama, mevcut dosyaları salt okunur açarak tamamlandı.
 
 ## Paylaşım kararı
 
-Paylaşım adaylarının toplamı yaklaşık 17,2 MiB. Yerel commit main dalında hazırlanır.
+Paylaşım adaylarının toplamı yaklaşık 17,2 MiB. Ana dalın ilk commit’inde 188 dosya ve 18.039.799 bayt vardı. En büyük dosya 5.325.575 bayt.
 
 Yerel hazırlık ve temiz Windows doğrulaması tamamlandı. Uzak depo bağlanması, davetler ve push için depo sahibi bilgisi ve ayrı kullanıcı onayı bekleniyor.
 
