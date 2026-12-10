@@ -1,0 +1,425 @@
+{
+  "release": "gnomAD v4.1.1 Exomes",
+  "assembly": "GRCh38",
+  "scope": "chr22, all rows including records with filters",
+  "first_observed_position": 10736024,
+  "last_observed_position": 50801335,
+  "vcf_rows": 4845199,
+  "multiallelic_rows": 0,
+  "alternate_alleles": 4845199,
+  "unique_allele_keys": 4845199,
+  "keys_with_multiple_occurrences": 0,
+  "extra_key_occurrences": 0,
+  "filter_by_vcf_row": {
+    "AC0": 2323443,
+    "AC0;AS_VQSR": 678117,
+    "AC0;AS_VQSR;InbreedingCoeff": 13,
+    "AC0;InbreedingCoeff": 81,
+    "AS_VQSR": 221708,
+    "AS_VQSR;InbreedingCoeff": 118,
+    "InbreedingCoeff": 133,
+    "PASS": 1621586
+  },
+  "allele_types": {
+    "SNV": 4442419,
+    "length_changing": 402780
+  },
+  "pass_allele_types": {
+    "SNV": 1478349,
+    "length_changing": 143237
+  },
+  "snv_reference_validation": {
+    "match": 4442419
+  },
+  "pass_snv_reference_validation": {
+    "match": 1478349
+  },
+  "info_quality": {
+    "AC": {
+      "expected": 4845199,
+      "valid": 4845199,
+      "zero": 3001654,
+      "missing": 0,
+      "invalid": 0,
+      "unusable": 0,
+      "wrong_cardinality_rows": 0
+    },
+    "AN": {
+      "expected": 4845199,
+      "valid": 4845199,
+      "zero": 27382,
+      "missing": 0,
+      "invalid": 0,
+      "unusable": 0,
+      "wrong_cardinality_rows": 0
+    },
+    "AF": {
+      "expected": 4845199,
+      "valid": 4817817,
+      "zero": 2974272,
+      "missing": 27382,
+      "invalid": 0,
+      "unusable": 0,
+      "wrong_cardinality_rows": 0
+    }
+  },
+  "pass_info_quality": {
+    "AC": {
+      "expected": 1621586,
+      "valid": 1621586,
+      "zero": 0,
+      "missing": 0,
+      "invalid": 0,
+      "unusable": 0,
+      "wrong_cardinality_rows": 0
+    },
+    "AN": {
+      "expected": 1621586,
+      "valid": 1621586,
+      "zero": 0,
+      "missing": 0,
+      "invalid": 0,
+      "unusable": 0,
+      "wrong_cardinality_rows": 0
+    },
+    "AF": {
+      "expected": 1621586,
+      "valid": 1621586,
+      "zero": 0,
+      "missing": 0,
+      "invalid": 0,
+      "unusable": 0,
+      "wrong_cardinality_rows": 0
+    }
+  },
+  "ac_an_af_consistency": {
+    "ac_an_evaluable_alleles": 4845199,
+    "ac_greater_than_an": 0,
+    "an_zero_alleles": 27382,
+    "af_present_when_an_zero": 0,
+    "af_ratio_evaluable_alleles": 4817817,
+    "af_ratio_discrepant": 0
+  },
+  "af_bins": {
+    "zero": 2974272,
+    "lt_0.0001": 1737413,
+    "lt_0.001": 59014,
+    "lt_0.01": 22717,
+    "ge_0.01": 24401
+  },
+  "pass_af_bins": {
+    "zero": 0,
+    "lt_0.0001": 1533231,
+    "lt_0.001": 49501,
+    "lt_0.01": 18465,
+    "ge_0.01": 20389
+  },
+  "position_windows": [
+    {
+      "start": 1,
+      "end": 1000000,
+      "vcf_rows": 0,
+      "pass_rows": 0
+    },
+    {
+      "start": 1000001,
+      "end": 2000000,
+      "vcf_rows": 0,
+      "pass_rows": 0
+    },
+    {
+      "start": 2000001,
+      "end": 3000000,
+      "vcf_rows": 0,
+      "pass_rows": 0
+    },
+    {
+      "start": 3000001,
+      "end": 4000000,
+      "vcf_rows": 0,
+      "pass_rows": 0
+    },
+    {
+      "start": 4000001,
+      "end": 5000000,
+      "vcf_rows": 0,
+      "pass_rows": 0
+    },
+    {
+      "start": 5000001,
+      "end": 6000000,
+      "vcf_rows": 0,
+      "pass_rows": 0
+    },
+    {
+      "start": 6000001,
+      "end": 7000000,
+      "vcf_rows": 0,
+      "pass_rows": 0
+    },
+    {
+      "start": 7000001,
+      "end": 8000000,
+      "vcf_rows": 0,
+      "pass_rows": 0
+    },
+    {
+      "start": 8000001,
+      "end": 9000000,
+      "vcf_rows": 0,
+      "pass_rows": 0
+    },
+    {
+      "start": 9000001,
+      "end": 10000000,
+      "vcf_rows": 0,
+      "pass_rows": 0
+    },
+    {
+      "start": 10000001,
+      "end": 11000000,
+      "vcf_rows": 6229,
+      "pass_rows": 950
+    },
+    {
+      "start": 11000001,
+      "end": 12000000,
+      "vcf_rows": 2466,
+      "pass_rows": 61
+    },
+    {
+      "start": 12000001,
+      "end": 13000000,
+      "vcf_rows": 6165,
+      "pass_rows": 792
+    },
+    {
+      "start": 13000001,
+      "end": 14000000,
+      "vcf_rows": 0,
+      "pass_rows": 0
+    },
+    {
+      "start": 14000001,
+      "end": 15000000,
+      "vcf_rows": 0,
+      "pass_rows": 0
+    },
+    {
+      "start": 15000001,
+      "end": 16000000,
+      "vcf_rows": 50336,
+      "pass_rows": 2744
+    },
+    {
+      "start": 16000001,
+      "end": 17000000,
+      "vcf_rows": 73945,
+      "pass_rows": 19310
+    },
+    {
+      "start": 17000001,
+      "end": 18000000,
+      "vcf_rows": 147495,
+      "pass_rows": 49375
+    },
+    {
+      "start": 18000001,
+      "end": 19000000,
+      "vcf_rows": 122499,
+      "pass_rows": 11866
+    },
+    {
+      "start": 19000001,
+      "end": 20000000,
+      "vcf_rows": 200715,
+      "pass_rows": 77447
+    },
+    {
+      "start": 20000001,
+      "end": 21000000,
+      "vcf_rows": 238961,
+      "pass_rows": 88926
+    },
+    {
+      "start": 21000001,
+      "end": 22000000,
+      "vcf_rows": 196299,
+      "pass_rows": 45179
+    },
+    {
+      "start": 22000001,
+      "end": 23000000,
+      "vcf_rows": 156576,
+      "pass_rows": 44544
+    },
+    {
+      "start": 23000001,
+      "end": 24000000,
+      "vcf_rows": 206221,
+      "pass_rows": 60565
+    },
+    {
+      "start": 24000001,
+      "end": 25000000,
+      "vcf_rows": 161004,
+      "pass_rows": 60139
+    },
+    {
+      "start": 25000001,
+      "end": 26000000,
+      "vcf_rows": 114813,
+      "pass_rows": 33448
+    },
+    {
+      "start": 26000001,
+      "end": 27000000,
+      "vcf_rows": 88170,
+      "pass_rows": 31474
+    },
+    {
+      "start": 27000001,
+      "end": 28000000,
+      "vcf_rows": 52121,
+      "pass_rows": 12206
+    },
+    {
+      "start": 28000001,
+      "end": 29000000,
+      "vcf_rows": 43599,
+      "pass_rows": 16342
+    },
+    {
+      "start": 29000001,
+      "end": 30000000,
+      "vcf_rows": 169490,
+      "pass_rows": 63159
+    },
+    {
+      "start": 30000001,
+      "end": 31000000,
+      "vcf_rows": 197195,
+      "pass_rows": 71035
+    },
+    {
+      "start": 31000001,
+      "end": 32000000,
+      "vcf_rows": 187703,
+      "pass_rows": 73859
+    },
+    {
+      "start": 32000001,
+      "end": 33000000,
+      "vcf_rows": 85912,
+      "pass_rows": 33542
+    },
+    {
+      "start": 33000001,
+      "end": 34000000,
+      "vcf_rows": 23414,
+      "pass_rows": 5708
+    },
+    {
+      "start": 34000001,
+      "end": 35000000,
+      "vcf_rows": 12760,
+      "pass_rows": 1687
+    },
+    {
+      "start": 35000001,
+      "end": 36000000,
+      "vcf_rows": 87462,
+      "pass_rows": 27968
+    },
+    {
+      "start": 36000001,
+      "end": 37000000,
+      "vcf_rows": 135483,
+      "pass_rows": 48427
+    },
+    {
+      "start": 37000001,
+      "end": 38000000,
+      "vcf_rows": 266555,
+      "pass_rows": 92604
+    },
+    {
+      "start": 38000001,
+      "end": 39000000,
+      "vcf_rows": 220026,
+      "pass_rows": 71071
+    },
+    {
+      "start": 39000001,
+      "end": 40000000,
+      "vcf_rows": 158189,
+      "pass_rows": 55480
+    },
+    {
+      "start": 40000001,
+      "end": 41000000,
+      "vcf_rows": 110060,
+      "pass_rows": 41302
+    },
+    {
+      "start": 41000001,
+      "end": 42000000,
+      "vcf_rows": 206568,
+      "pass_rows": 88821
+    },
+    {
+      "start": 42000001,
+      "end": 43000000,
+      "vcf_rows": 158695,
+      "pass_rows": 53536
+    },
+    {
+      "start": 43000001,
+      "end": 44000000,
+      "vcf_rows": 123578,
+      "pass_rows": 47895
+    },
+    {
+      "start": 44000001,
+      "end": 45000000,
+      "vcf_rows": 128793,
+      "pass_rows": 30449
+    },
+    {
+      "start": 45000001,
+      "end": 46000000,
+      "vcf_rows": 118347,
+      "pass_rows": 39799
+    },
+    {
+      "start": 46000001,
+      "end": 47000000,
+      "vcf_rows": 152960,
+      "pass_rows": 56691
+    },
+    {
+      "start": 47000001,
+      "end": 48000000,
+      "vcf_rows": 29166,
+      "pass_rows": 1900
+    },
+    {
+      "start": 48000001,
+      "end": 49000000,
+      "vcf_rows": 24583,
+      "pass_rows": 3378
+    },
+    {
+      "start": 49000001,
+      "end": 50000000,
+      "vcf_rows": 83937,
+      "pass_rows": 23450
+    },
+    {
+      "start": 50000001,
+      "end": 50818468,
+      "vcf_rows": 296709,
+      "pass_rows": 134457
+    }
+  ]
+}

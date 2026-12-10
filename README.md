@@ -6,8 +6,9 @@ Bilgisayar mühendisliği bitirme projesi, insan missense SNV’lerinin klinik p
 
 - ClinVar Aralık 2026 arşivi, germline klinik etiket kaynağı. Aşama 01–01.2 tamamlandı. 9.356.507 ham satır, 1.544.531 benzersiz GRCh38 aday SNV ve 18 grafik.
 - dbNSFP 4.1a, 16 Haziran 2020, akademik kromozom 22 pilotu. Aşama 02 tamamlandı. 1.731.139 satır, 367 sütun, 1.713.387 benzersiz anahtar, 1.578.711 hizalanmış missense adayı ve 17 grafik.
-- NCBI RefSeq NC_000022.11, GRCh38.p14 kromozom 22, 50.818.468 baz. Referans doğrulaması dbNSFP ve ClinVar için ayrı yapıldı.
-- Bağımsız gnomAD, veri entegrasyonu ve model eğitimi planlanan aşamalardır.
+- NCBI RefSeq NC_000022.11, GRCh38.p14 kromozom 22, 50.818.468 baz. Referans doğrulaması ClinVar, dbNSFP ve gnomAD için ayrı yürütüldü.
+- gnomAD v4.1.1 Exomes, GRCh38 kromozom 22. Aşama 03 bağımsız ön analizi tamamlandı.
+- Aşama 04–07 kapsamında kromozom 22 entegrasyonu, birleşik keşifsel analiz, model verisi hazırlığı ve üç modelin karşılaştırılması tamamlandı. SHAP analizi sıradaki aşamadır.
 
 [Veri indirme ve lisans kılavuzu](docs/DATA_DOWNLOAD_GUIDE.md) · [Kaynak manifesti](configs/data_sources.json) · [Proje ilerlemesi](docs/PROJECT_PROGRESS.md)
 
@@ -39,11 +40,12 @@ Komutlar etkin proje sanal ortamında çalıştırılır.
 python scripts/download_data.py clinvar
 python scripts/download_data.py dbnsfp
 python scripts/download_data.py reference
+python scripts/download_data.py gnomad
 python scripts/verify_data.py all
 python -m unittest discover -s tests -v
 ```
 
-Üç kaynağı birlikte almak için `python scripts/download_data.py all` kullanın. Doğrulanmış yerel dosyalar yeniden indirilmez.
+Manifestteki tüm kaynaklar için `python scripts/download_data.py all` kullanın. gnomAD kromozom 22 VCF dosyası yaklaşık 5,08 GB’dır. Doğrulanmış yerel dosyalar yeniden indirilmez.
 
 Yayımlanmış sonuçları güncellemek istediğinizde:
 
@@ -54,6 +56,16 @@ python scripts/run_pipeline.py dbnsfp --replace
 
 Her iki aşama için `python scripts/run_pipeline.py all --replace` kullanın. `figures --replace` ve `notebooks --replace` yalnızca mevcut yerel ara çıktıların sunumunu yeniler. Windows’ta etkinleştirme engellenirse aynı komutları `.venv\Scripts\python.exe` ile çalıştırabilirsiniz. Kurulumun seçtiği Python yanlışsa `scripts/setup.ps1 -Python` parametresiyle Python 3.12 yürütülebilir dosyasını belirtin. Linux/macOS için `PYTHON=python3.12 bash scripts/setup.sh` kullanılabilir.
 
+gnomAD ön analizini bağımsız çalıştırmak için gnomAD ve referans girdilerini doğrulayıp `python scripts/gnomad_chr22_eda.py --figure reports/figures/gnomad/chr22_quality.png` komutunu kullanın.
+
+Kromozom 22 entegrasyonu için sabit ham kaynakları indirdikten sonra `python scripts/build_chr22_integration.py` çalıştırın. [Eşleştirme ve transkript kuralları](docs/CHR22_INTEGRATION.md) · [Entegrasyon raporu](reports/eda/integration/CHR22_ENTEGRASYON_RAPORU.md)
+
+Birleşik keşifsel analiz için `python scripts/chr22_combined_eda.py` çalıştırın. [Birleşik ön analiz raporu](reports/eda/integration/CHR22_BIRLESIK_ON_ANALIZ_RAPORU.md)
+
+Rastgele ve gen bazlı model ayrımlarını hazırlamak için `python scripts/prepare_chr22_model_data.py` çalıştırın. [Model verisi hazırlığı ve özellik deneyleri](reports/modeling/CHR22_VERI_HAZIRLAMA_RAPORU.md)
+
+Model karşılaştırması için proje sanal ortamında `python -m pip install -r requirements-modeling.txt` ve `python scripts/train_chr22_models.py` çalıştırın. [Model karşılaştırma raporu](reports/modeling/CHR22_MODEL_KARSILASTIRMA_RAPORU.md)
+
 ## Klasörler ve sonuçlar
 
 - `configs/` sabit sürüm ve hash bildirimi. `scripts/` kurulum, indirme, doğrulama ve çalışma komutları.
@@ -63,7 +75,7 @@ Her iki aşama için `python scripts/run_pipeline.py all --replace` kullanın. `
 
 `python -m jupyterlab` ile **Python 3.12 (Genetic Variant Classification)** çekirdeğini seçin. Kayıtlı sonuçları GitHub üzerinde de görüntüleyebilirsiniz. Hücreleri yeniden yürütmek için önce yerel analiz CSV, Parquet ve ölçümlerini üretin.
 
-[ClinVar raporu](reports/eda/clinvar/CLINVAR_ON_ANALIZ_RAPORU.md) · [ClinVar doğrulama raporu](reports/eda/clinvar/ASAMA_01_1_DOGRULAMA_RAPORU.md) · [dbNSFP raporu](reports/eda/dbnsfp/DBNSFP_ON_ANALIZ_RAPORU.md) · [GitHub hazırlık raporu](reports/GITHUB_HAZIRLIK_RAPORU.md)
+[ClinVar raporu](reports/eda/clinvar/CLINVAR_ON_ANALIZ_RAPORU.md) · [ClinVar doğrulama raporu](reports/eda/clinvar/ASAMA_01_1_DOGRULAMA_RAPORU.md) · [dbNSFP raporu](reports/eda/dbnsfp/DBNSFP_ON_ANALIZ_RAPORU.md) · [gnomAD raporu](reports/eda/gnomad/GNOMAD_ON_ANALIZ_RAPORU.md) · [GitHub hazırlık raporu](reports/GITHUB_HAZIRLIK_RAPORU.md)
 
 ## Bilimsel sınırlılıklar ve atıf
 

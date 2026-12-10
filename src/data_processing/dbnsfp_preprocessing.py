@@ -8,7 +8,7 @@ import pyarrow.parquet as pq
 
 from .clinvar_io import ROOT, sha, sql_string
 from .dbnsfp_io import CACHE, INTERIM, TABLES
-from .dbnsfp_transcripts import CORE, MISSING, aligned, consequence, ids, split
+from .dbnsfp_transcripts import CORE, MISSING, aligned_transcripts, consequence, ids
 from .reference_validation import load_reference, reference_status, variant_key
 
 PILOT=ROOT/'data/interim/clinvar/clinvar_grch38_chr22_candidates.parquet'
@@ -19,8 +19,6 @@ MISSENSE=INTERIM/'dbnsfp_chr22_missense_candidates.parquet'
 REFERENCE=INTERIM/'dbnsfp_chr22_reference_validation.parquet'
 TX_COLUMNS=['transcript','protein','aapos','aaref','aaalt','hgvsp_vep','hgvsp_snpeff','hgvsp_annovar',
             'hgvsc_vep','canonical','appris','tsl','gencode_basic','consequence']
-ALIGN=['Ensembl_proteinid','aapos','HGVSp_VEP','HGVSp_snpEff','HGVSp_ANNOVAR','HGVSc_VEP',
-       'VEP_canonical','APPRIS','TSL','GENCODE_basic']
 
 
 def annotate(seq):
@@ -45,15 +43,10 @@ def annotate(seq):
                 key=variant_key(chrom,pos,ref,alt)
                 status,base=reference_status(seq,chrom,pos,ref,alt)
                 rowid=offsets+i
-                transcript_list=split(record['Ensembl_transcriptid'])
-                lists=[]
-                for name in ALIGN:
-                    value,ok=aligned(record[name],len(transcript_list))
-                    if not ok:
-                        anomalies[name]+=1
-                    lists.append(value)
+                aligned_rows, unaligned=aligned_transcripts(record)
+                anomalies.update(unaligned)
                 consequences=set()
-                for transcript,core in zip(transcript_list,zip(*lists)):
+                for transcript,core in aligned_rows:
                     protein,aapos,vep,snpeff,annovar,hgvsc,canonical,appris,tsl,basic=core
                     aaref,aaalt=record['aaref'],record['aaalt']
                     result=consequence(aaref,aaalt,aapos,protein,transcript,(vep,snpeff,annovar))

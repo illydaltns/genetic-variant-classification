@@ -1,0 +1,48 @@
+{
+  "source": "https://storage.googleapis.com/gcp-public-data--gnomad/release/4.1.1/vcf/exomes/gnomad.exomes.v4.1.1.sites.chr22.vcf.bgz",
+  "assembly": "GRCh38",
+  "window_1_based_inclusive": "chr22:10736024-10836023",
+  "last_observed_position_in_window": 10736433,
+  "vcf_rows": 310,
+  "multiallelic_rows": 0,
+  "alternate_alleles": 310,
+  "unique_allele_keys": 310,
+  "keys_with_multiple_occurrences": 0,
+  "extra_key_occurrences": 0,
+  "filter_by_vcf_row": {
+    "AC0;AS_VQSR": 175,
+    "AS_VQSR": 21,
+    "AC0": 106,
+    "PASS": 8
+  },
+  "allele_type_counts": {
+    "SNV": 252,
+    "other": 58
+  },
+  "info_quality": {
+    "AC": {
+      "valid": 310,
+      "zero": 281,
+      "missing": 0,
+      "invalid": 0,
+      "unusable": 0,
+      "wrong_cardinality_rows": 0
+    },
+    "AN": {
+      "valid": 310,
+      "zero": 14,
+      "missing": 0,
+      "invalid": 0,
+      "unusable": 0,
+      "wrong_cardinality_rows": 0
+    },
+    "AF": {
+      "valid": 296,
+      "zero": 267,
+      "missing": 14,
+      "invalid": 0,
+      "unusable": 0,
+      "wrong_cardinality_rows": 0
+    }
+  }
+}
