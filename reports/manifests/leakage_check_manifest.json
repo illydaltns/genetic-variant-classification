@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "c_flagged_columns": [],
+    "c_high_or_uncertain": [],
+    "c_transformed_flagged": [],
+    "c_n_columns": 59,
+    "c_n_transformed": 136,
+    "d_high_or_uncertain": [
+      "Polyphen2_HDIV_score",
+      "Polyphen2_HVAR_score",
+      "FATHMM_score",
+      "MutationTaster_converted_rankscore",
+      "DEOGEN2_score",
+      "BayesDel_noAF_score"
+    ],
+    "main_tuned_set_equals_c": true,
+    "main_minus_c": [],
+    "c_minus_main": []
+  },
+  "test_n": 836,
+  "prevalence_full": 0.20454545454545456,
+  "cohort_uniprot": 188,
+  "cohort_omim": 155,
+  "post2020_test_uniprot": 0,
+  "post2020_test_omim": 1,
+  "post2020_test": 634
+}

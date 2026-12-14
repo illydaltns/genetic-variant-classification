@@ -1,0 +1,12 @@
+{
+  "outer": 5,
+  "inner": 3,
+  "trials": 25,
+  "models": [
+    "xgboost",
+    "logistic_regression"
+  ],
+  "seed": 2026,
+  "runtime_seconds": 672.7,
+  "n": 4179
+}

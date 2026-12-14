@@ -1,0 +1,7 @@
+ClinicalSignificance,1,2,3
+Benign,173,355,3
+Benign/Likely benign,0,397,0
+Likely benign,2112,284,2
+Likely pathogenic,401,68,11
+Pathogenic,112,68,2
+Pathogenic/Likely pathogenic,0,191,0

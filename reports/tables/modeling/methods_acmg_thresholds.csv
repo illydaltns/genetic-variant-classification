@@ -1,0 +1,17 @@
+score,criterion,level,posterior,threshold,resolvable
+XGBoost (iç içe CV dış kat tahminleri),PP3,Destekleyici,0.09990973673748683,0.4721883896240594,True
+XGBoost (iç içe CV dış kat tahminleri),BP4,Destekleyici,0.9811859699042071,0.010841876959899745,True
+XGBoost (iç içe CV dış kat tahminleri),PP3,Orta,0.21080810641004785,0.7172393586466161,True
+XGBoost (iç içe CV dış kat tahminleri),BP4,Orta,0.9920950189477556,0.0013373792288220547,True
+XGBoost (iç içe CV dış kat tahminleri),PP3,Güçlü,0.6073644125684464,0.9729377689223059,True
+XGBoost (iç içe CV dış kat tahminleri),BP4,Güçlü,0.9986259724788831,,False
+XGBoost (iç içe CV dış kat tahminleri),PP3,Çok güçlü,0.9810803910197667,,False
+XGBoost (iç içe CV dış kat tahminleri),BP4,Çok güçlü,0.9999589567265226,,False
+REVEL (yöntem denetimi; yüksek sızıntı riski),PP3,Destekleyici,0.09990973673748683,0.5962105263157886,True
+REVEL (yöntem denetimi; yüksek sızıntı riski),BP4,Destekleyici,0.9811859699042071,0.199,True
+REVEL (yöntem denetimi; yüksek sızıntı riski),PP3,Orta,0.21080810641004785,0.6760526315789471,True
+REVEL (yöntem denetimi; yüksek sızıntı riski),BP4,Orta,0.9920950189477556,0.026,True
+REVEL (yöntem denetimi; yüksek sızıntı riski),PP3,Güçlü,0.6073644125684464,0.856,True
+REVEL (yöntem denetimi; yüksek sızıntı riski),BP4,Güçlü,0.9986259724788831,,False
+REVEL (yöntem denetimi; yüksek sızıntı riski),PP3,Çok güçlü,0.9810803910197667,,False
+REVEL (yöntem denetimi; yüksek sızıntı riski),BP4,Çok güçlü,0.9999589567265226,,False

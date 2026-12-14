@@ -1,0 +1,31 @@
+aa_change_class,FN,FP,TN,TP
+hidrofobik → hidrofobik,2,3,95,7
+hidrofobik → negatif,0,0,3,1
+hidrofobik → polar,0,2,50,10
+hidrofobik → pozitif,1,1,4,5
+hidrofobik → özel (G),0,0,3,0
+hidrofobik → özel (P),0,0,10,5
+negatif → hidrofobik,0,0,5,0
+negatif → negatif,0,0,7,0
+negatif → polar,0,2,16,3
+negatif → pozitif,0,0,7,1
+negatif → özel (G),0,0,6,1
+polar → hidrofobik,1,1,44,8
+polar → negatif,0,0,5,1
+polar → polar,1,0,26,11
+polar → pozitif,0,1,13,8
+polar → özel (G),0,0,5,0
+polar → özel (P),0,0,3,0
+pozitif → hidrofobik,0,1,7,7
+pozitif → negatif,1,0,1,0
+pozitif → polar,1,1,53,15
+pozitif → pozitif,0,0,25,7
+pozitif → özel (G),0,0,4,2
+pozitif → özel (P),0,0,4,2
+özel (G) → hidrofobik,0,0,4,2
+özel (G) → negatif,0,2,9,3
+özel (G) → polar,0,1,15,5
+özel (G) → pozitif,2,1,7,7
+özel (P) → hidrofobik,0,1,29,4
+özel (P) → polar,0,1,14,3
+özel (P) → pozitif,0,0,7,1

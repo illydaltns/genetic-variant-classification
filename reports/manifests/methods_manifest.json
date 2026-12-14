@@ -1,0 +1,16 @@
+{
+  "n_boot": 2000,
+  "acmg_boot": 10000,
+  "prior": 0.0441,
+  "final_threshold": 0.60795163333416,
+  "cohort": {
+    "genes": 350,
+    "single_class_genes": 278,
+    "variants_in_single_class_genes": 1748,
+    "variants": 4179,
+    "genes_both": 72,
+    "variants_in_both": 2431
+  },
+  "runtime_seconds": 83.3,
+  "acmg_done": true
+}

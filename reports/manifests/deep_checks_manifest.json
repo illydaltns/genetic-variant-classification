@@ -1,0 +1,96 @@
+{
+  "duplicate_keys": 0,
+  "positions_multi_alt": 118,
+  "variants_at_multi_alt_positions": 244,
+  "positions_multi_alt_discordant": 3,
+  "protein_changes_multi": 15,
+  "variants_in_multi": 30,
+  "protein_changes_discordant": 0,
+  "protein_changes_split_gene": 0,
+  "protein_changes_split_random": 10,
+  "af_absent_by_outcome": {
+    "FN": 0.2222222222222222,
+    "FP": 0.5555555555555556,
+    "TN": 0.07484407484407485,
+    "TP": 0.46218487394957986
+  },
+  "af_zero_by_outcome": {
+    "FN": 0.1111111111111111,
+    "FP": 0.2222222222222222,
+    "TN": 0.018711018711018712,
+    "TP": 0.08403361344537816
+  },
+  "domain_share_by_outcome": {
+    "FN": 0.4444444444444444,
+    "FP": 0.3888888888888889,
+    "TN": 0.13721413721413722,
+    "TP": 0.6554621848739496
+  },
+  "shank3": {
+    "n": 74,
+    "fp": 12,
+    "fn": 0,
+    "fp_af_absent": 0.6666666666666666,
+    "fp_aapos": [
+      194,
+      299,
+      624,
+      634,
+      677,
+      812,
+      1058,
+      1287,
+      1318,
+      1507,
+      1597,
+      1636
+    ]
+  },
+  "shap_stability": {
+    "n_runs": 11,
+    "top10_intersection": [
+      "CADD_phred",
+      "CADD_raw",
+      "LIST-S2_score",
+      "gnomad_af_grpmax",
+      "gnomad_fafmax_faf95_max"
+    ],
+    "top10_frequency": {
+      "gnomad_fafmax_faf95_max": 11,
+      "CADD_raw": 11,
+      "CADD_phred": 11,
+      "gnomad_af_grpmax": 11,
+      "LIST-S2_score": 11,
+      "HUVEC_fitCons_score": 10,
+      "Eigen-raw_coding_rankscore": 9,
+      "PROVEAN_score": 9,
+      "SIFT4G_score": 6,
+      "missense_transcripts": 5,
+      "gnomad_an": 5,
+      "MutationAssessor_score": 4,
+      "gnomad_af_remaining": 4,
+      "gnomad_log10_af": 1,
+      "gnomad_af_amr": 1,
+      "LRT_score": 1
+    },
+    "kendall_mean": 0.7347018122673035,
+    "kendall_min": 0.6488547921180725,
+    "spearman_mean": 0.8831447757756411,
+    "spearman_min": 0.8099800360060718,
+    "group_mean": {
+      "G1": 0.06163374334573746,
+      "G2": 0.03221745416522026,
+      "G3": 0.14160051941871643,
+      "G4": 0.479220986366272,
+      "G5": 0.285327285528183
+    },
+    "group_std": {
+      "G1": 0.007896416820585728,
+      "G2": 0.005742304492741823,
+      "G3": 0.024046296253800392,
+      "G4": 0.027952997013926506,
+      "G5": 0.012564079836010933
+    }
+  },
+  "runtime_seconds": 85.6
+}

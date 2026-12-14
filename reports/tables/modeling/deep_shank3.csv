@@ -1,0 +1,75 @@
+variant_key,aapos,aaref,aaalt,domain,outcome,label,score,gnomad_af,stars,NumberSubmitters,ClinicalSignificance,ReviewStatus,phyloP100way_vertebrate,CADD_phred,in_2020
+22:50674678:G:C,13,V,L,"Talin, N-terminal F0 domain",TN,0,0.17240159,2.11092e-06,1,1,Likely benign,"criteria provided, single submitter",-0.674,21.6,False
+22:50676632:A:G,93,K,R,,TP,1,0.9516783,,1,1,Likely pathogenic,"criteria provided, single submitter",8.87,31.0,False
+22:50678608:C:G,121,D,E,,TN,0,0.00342139,2.80728e-05,1,1,Likely benign,"criteria provided, single submitter",-0.65,10.38,False
+22:50678666:C:G,141,P,A,Ankyrin repeat-containing domain|Ankyrin repeat-containing domain,TP,1,0.9029646,,1,2,Likely pathogenic,"criteria provided, single submitter",6.171,24.5,True
+22:50678900:C:T,194,R,W,Ankyrin repeat-containing domain|Ankyrin repeat-containing domain|Ankyrin repeat-containing domain,FP,0,0.7441312,3.37822e-05,1,1,Likely benign,"criteria provided, single submitter",2.803,25.2,False
+22:50679030:C:A,204,D,E,Ankyrin repeat-containing domain|Ankyrin repeat-containing domain|Ankyrin repeat-containing domain,TN,0,0.012360182,0.000154359,2,3,Likely benign,"criteria provided, multiple submitters, no conflicts",0.218,19.03,False
+22:50679095:G:T,226,G,V,Ankyrin repeat-containing domain|Ankyrin repeat-containing domain,TN,0,0.024383012,1.04331e-05,1,1,Likely benign,"criteria provided, single submitter",4.66,19.28,False
+22:50679152:T:C,245,I,T,Ankyrin repeat-containing domain|Ankyrin repeat-containing domain,TN,0,0.0012380749,0.48809,2,7,Benign,"criteria provided, multiple submitters, no conflicts",1.6,11.84,True
+22:50679166:G:T,250,G,C,Ankyrin repeat-containing domain|Ankyrin repeat-containing domain,TP,1,0.95915735,0.0,1,1,Likely pathogenic,"criteria provided, single submitter",9.754,28.9,True
+22:50679186:G:T,256,Q,H,Ankyrin repeat-containing domain|Ankyrin repeat-containing domain|Ankyrin repeat-containing domain,TP,1,0.950559,0.0,1,1,Likely pathogenic,"criteria provided, single submitter",7.837,36.0,True
+22:50679370:T:C,276,M,T,Ankyrin repeat-containing domain|Ankyrin repeat-containing domain|Ankyrin repeat-containing domain,TN,0,0.048747655,8.90118e-06,1,1,Likely benign,"criteria provided, single submitter",2.736,20.2,False
+22:50679383:C:G,280,N,K,Ankyrin repeat-containing domain|Ankyrin repeat-containing domain|Ankyrin repeat-containing domain,TP,1,0.6919105,,1,1,Likely pathogenic,"criteria provided, single submitter",-0.49,19.48,False
+22:50683349:G:A,299,A,T,Ankyrin repeat-containing domain|Ankyrin repeat-containing domain|Ankyrin repeat-containing domain,FP,0,0.95626694,,1,1,Likely benign,"criteria provided, single submitter",9.187,27.6,False
+22:50684597:G:A,326,A,T,Ankyrin repeat-containing domain|Ankyrin repeat-containing domain,TN,0,0.59073365,0.000134917,2,3,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",6.158,27.8,False
+22:50694847:G:A,368,R,Q,,TN,0,0.41757038,3.54585e-05,1,1,Likely benign,"criteria provided, single submitter",4.932,26.9,False
+22:50694990:G:A,416,D,N,,TN,0,0.004388862,1.82988e-05,1,1,Likely benign,"criteria provided, single submitter",1.796,14.58,False
+22:50694992:C:G,416,D,E,,TN,0,0.0044816886,1.39516e-06,1,1,Likely benign,"criteria provided, single submitter",-0.034,3.58,False
+22:50695001:C:G,419,S,R,,TN,0,0.0028880236,1.87878e-05,1,1,Likely benign,"criteria provided, single submitter",-0.059,0.105,False
+22:50695032:G:A,430,G,S,,TN,0,0.0009753318,0.000228782,2,4,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",0.271,8.405,True
+22:50697586:G:A,456,A,T,,TN,0,0.09140327,9.97079e-06,1,1,Likely benign,"criteria provided, single submitter",3.001,17.1,False
+22:50697598:C:G,460,R,G,,TN,0,0.008521445,0.000120933,2,3,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",2.541,20.4,False
+22:50697599:G:C,460,R,P,,TN,0,0.06850097,1.00557e-06,1,1,Benign,"criteria provided, single submitter",3.033,20.1,False
+22:50703893:G:C,548,R,P,,TP,1,0.970392,,1,1,Likely pathogenic,"criteria provided, single submitter",8.543,29.6,False
+22:50704839:C:T,624,R,C,PDZ domain|PDZ domain|PDZ domain,FP,0,0.8211535,2.80545e-05,2,2,Likely benign,"criteria provided, multiple submitters, no conflicts",1.553,25.9,False
+22:50704971:G:A,634,G,E,PDZ domain|PDZ domain|PDZ domain,FP,0,0.94200855,,1,1,Likely benign,"criteria provided, single submitter",4.898,26.0,False
+22:50705078:G:A,670,D,N,,TN,0,0.41877735,2.59974e-05,1,1,Likely benign,"criteria provided, single submitter",9.758,23.7,False
+22:50706074:C:T,677,P,S,,FP,0,0.9415041,0.0,1,1,Likely benign,"criteria provided, single submitter",7.707,25.9,False
+22:50706117:G:A,691,R,H,,TP,1,0.931323,7.12774e-07,1,1,Likely pathogenic,"criteria provided, single submitter",9.732,29.8,True
+22:50714943:G:A,720,A,T,,TN,0,0.016427886,0.0342551,2,8,Benign,"criteria provided, multiple submitters, no conflicts",3.137,24.0,True
+22:50714973:G:A,730,A,T,,TN,0,0.043018233,6.86359e-05,2,2,Likely benign,"criteria provided, multiple submitters, no conflicts",1.76,17.06,False
+22:50714979:G:A,732,A,T,,TN,0,0.04244768,0.000146082,2,2,Likely benign,"criteria provided, multiple submitters, no conflicts",5.11,22.2,False
+22:50720249:C:A,805,P,T,,TN,0,0.026297722,0.0,1,1,Likely benign,"criteria provided, single submitter",-0.738,0.014,False
+22:50720272:C:G,812,I,M,,FP,0,0.6471553,0.0,2,2,Likely benign,"criteria provided, multiple submitters, no conflicts",1.322,22.0,True
+22:50720795:A:G,987,T,A,,TN,0,0.4860111,0.0,1,1,Likely benign,"criteria provided, single submitter",5.15,21.9,False
+22:50720804:G:A,990,G,S,,TN,0,0.023377161,3.97197e-06,1,1,Likely benign,"criteria provided, single submitter",2.249,13.36,False
+22:50720846:C:G,1004,P,A,,TN,0,0.0009286211,0.00015726,2,5,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",1.436,7.247,True
+22:50720865:G:C,1010,G,A,,TN,0,0.56649214,0.0,1,1,Likely benign,"criteria provided, single submitter",6.257,16.59,False
+22:50720912:A:G,1026,T,A,,TN,0,0.4696272,2.19827e-06,1,1,Likely benign,"criteria provided, single submitter",4.782,23.6,False
+22:50720961:A:C,1042,D,A,,TN,0,0.11271811,2.09693e-06,2,2,Likely benign,"criteria provided, multiple submitters, no conflicts",6.735,20.5,True
+22:50721009:G:A,1058,G,E,,FP,0,0.9291945,,1,1,Likely benign,"criteria provided, single submitter",4.538,25.6,False
+22:50721095:C:T,1087,P,S,,TN,0,0.0021656395,7.28258e-05,2,2,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",0.96,14.97,False
+22:50721330:C:T,1165,P,L,,TN,0,0.27454743,6.84585e-07,1,1,Likely benign,"criteria provided, single submitter",0.579,19.86,False
+22:50721350:G:A,1172,A,T,,TN,0,0.001207061,0.00070844,2,5,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",0.248,14.63,True
+22:50721392:T:A,1186,S,T,,TN,0,0.043859243,4.79134e-06,1,1,Likely benign,"criteria provided, single submitter",3.589,16.8,False
+22:50721507:G:A,1224,G,E,,TN,0,0.00414986,1.84389e-05,1,1,Likely benign,"criteria provided, single submitter",-1.559,7.191,False
+22:50721525:G:A,1230,R,H,,TN,0,0.0073163165,5.27428e-05,2,2,Likely benign,"criteria provided, multiple submitters, no conflicts",-0.184,15.4,False
+22:50721528:C:T,1231,P,L,,TN,0,0.04833389,4.92153e-05,1,1,Likely benign,"criteria provided, single submitter",0.565,20.2,False
+22:50721549:C:T,1238,P,L,,TN,0,0.073520325,5.20853e-05,2,3,Likely benign,"criteria provided, multiple submitters, no conflicts",1.34,22.4,False
+22:50721567:C:T,1244,A,V,,TN,0,0.0044828015,7.97944e-05,2,4,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",1.876,14.9,False
+22:50721582:C:T,1249,P,L,,TN,0,0.31572348,7.10219e-06,1,1,Likely benign,"criteria provided, single submitter",2.93,23.3,False
+22:50721621:C:T,1262,P,L,,TN,0,0.003664436,0.000186895,2,2,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",1.966,13.98,False
+22:50721627:A:T,1264,D,V,,TN,0,0.014714104,0.000224585,2,3,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",4.751,22.6,True
+22:50721696:C:T,1287,A,V,,FP,0,0.6757173,4.04213e-05,2,2,Likely benign,"criteria provided, multiple submitters, no conflicts",5.751,25.4,False
+22:50721726:G:A,1297,R,K,,TN,0,0.04204988,0.00125424,2,7,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",6.304,26.0,True
+22:50721789:T:G,1318,L,R,,FP,0,0.81066585,,1,1,Likely benign,"criteria provided, single submitter",3.706,26.5,False
+22:50721809:C:T,1325,P,S,,TN,0,0.0419315,1.55678e-05,1,1,Likely benign,"criteria provided, single submitter",0.585,18.07,False
+22:50721831:T:G,1332,V,G,,TN,0,0.004472253,0.000791163,2,4,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",0.353,16.46,True
+22:50722161:T:C,1442,M,T,,TN,0,0.04534585,2.05842e-05,1,1,Likely benign,"criteria provided, single submitter",4.689,21.9,False
+22:50722205:G:A,1457,A,T,,TN,0,0.05327105,5.28604e-05,1,1,Likely benign,"criteria provided, single submitter",3.568,22.6,False
+22:50722298:G:T,1488,D,Y,,TP,1,0.9239478,,2,2,Pathogenic,"criteria provided, multiple submitters, no conflicts",4.912,26.9,False
+22:50722356:C:T,1507,T,M,,FP,0,0.834003,1.0271e-05,1,1,Likely benign,"criteria provided, single submitter",5.752,26.2,False
+22:50730908:G:A,1597,G,R,,FP,0,0.66352755,0.0,1,1,Likely benign,"criteria provided, single submitter",2.746,23.9,False
+22:50731026:C:T,1636,P,L,,FP,0,0.8006949,0.0,1,1,Likely benign,"criteria provided, single submitter",5.022,24.3,False
+22:50731037:C:A,1640,P,T,,TN,0,0.23559895,,1,1,Likely benign,"criteria provided, single submitter",2.186,20.9,False
+22:50731068:C:T,1650,P,L,,TN,0,0.008077561,8.78687e-05,2,2,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",4.097,20.9,False
+22:50731071:G:C,1651,G,A,,TN,0,0.005985897,5.28647e-05,1,1,Likely benign,"criteria provided, single submitter",3.743,15.6,False
+22:50731079:G:A,1654,G,S,,TN,0,0.08540825,4.48965e-06,1,1,Likely benign,"criteria provided, single submitter",1.021,18.73,False
+22:50731118:T:C,1667,W,R,Sterile alpha motif domain|Sterile alpha motif domain|Sterile alpha motif domain,TP,1,0.96528125,,1,1,Likely pathogenic,"criteria provided, single submitter",5.969,31.0,True
+22:50731130:G:T,1671,D,Y,Sterile alpha motif domain|Sterile alpha motif domain|Sterile alpha motif domain,TP,1,0.972949,0.0,1,1,Likely pathogenic,"criteria provided, single submitter",9.644,31.0,True
+22:50731142:T:C,1675,W,R,Sterile alpha motif domain|Sterile alpha motif domain|Sterile alpha motif domain,TP,1,0.95744747,,1,1,Likely pathogenic,"criteria provided, single submitter",7.742,32.0,True
+22:50731172:C:A,1685,R,S,Sterile alpha motif domain|Sterile alpha motif domain|Sterile alpha motif domain,TP,1,0.9290923,0.0,1,1,Likely pathogenic,"criteria provided, single submitter",1.45,26.0,False
+22:50731197:T:G,1693,I,R,Sterile alpha motif domain|Sterile alpha motif domain|Sterile alpha motif domain,TP,1,0.96548325,,1,1,Pathogenic,"criteria provided, single submitter",7.68,29.6,False
+22:50731202:G:A,1695,G,S,Sterile alpha motif domain|Sterile alpha motif domain|Sterile alpha motif domain,TP,1,0.97994435,0.0,1,1,Pathogenic,"criteria provided, single submitter",9.563,31.0,True
+22:50731245:T:C,1709,L,P,Sterile alpha motif domain|Sterile alpha motif domain|Sterile alpha motif domain,TP,1,0.96489745,0.0,1,1,Likely pathogenic,"criteria provided, single submitter",7.776,32.0,True

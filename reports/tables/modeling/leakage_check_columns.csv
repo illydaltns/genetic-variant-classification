@@ -1,0 +1,179 @@
+feature_set,column,group,risk,flagged
+c: a + Düşük + Orta,phyloP100way_vertebrate,G1,G4 dışı (düşük),False
+c: a + Düşük + Orta,phyloP30way_mammalian,G1,G4 dışı (düşük),False
+c: a + Düşük + Orta,phyloP17way_primate,G1,G4 dışı (düşük),False
+c: a + Düşük + Orta,phastCons100way_vertebrate,G1,G4 dışı (düşük),False
+c: a + Düşük + Orta,phastCons30way_mammalian,G1,G4 dışı (düşük),False
+c: a + Düşük + Orta,phastCons17way_primate,G1,G4 dışı (düşük),False
+c: a + Düşük + Orta,GERP++_RS,G1,G4 dışı (düşük),False
+c: a + Düşük + Orta,GERP++_NR,G1,G4 dışı (düşük),False
+c: a + Düşük + Orta,SiPhy_29way_logOdds,G1,G4 dışı (düşük),False
+c: a + Düşük + Orta,aa_volume_diff,G2,G4 dışı (düşük),False
+c: a + Düşük + Orta,aa_volume_absdiff,G2,G4 dışı (düşük),False
+c: a + Düşük + Orta,aa_hydropathy_diff,G2,G4 dışı (düşük),False
+c: a + Düşük + Orta,aa_hydropathy_absdiff,G2,G4 dışı (düşük),False
+c: a + Düşük + Orta,aa_charge_change,G2,G4 dışı (düşük),False
+c: a + Düşük + Orta,aa_polarity_change,G2,G4 dışı (düşük),False
+c: a + Düşük + Orta,aa_to_proline,G2,G4 dışı (düşük),False
+c: a + Düşük + Orta,aa_from_glycine,G2,G4 dışı (düşük),False
+c: a + Düşük + Orta,aa_cysteine_change,G2,G4 dışı (düşük),False
+c: a + Düşük + Orta,missense_transcripts,G3,G4 dışı (düşük),False
+c: a + Düşük + Orta,multi_gene,G3,G4 dışı (düşük),False
+c: a + Düşük + Orta,is_canonical,G3,G4 dışı (düşük),False
+c: a + Düşük + Orta,bStatistic_converted_rankscore,G3,G4 dışı (düşük),False
+c: a + Düşük + Orta,integrated_fitCons_score,G3,G4 dışı (düşük),False
+c: a + Düşük + Orta,GM12878_fitCons_score,G3,G4 dışı (düşük),False
+c: a + Düşük + Orta,H1-hESC_fitCons_score,G3,G4 dışı (düşük),False
+c: a + Düşük + Orta,HUVEC_fitCons_score,G3,G4 dışı (düşük),False
+c: a + Düşük + Orta,GenoCanyon_score,G3,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_log10_af,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_af,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_af_grpmax,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_faf95,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_fafmax_faf95_max,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_nhomalt,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_an,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_af_afr,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_af_amr,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_af_asj,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_af_eas,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_af_fin,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_af_mid,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_af_nfe,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_af_sas,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_af_remaining,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,in_gnomad,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_pass,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_lcr,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,gnomad_segdup,G5,G4 dışı (düşük),False
+c: a + Düşük + Orta,SIFT_score,G4,Düşük,False
+c: a + Düşük + Orta,SIFT4G_score,G4,Düşük,False
+c: a + Düşük + Orta,LRT_score,G4,Düşük,False
+c: a + Düşük + Orta,PrimateAI_score,G4,Düşük,False
+c: a + Düşük + Orta,PROVEAN_score,G4,Orta,False
+c: a + Düşük + Orta,MutationAssessor_score,G4,Orta,False
+c: a + Düşük + Orta,LIST-S2_score,G4,Orta,False
+c: a + Düşük + Orta,CADD_raw,G4,Orta,False
+c: a + Düşük + Orta,CADD_phred,G4,Orta,False
+c: a + Düşük + Orta,DANN_score,G4,Orta,False
+c: a + Düşük + Orta,Eigen-raw_coding_rankscore,G4,Orta,False
+c: a + Düşük + Orta,Eigen-PC-raw_coding_rankscore,G4,Orta,False
+d: mevcut tam set,phyloP100way_vertebrate,G1,G4 dışı (düşük),False
+d: mevcut tam set,phyloP30way_mammalian,G1,G4 dışı (düşük),False
+d: mevcut tam set,phyloP17way_primate,G1,G4 dışı (düşük),False
+d: mevcut tam set,phastCons100way_vertebrate,G1,G4 dışı (düşük),False
+d: mevcut tam set,phastCons30way_mammalian,G1,G4 dışı (düşük),False
+d: mevcut tam set,phastCons17way_primate,G1,G4 dışı (düşük),False
+d: mevcut tam set,GERP++_RS,G1,G4 dışı (düşük),False
+d: mevcut tam set,GERP++_NR,G1,G4 dışı (düşük),False
+d: mevcut tam set,SiPhy_29way_logOdds,G1,G4 dışı (düşük),False
+d: mevcut tam set,aa_volume_diff,G2,G4 dışı (düşük),False
+d: mevcut tam set,aa_volume_absdiff,G2,G4 dışı (düşük),False
+d: mevcut tam set,aa_hydropathy_diff,G2,G4 dışı (düşük),False
+d: mevcut tam set,aa_hydropathy_absdiff,G2,G4 dışı (düşük),False
+d: mevcut tam set,aa_charge_change,G2,G4 dışı (düşük),False
+d: mevcut tam set,aa_polarity_change,G2,G4 dışı (düşük),False
+d: mevcut tam set,aa_to_proline,G2,G4 dışı (düşük),False
+d: mevcut tam set,aa_from_glycine,G2,G4 dışı (düşük),False
+d: mevcut tam set,aa_cysteine_change,G2,G4 dışı (düşük),False
+d: mevcut tam set,missense_transcripts,G3,G4 dışı (düşük),False
+d: mevcut tam set,multi_gene,G3,G4 dışı (düşük),False
+d: mevcut tam set,is_canonical,G3,G4 dışı (düşük),False
+d: mevcut tam set,bStatistic_converted_rankscore,G3,G4 dışı (düşük),False
+d: mevcut tam set,integrated_fitCons_score,G3,G4 dışı (düşük),False
+d: mevcut tam set,GM12878_fitCons_score,G3,G4 dışı (düşük),False
+d: mevcut tam set,H1-hESC_fitCons_score,G3,G4 dışı (düşük),False
+d: mevcut tam set,HUVEC_fitCons_score,G3,G4 dışı (düşük),False
+d: mevcut tam set,GenoCanyon_score,G3,G4 dışı (düşük),False
+d: mevcut tam set,SIFT_score,G4,Düşük,False
+d: mevcut tam set,SIFT4G_score,G4,Düşük,False
+d: mevcut tam set,PROVEAN_score,G4,Orta,False
+d: mevcut tam set,LRT_score,G4,Düşük,False
+d: mevcut tam set,MutationAssessor_score,G4,Orta,False
+d: mevcut tam set,LIST-S2_score,G4,Orta,False
+d: mevcut tam set,CADD_raw,G4,Orta,False
+d: mevcut tam set,CADD_phred,G4,Orta,False
+d: mevcut tam set,DANN_score,G4,Orta,False
+d: mevcut tam set,PrimateAI_score,G4,Düşük,False
+d: mevcut tam set,Eigen-raw_coding_rankscore,G4,Orta,False
+d: mevcut tam set,Eigen-PC-raw_coding_rankscore,G4,Orta,False
+d: mevcut tam set,Polyphen2_HDIV_score,G4,Yüksek,True
+d: mevcut tam set,Polyphen2_HVAR_score,G4,Yüksek,True
+d: mevcut tam set,FATHMM_score,G4,Yüksek,True
+d: mevcut tam set,MutationTaster_converted_rankscore,G4,Belirsiz,True
+d: mevcut tam set,DEOGEN2_score,G4,Yüksek,True
+d: mevcut tam set,BayesDel_noAF_score,G4,Belirsiz,True
+d: mevcut tam set,gnomad_log10_af,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_af,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_af_grpmax,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_faf95,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_fafmax_faf95_max,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_nhomalt,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_an,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_af_afr,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_af_amr,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_af_asj,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_af_eas,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_af_fin,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_af_mid,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_af_nfe,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_af_sas,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_af_remaining,G5,G4 dışı (düşük),False
+d: mevcut tam set,in_gnomad,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_pass,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_lcr,G5,G4 dışı (düşük),False
+d: mevcut tam set,gnomad_segdup,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,phyloP100way_vertebrate,G1,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,phyloP30way_mammalian,G1,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,phyloP17way_primate,G1,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,phastCons100way_vertebrate,G1,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,phastCons30way_mammalian,G1,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,phastCons17way_primate,G1,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,GERP++_RS,G1,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,GERP++_NR,G1,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,SiPhy_29way_logOdds,G1,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,aa_volume_diff,G2,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,aa_volume_absdiff,G2,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,aa_hydropathy_diff,G2,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,aa_hydropathy_absdiff,G2,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,aa_charge_change,G2,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,aa_polarity_change,G2,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,aa_to_proline,G2,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,aa_from_glycine,G2,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,aa_cysteine_change,G2,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,missense_transcripts,G3,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,multi_gene,G3,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,is_canonical,G3,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,bStatistic_converted_rankscore,G3,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,integrated_fitCons_score,G3,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,GM12878_fitCons_score,G3,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,H1-hESC_fitCons_score,G3,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,HUVEC_fitCons_score,G3,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,GenoCanyon_score,G3,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_log10_af,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_af,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_af_grpmax,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_faf95,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_fafmax_faf95_max,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_nhomalt,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_an,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_af_afr,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_af_amr,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_af_asj,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_af_eas,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_af_fin,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_af_mid,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_af_nfe,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_af_sas,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_af_remaining,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,in_gnomad,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_pass,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_lcr,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,gnomad_segdup,G5,G4 dışı (düşük),False
+c−: c − CADD/DANN/Eigen,SIFT_score,G4,Düşük,False
+c−: c − CADD/DANN/Eigen,SIFT4G_score,G4,Düşük,False
+c−: c − CADD/DANN/Eigen,LRT_score,G4,Düşük,False
+c−: c − CADD/DANN/Eigen,PrimateAI_score,G4,Düşük,False
+c−: c − CADD/DANN/Eigen,PROVEAN_score,G4,Orta,False
+c−: c − CADD/DANN/Eigen,MutationAssessor_score,G4,Orta,False
+c−: c − CADD/DANN/Eigen,LIST-S2_score,G4,Orta,False
