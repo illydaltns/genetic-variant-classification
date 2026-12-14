@@ -1,0 +1,66 @@
+column,group,missing_pct,benign_missing_pct,pathogenic_missing_pct
+gnomad_fafmax_faf95_max,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),26.48959081119885,15.54419723391461,69.16764361078546
+MutationAssessor_score,G4 · Hazır patojenite tahmincileri,23.307011246709738,21.346963319302464,30.94958968347011
+Polyphen2_HDIV_score,G4 · Hazır patojenite tahmincileri,19.119406556592487,17.017438364401684,27.315357561547483
+Polyphen2_HVAR_score,G4 · Hazır patojenite tahmincileri,19.119406556592487,17.017438364401684,27.315357561547483
+gnomad_af_grpmax,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),18.83225652069873,8.899579073962718,57.561547479484176
+gnomad_af_sas,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),16.056472840392438,7.125676488274204,50.87924970691676
+gnomad_af_fin,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),16.056472840392438,7.125676488274204,50.87924970691676
+gnomad_af_asj,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),16.056472840392438,7.125676488274204,50.87924970691676
+gnomad_af_amr,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),16.056472840392438,7.125676488274204,50.87924970691676
+gnomad_af_mid,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),16.056472840392438,7.125676488274204,50.87924970691676
+gnomad_af_remaining,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),16.008614501076813,7.0655441972339155,50.87924970691676
+gnomad_af_nfe,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),16.008614501076813,7.0655441972339155,50.87924970691676
+gnomad_af_afr,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),15.984685331419,7.03547805171377,50.87924970691676
+gnomad_log10_af,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),15.960756161761186,7.0054119061936255,50.87924970691676
+gnomad_af_eas,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),15.960756161761186,7.0054119061936255,50.87924970691676
+gnomad_af,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),15.960756161761186,7.0054119061936255,50.87924970691676
+gnomad_faf95,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),15.936826992103374,6.975345760673482,50.87924970691676
+gnomad_an,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),15.936826992103374,6.975345760673482,50.87924970691676
+gnomad_nhomalt,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),15.936826992103374,6.975345760673482,50.87924970691676
+gnomad_lcr,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),15.936826992103374,6.975345760673482,50.87924970691676
+gnomad_segdup,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),15.936826992103374,6.975345760673482,50.87924970691676
+LRT_score,G4 · Hazır patojenite tahmincileri,14.429289303661164,17.19783523752255,3.6342321219226257
+DEOGEN2_score,G4 · Hazır patojenite tahmincileri,11.653505623354869,13.37943475646422,4.9237983587338805
+PrimateAI_score,G4 · Hazır patojenite tahmincileri,8.90165111270639,9.861695730607337,5.1582649472450175
+FATHMM_score,G4 · Hazır patojenite tahmincileri,8.327351040918881,9.26037282020445,4.6893317702227435
+LIST-S2_score,G4 · Hazır patojenite tahmincileri,6.915530031107921,8.087793144918821,2.3446658851113718
+SIFT_score,G4 · Hazır patojenite tahmincileri,5.168700646087581,5.321707757065544,4.572098475967175
+PROVEAN_score,G4 · Hazır patojenite tahmincileri,4.929408949509452,5.021046301864101,4.572098475967175
+BayesDel_noAF_score,G4 · Hazır patojenite tahmincileri,2.321129456807849,2.4654239326518343,1.7584994138335288
+SIFT4G_score,G4 · Hazır patojenite tahmincileri,2.105766929887533,2.4052916416115453,0.9378663540445485
+Eigen-PC-raw_coding_rankscore,G4 · Hazır patojenite tahmincileri,0.8135917683656377,1.0222489476849068,0.0
+Eigen-raw_coding_rankscore,G4 · Hazır patojenite tahmincileri,0.8135917683656377,1.0222489476849068,0.0
+bStatistic_converted_rankscore,G3 · Genomik bağlam ve transkript,0.382866714525006,0.4810583283223091,0.0
+MutationTaster_converted_rankscore,G4 · Hazır patojenite tahmincileri,0.33500837520938026,0.4209260372820205,0.0
+SiPhy_29way_logOdds,G1 · Biyolojik korunmuşluk,0.191433357262503,0.24052916416115455,0.0
+GERP++_RS,G1 · Biyolojik korunmuşluk,0.11964584828906438,0.15033072760072158,0.0
+GERP++_NR,G1 · Biyolojik korunmuşluk,0.11964584828906438,0.15033072760072158,0.0
+HUVEC_fitCons_score,G3 · Genomik bağlam ve transkript,0.07178750897343862,0.09019843656043296,0.0
+H1-hESC_fitCons_score,G3 · Genomik bağlam ve transkript,0.07178750897343862,0.09019843656043296,0.0
+GM12878_fitCons_score,G3 · Genomik bağlam ve transkript,0.07178750897343862,0.09019843656043296,0.0
+GenoCanyon_score,G3 · Genomik bağlam ve transkript,0.07178750897343862,0.09019843656043296,0.0
+DANN_score,G4 · Hazır patojenite tahmincileri,0.07178750897343862,0.09019843656043296,0.0
+integrated_fitCons_score,G3 · Genomik bağlam ve transkript,0.07178750897343862,0.09019843656043296,0.0
+phyloP100way_vertebrate,G1 · Biyolojik korunmuşluk,0.0,0.0,0.0
+is_canonical,G3 · Genomik bağlam ve transkript,0.0,0.0,0.0
+aa_charge_change,G2 · Amino asit özellikleri,0.0,0.0,0.0
+aa_polarity_change,G2 · Amino asit özellikleri,0.0,0.0,0.0
+aa_to_proline,G2 · Amino asit özellikleri,0.0,0.0,0.0
+aa_from_glycine,G2 · Amino asit özellikleri,0.0,0.0,0.0
+phyloP30way_mammalian,G1 · Biyolojik korunmuşluk,0.0,0.0,0.0
+multi_gene,G3 · Genomik bağlam ve transkript,0.0,0.0,0.0
+missense_transcripts,G3 · Genomik bağlam ve transkript,0.0,0.0,0.0
+aa_cysteine_change,G2 · Amino asit özellikleri,0.0,0.0,0.0
+phastCons30way_mammalian,G1 · Biyolojik korunmuşluk,0.0,0.0,0.0
+phastCons100way_vertebrate,G1 · Biyolojik korunmuşluk,0.0,0.0,0.0
+phyloP17way_primate,G1 · Biyolojik korunmuşluk,0.0,0.0,0.0
+phastCons17way_primate,G1 · Biyolojik korunmuşluk,0.0,0.0,0.0
+aa_volume_diff,G2 · Amino asit özellikleri,0.0,0.0,0.0
+aa_volume_absdiff,G2 · Amino asit özellikleri,0.0,0.0,0.0
+aa_hydropathy_diff,G2 · Amino asit özellikleri,0.0,0.0,0.0
+aa_hydropathy_absdiff,G2 · Amino asit özellikleri,0.0,0.0,0.0
+CADD_raw,G4 · Hazır patojenite tahmincileri,0.0,0.0,0.0
+CADD_phred,G4 · Hazır patojenite tahmincileri,0.0,0.0,0.0
+gnomad_pass,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),0.0,0.0,0.0
+in_gnomad,G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes),0.0,0.0,0.0

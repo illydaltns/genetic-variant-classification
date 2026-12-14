@@ -1,0 +1,4 @@
+# Aşama 06-07 ek bağımlılıkları (requirements-stage03.txt üzerine)
+-r requirements-stage03.txt
+# Aşama 06 raporunun Word sürümü (scripts/build_report_06.py); pandoc gerekmez.
+python-docx==1.2.0

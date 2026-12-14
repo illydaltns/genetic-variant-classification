@@ -1,0 +1,1313 @@
+{
+  "stage": "07",
+  "parameters": {
+    "min_stars": 1,
+    "af_pass_only": false,
+    "include_high_risk": false,
+    "primary_scheme": "80_20",
+    "seed": 2026,
+    "imputation": "yok (eğitimde, yalnız eğitim bölümüne göre)",
+    "gene_grouping": "ClinVar + dbNSFP gen sembolleri, transkript, protein (sürüm eki olmadan) bağlı bileşenleri"
+  },
+  "inputs": {
+    "data/interim/clinvar/clinvar_grch38_chr22_candidates.parquet": "ca8fabcd94f981b892b41a84dbe3f74332a19b5e9f354f5267852a9c91e49520",
+    "data/interim/dbnsfp/dbnsfp_chr22_missense_candidates.parquet": "c68d8d24e606de234f022cdbb5f407bcccc7175ad01c90b786eda4de3e0a5065",
+    "data/interim/dbnsfp/dbnsfp_chr22_transcript_annotations.parquet": "57c6e572a50204a46eeb0892e596865798542a97348eb08b96ac19925262d7a2",
+    "data/interim/dbnsfp/dbnsfp_chr22_normalized.parquet": "c0864b69ac2083262d15235914948ffb63d996991ad5af6ad5b6d44078b9863e",
+    "data/interim/gnomad/gnomad_exomes_chr22.parquet": "1a1a7f8f47580ea732f654d1fdef62d85d0a49260d77ffb4ec03135cbfaa633f",
+    "configs/feature_groups.json": "632773ea9e1e0283f9b657231706ebd66fee9bb370f5c791de9d67a70af7d067"
+  },
+  "counts": {
+    "n": 4179,
+    "benign": 3326,
+    "pathogenic": 853,
+    "genes": 350,
+    "split_groups": 339,
+    "largest_group": 260
+  },
+  "flow": [
+    {
+      "step": "1 · ClinVar chr22 adayı",
+      "benign": 29452,
+      "pathogenic": 3628,
+      "total": 33080,
+      "benign_pct_of_previous": 100.0,
+      "benign_pct_of_start": 100.0,
+      "pathogenic_pct_of_previous": 100.0,
+      "pathogenic_pct_of_start": 100.0,
+      "total_pct_of_previous": 100.0,
+      "total_pct_of_start": 100.0,
+      "pathogenic_share": 10.967351874244256
+    },
+    {
+      "step": "2 · Yıldız filtresi",
+      "benign": 28774,
+      "pathogenic": 3327,
+      "total": 32101,
+      "benign_pct_of_previous": 97.69794920548689,
+      "benign_pct_of_start": 97.69794920548689,
+      "pathogenic_pct_of_previous": 91.70341786108048,
+      "pathogenic_pct_of_start": 91.70341786108048,
+      "total_pct_of_previous": 97.04050785973398,
+      "total_pct_of_start": 97.04050785973398,
+      "pathogenic_share": 10.364163110183483
+    },
+    {
+      "step": "3 · dbNSFP anahtarı",
+      "benign": 3371,
+      "pathogenic": 3257,
+      "total": 6628,
+      "benign_pct_of_previous": 11.715437547786197,
+      "benign_pct_of_start": 11.445742224636698,
+      "pathogenic_pct_of_previous": 97.89600240456868,
+      "pathogenic_pct_of_start": 89.77398015435502,
+      "total_pct_of_previous": 20.647331858820596,
+      "total_pct_of_start": 20.03627569528416,
+      "pathogenic_share": 49.14001207000604
+    },
+    {
+      "step": "4 · Missense",
+      "benign": 3326,
+      "pathogenic": 853,
+      "total": 4179,
+      "benign_pct_of_previous": 98.66508454464551,
+      "benign_pct_of_start": 11.292951242699987,
+      "pathogenic_pct_of_previous": 26.18974516426159,
+      "pathogenic_pct_of_start": 23.511576626240352,
+      "total_pct_of_previous": 63.05069402534701,
+      "total_pct_of_start": 12.633010882708586,
+      "pathogenic_share": 20.41158171811438
+    },
+    {
+      "step": "5a · gnomAD’de bulunan",
+      "benign": 3094,
+      "pathogenic": 419,
+      "total": 3513,
+      "benign_pct_of_previous": 93.02465423932652,
+      "benign_pct_of_start": 10.50522884693739,
+      "pathogenic_pct_of_previous": 49.12075029308323,
+      "pathogenic_pct_of_start": 11.549062844542448,
+      "total_pct_of_previous": 84.06317300789662,
+      "total_pct_of_start": 10.619709794437727,
+      "pathogenic_share": 11.92712781098776
+    },
+    {
+      "step": "5b · gnomAD’de bulunmayan",
+      "benign": 232,
+      "pathogenic": 434,
+      "total": 666,
+      "benign_pct_of_previous": 6.975345760673481,
+      "benign_pct_of_start": 0.7877223957625967,
+      "pathogenic_pct_of_previous": 50.87924970691677,
+      "pathogenic_pct_of_start": 11.962513781697906,
+      "total_pct_of_previous": 15.936826992103374,
+      "total_pct_of_start": 2.0133010882708584,
+      "pathogenic_share": 65.16516516516516
+    }
+  ],
+  "output": {
+    "path": "data/final/chr22_final_dataset.parquet",
+    "sha256": "0b83fb43d8f327a451f947a06450774e9a61f2087d5437d1d737f0cfb8c3b7d0",
+    "rows": 4179,
+    "columns": 127
+  },
+  "feature_groups": {
+    "G1": [
+      "phyloP100way_vertebrate",
+      "phyloP30way_mammalian",
+      "phyloP17way_primate",
+      "phastCons100way_vertebrate",
+      "phastCons30way_mammalian",
+      "phastCons17way_primate",
+      "GERP++_RS",
+      "GERP++_NR",
+      "SiPhy_29way_logOdds"
+    ],
+    "G2": [
+      "aa_volume_diff",
+      "aa_volume_absdiff",
+      "aa_hydropathy_diff",
+      "aa_hydropathy_absdiff",
+      "aa_charge_change",
+      "aa_polarity_change",
+      "aa_to_proline",
+      "aa_from_glycine",
+      "aa_cysteine_change"
+    ],
+    "G3": [
+      "missense_transcripts",
+      "multi_gene",
+      "is_canonical",
+      "bStatistic_converted_rankscore",
+      "integrated_fitCons_score",
+      "GM12878_fitCons_score",
+      "H1-hESC_fitCons_score",
+      "HUVEC_fitCons_score",
+      "GenoCanyon_score"
+    ],
+    "G4": [
+      "SIFT_score",
+      "SIFT4G_score",
+      "PROVEAN_score",
+      "LRT_score",
+      "MutationAssessor_score",
+      "LIST-S2_score",
+      "CADD_raw",
+      "CADD_phred",
+      "DANN_score",
+      "PrimateAI_score",
+      "Eigen-raw_coding_rankscore",
+      "Eigen-PC-raw_coding_rankscore",
+      "Polyphen2_HDIV_score",
+      "Polyphen2_HVAR_score",
+      "FATHMM_score",
+      "MutationTaster_converted_rankscore",
+      "DEOGEN2_score",
+      "BayesDel_noAF_score"
+    ],
+    "G5": [
+      "gnomad_log10_af",
+      "gnomad_af",
+      "gnomad_af_grpmax",
+      "gnomad_faf95",
+      "gnomad_fafmax_faf95_max",
+      "gnomad_nhomalt",
+      "gnomad_an",
+      "gnomad_af_afr",
+      "gnomad_af_amr",
+      "gnomad_af_asj",
+      "gnomad_af_eas",
+      "gnomad_af_fin",
+      "gnomad_af_mid",
+      "gnomad_af_nfe",
+      "gnomad_af_sas",
+      "gnomad_af_remaining",
+      "in_gnomad",
+      "gnomad_pass",
+      "gnomad_lcr",
+      "gnomad_segdup"
+    ]
+  },
+  "categorical_features": [
+    "aaref",
+    "aaalt"
+  ],
+  "excluded_high_risk": [
+    "ClinPred_score",
+    "BayesDel_addAF_score",
+    "MetaSVM_score",
+    "MetaLR_score",
+    "M-CAP_score",
+    "REVEL_score",
+    "MVP_score",
+    "MPC_score",
+    "VEST4_score",
+    "MutPred_rankscore",
+    "fathmm-MKL_coding_score",
+    "fathmm-XF_coding_score"
+  ],
+  "missing_flags": [
+    "missing__GERP++_RS",
+    "missing__GERP++_NR",
+    "missing__SiPhy_29way_logOdds",
+    "missing__bStatistic_converted_rankscore",
+    "missing__integrated_fitCons_score",
+    "missing__GM12878_fitCons_score",
+    "missing__H1-hESC_fitCons_score",
+    "missing__HUVEC_fitCons_score",
+    "missing__GenoCanyon_score",
+    "missing__SIFT_score",
+    "missing__SIFT4G_score",
+    "missing__PROVEAN_score",
+    "missing__LRT_score",
+    "missing__MutationAssessor_score",
+    "missing__LIST-S2_score",
+    "missing__DANN_score",
+    "missing__PrimateAI_score",
+    "missing__Eigen-raw_coding_rankscore",
+    "missing__Eigen-PC-raw_coding_rankscore",
+    "missing__Polyphen2_HDIV_score",
+    "missing__Polyphen2_HVAR_score",
+    "missing__FATHMM_score",
+    "missing__MutationTaster_converted_rankscore",
+    "missing__DEOGEN2_score",
+    "missing__BayesDel_noAF_score",
+    "missing__gnomad_log10_af",
+    "missing__gnomad_af",
+    "missing__gnomad_af_grpmax",
+    "missing__gnomad_faf95",
+    "missing__gnomad_fafmax_faf95_max",
+    "missing__gnomad_nhomalt",
+    "missing__gnomad_an",
+    "missing__gnomad_af_afr",
+    "missing__gnomad_af_amr",
+    "missing__gnomad_af_asj",
+    "missing__gnomad_af_eas",
+    "missing__gnomad_af_fin",
+    "missing__gnomad_af_mid",
+    "missing__gnomad_af_nfe",
+    "missing__gnomad_af_sas",
+    "missing__gnomad_af_remaining",
+    "missing__gnomad_lcr",
+    "missing__gnomad_segdup"
+  ],
+  "columns": [
+    {
+      "name": "variant_key",
+      "role": "Üst veri / hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "chrom",
+      "role": "Üst veri / hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "pos",
+      "role": "Üst veri / hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "ref",
+      "role": "Üst veri / hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "alt",
+      "role": "Üst veri / hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "label",
+      "role": "Hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "stars",
+      "role": "Üst veri / hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "ClinicalSignificance",
+      "role": "Üst veri / hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "LastEvaluated",
+      "role": "Üst veri / hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "gene",
+      "role": "Üst veri / hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "clinvar_gene",
+      "role": "Üst veri / hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missense_genes",
+      "role": "Üst veri / hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "transcript",
+      "role": "Üst veri / hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "protein",
+      "role": "Üst veri / hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "aapos",
+      "role": "Üst veri / hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "aaref",
+      "role": "Özellik (kategorik)",
+      "group": "G2 · Amino asit özellikleri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "aaalt",
+      "role": "Özellik (kategorik)",
+      "group": "G2 · Amino asit özellikleri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "gnomad_filter",
+      "role": "Üst veri / hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 15.937
+    },
+    {
+      "name": "split_group",
+      "role": "Üst veri / hedef",
+      "group": "—",
+      "leakage": "—",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "phyloP100way_vertebrate",
+      "role": "Özellik",
+      "group": "G1 · Biyolojik korunmuşluk",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "phyloP30way_mammalian",
+      "role": "Özellik",
+      "group": "G1 · Biyolojik korunmuşluk",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "phyloP17way_primate",
+      "role": "Özellik",
+      "group": "G1 · Biyolojik korunmuşluk",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "phastCons100way_vertebrate",
+      "role": "Özellik",
+      "group": "G1 · Biyolojik korunmuşluk",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "phastCons30way_mammalian",
+      "role": "Özellik",
+      "group": "G1 · Biyolojik korunmuşluk",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "phastCons17way_primate",
+      "role": "Özellik",
+      "group": "G1 · Biyolojik korunmuşluk",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "GERP++_RS",
+      "role": "Özellik",
+      "group": "G1 · Biyolojik korunmuşluk",
+      "leakage": "Düşük",
+      "missing_pct": 0.12
+    },
+    {
+      "name": "GERP++_NR",
+      "role": "Özellik",
+      "group": "G1 · Biyolojik korunmuşluk",
+      "leakage": "Düşük",
+      "missing_pct": 0.12
+    },
+    {
+      "name": "SiPhy_29way_logOdds",
+      "role": "Özellik",
+      "group": "G1 · Biyolojik korunmuşluk",
+      "leakage": "Düşük",
+      "missing_pct": 0.191
+    },
+    {
+      "name": "aa_volume_diff",
+      "role": "Özellik",
+      "group": "G2 · Amino asit özellikleri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "aa_volume_absdiff",
+      "role": "Özellik",
+      "group": "G2 · Amino asit özellikleri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "aa_hydropathy_diff",
+      "role": "Özellik",
+      "group": "G2 · Amino asit özellikleri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "aa_hydropathy_absdiff",
+      "role": "Özellik",
+      "group": "G2 · Amino asit özellikleri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "aa_charge_change",
+      "role": "Özellik",
+      "group": "G2 · Amino asit özellikleri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "aa_polarity_change",
+      "role": "Özellik",
+      "group": "G2 · Amino asit özellikleri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "aa_to_proline",
+      "role": "Özellik",
+      "group": "G2 · Amino asit özellikleri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "aa_from_glycine",
+      "role": "Özellik",
+      "group": "G2 · Amino asit özellikleri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "aa_cysteine_change",
+      "role": "Özellik",
+      "group": "G2 · Amino asit özellikleri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missense_transcripts",
+      "role": "Özellik",
+      "group": "G3 · Genomik bağlam ve transkript",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "multi_gene",
+      "role": "Özellik",
+      "group": "G3 · Genomik bağlam ve transkript",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "is_canonical",
+      "role": "Özellik",
+      "group": "G3 · Genomik bağlam ve transkript",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "bStatistic_converted_rankscore",
+      "role": "Özellik",
+      "group": "G3 · Genomik bağlam ve transkript",
+      "leakage": "Düşük",
+      "missing_pct": 0.383
+    },
+    {
+      "name": "integrated_fitCons_score",
+      "role": "Özellik",
+      "group": "G3 · Genomik bağlam ve transkript",
+      "leakage": "Düşük",
+      "missing_pct": 0.072
+    },
+    {
+      "name": "GM12878_fitCons_score",
+      "role": "Özellik",
+      "group": "G3 · Genomik bağlam ve transkript",
+      "leakage": "Düşük",
+      "missing_pct": 0.072
+    },
+    {
+      "name": "H1-hESC_fitCons_score",
+      "role": "Özellik",
+      "group": "G3 · Genomik bağlam ve transkript",
+      "leakage": "Düşük",
+      "missing_pct": 0.072
+    },
+    {
+      "name": "HUVEC_fitCons_score",
+      "role": "Özellik",
+      "group": "G3 · Genomik bağlam ve transkript",
+      "leakage": "Düşük",
+      "missing_pct": 0.072
+    },
+    {
+      "name": "GenoCanyon_score",
+      "role": "Özellik",
+      "group": "G3 · Genomik bağlam ve transkript",
+      "leakage": "Düşük",
+      "missing_pct": 0.072
+    },
+    {
+      "name": "SIFT_score",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 5.169
+    },
+    {
+      "name": "SIFT4G_score",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 2.106
+    },
+    {
+      "name": "PROVEAN_score",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 4.929
+    },
+    {
+      "name": "LRT_score",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 14.429
+    },
+    {
+      "name": "MutationAssessor_score",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 23.307
+    },
+    {
+      "name": "LIST-S2_score",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 6.916
+    },
+    {
+      "name": "CADD_raw",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "CADD_phred",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "DANN_score",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 0.072
+    },
+    {
+      "name": "PrimateAI_score",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 8.902
+    },
+    {
+      "name": "Eigen-raw_coding_rankscore",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 0.814
+    },
+    {
+      "name": "Eigen-PC-raw_coding_rankscore",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 0.814
+    },
+    {
+      "name": "Polyphen2_HDIV_score",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Orta",
+      "missing_pct": 19.119
+    },
+    {
+      "name": "Polyphen2_HVAR_score",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Orta",
+      "missing_pct": 19.119
+    },
+    {
+      "name": "FATHMM_score",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Orta",
+      "missing_pct": 8.327
+    },
+    {
+      "name": "MutationTaster_converted_rankscore",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Orta",
+      "missing_pct": 0.335
+    },
+    {
+      "name": "DEOGEN2_score",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Orta",
+      "missing_pct": 11.654
+    },
+    {
+      "name": "BayesDel_noAF_score",
+      "role": "Özellik",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Orta",
+      "missing_pct": 2.321
+    },
+    {
+      "name": "gnomad_log10_af",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 15.961
+    },
+    {
+      "name": "gnomad_af",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 15.961
+    },
+    {
+      "name": "gnomad_af_grpmax",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 18.832
+    },
+    {
+      "name": "gnomad_faf95",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 15.937
+    },
+    {
+      "name": "gnomad_fafmax_faf95_max",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 26.49
+    },
+    {
+      "name": "gnomad_nhomalt",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 15.937
+    },
+    {
+      "name": "gnomad_an",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 15.937
+    },
+    {
+      "name": "gnomad_af_afr",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 15.985
+    },
+    {
+      "name": "gnomad_af_amr",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 16.056
+    },
+    {
+      "name": "gnomad_af_asj",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 16.056
+    },
+    {
+      "name": "gnomad_af_eas",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 15.961
+    },
+    {
+      "name": "gnomad_af_fin",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 16.056
+    },
+    {
+      "name": "gnomad_af_mid",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 16.056
+    },
+    {
+      "name": "gnomad_af_nfe",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 16.009
+    },
+    {
+      "name": "gnomad_af_sas",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 16.056
+    },
+    {
+      "name": "gnomad_af_remaining",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 16.009
+    },
+    {
+      "name": "in_gnomad",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "gnomad_pass",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "gnomad_lcr",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 15.937
+    },
+    {
+      "name": "gnomad_segdup",
+      "role": "Özellik",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 15.937
+    },
+    {
+      "name": "missing__GERP++_RS",
+      "role": "Eksiklik bayrağı",
+      "group": "G1 · Biyolojik korunmuşluk",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__GERP++_NR",
+      "role": "Eksiklik bayrağı",
+      "group": "G1 · Biyolojik korunmuşluk",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__SiPhy_29way_logOdds",
+      "role": "Eksiklik bayrağı",
+      "group": "G1 · Biyolojik korunmuşluk",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__bStatistic_converted_rankscore",
+      "role": "Eksiklik bayrağı",
+      "group": "G3 · Genomik bağlam ve transkript",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__integrated_fitCons_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G3 · Genomik bağlam ve transkript",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__GM12878_fitCons_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G3 · Genomik bağlam ve transkript",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__H1-hESC_fitCons_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G3 · Genomik bağlam ve transkript",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__HUVEC_fitCons_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G3 · Genomik bağlam ve transkript",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__GenoCanyon_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G3 · Genomik bağlam ve transkript",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__SIFT_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__SIFT4G_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__PROVEAN_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__LRT_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__MutationAssessor_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__LIST-S2_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__DANN_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__PrimateAI_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__Eigen-raw_coding_rankscore",
+      "role": "Eksiklik bayrağı",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__Eigen-PC-raw_coding_rankscore",
+      "role": "Eksiklik bayrağı",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Düşük",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__Polyphen2_HDIV_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Orta",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__Polyphen2_HVAR_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Orta",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__FATHMM_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Orta",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__MutationTaster_converted_rankscore",
+      "role": "Eksiklik bayrağı",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Orta",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__DEOGEN2_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Orta",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__BayesDel_noAF_score",
+      "role": "Eksiklik bayrağı",
+      "group": "G4 · Hazır patojenite tahmincileri",
+      "leakage": "Orta",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_log10_af",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_af",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_af_grpmax",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_faf95",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_fafmax_faf95_max",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_nhomalt",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_an",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_af_afr",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_af_amr",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_af_asj",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_af_eas",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_af_fin",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_af_mid",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_af_nfe",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_af_sas",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_af_remaining",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_lcr",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    },
+    {
+      "name": "missing__gnomad_segdup",
+      "role": "Eksiklik bayrağı",
+      "group": "G5 · Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "leakage": "Orta (BA1)",
+      "missing_pct": 0.0
+    }
+  ],
+  "splits": {
+    "gene_80_20": {
+      "path": "data/splits/chr22_final_gene_80_20.parquet",
+      "sha256": "8ced9e62e3f0117f3fb1d9ab75252f0350f20307bfbf2ec183c7250a8ce83e22",
+      "parts": [
+        {
+          "part": "train",
+          "n": 3343,
+          "benign": 2661,
+          "pathogenic": 682,
+          "pathogenic_share": 0.20400837571043973,
+          "genes": 280,
+          "groups": 271
+        },
+        {
+          "part": "test",
+          "n": 836,
+          "benign": 665,
+          "pathogenic": 171,
+          "pathogenic_share": 0.20454545454545456,
+          "genes": 70,
+          "groups": 68
+        }
+      ],
+      "overlap": {
+        "gene": 0,
+        "transcript": 0,
+        "protein": 0,
+        "representative_gene": 0,
+        "connected_group": 0
+      }
+    },
+    "random_80_20": {
+      "path": "data/splits/chr22_final_random_80_20.parquet",
+      "sha256": "50b6d4094d81f60dba8c294ea80249c7ce86de2ae18b688ee7fba39e32cfd0fb",
+      "parts": [
+        {
+          "part": "train",
+          "n": 3343,
+          "benign": 2661,
+          "pathogenic": 682,
+          "pathogenic_share": 0.20400837571043973,
+          "genes": 341,
+          "groups": 331
+        },
+        {
+          "part": "test",
+          "n": 836,
+          "benign": 665,
+          "pathogenic": 171,
+          "pathogenic_share": 0.20454545454545456,
+          "genes": 226,
+          "groups": 220
+        }
+      ],
+      "overlap": {
+        "gene": 224,
+        "transcript": 236,
+        "protein": 236,
+        "representative_gene": 217,
+        "connected_group": 212
+      }
+    },
+    "gene_70_15_15": {
+      "path": "data/splits/chr22_final_gene_70_15_15.parquet",
+      "sha256": "293d8445f922ffce9db9c3456bf2f18f3a91085eef416ea109c6168bdaebdd3a",
+      "parts": [
+        {
+          "part": "train",
+          "n": 2925,
+          "benign": 2328,
+          "pathogenic": 597,
+          "pathogenic_share": 0.2041025641025641,
+          "genes": 246,
+          "groups": 236
+        },
+        {
+          "part": "validation",
+          "n": 627,
+          "benign": 499,
+          "pathogenic": 128,
+          "pathogenic_share": 0.20414673046251994,
+          "genes": 51,
+          "groups": 51
+        },
+        {
+          "part": "test",
+          "n": 627,
+          "benign": 499,
+          "pathogenic": 128,
+          "pathogenic_share": 0.20414673046251994,
+          "genes": 53,
+          "groups": 52
+        }
+      ],
+      "overlap": {
+        "gene": 0,
+        "transcript": 0,
+        "protein": 0,
+        "representative_gene": 0,
+        "connected_group": 0
+      }
+    },
+    "random_70_15_15": {
+      "path": "data/splits/chr22_final_random_70_15_15.parquet",
+      "sha256": "da18b477fbbfcb07d9d745eaeba608fbb5ffe101d5622362ffdbfdfbc4e0afe2",
+      "parts": [
+        {
+          "part": "train",
+          "n": 2925,
+          "benign": 2328,
+          "pathogenic": 597,
+          "pathogenic_share": 0.2041025641025641,
+          "genes": 333,
+          "groups": 324
+        },
+        {
+          "part": "validation",
+          "n": 627,
+          "benign": 499,
+          "pathogenic": 128,
+          "pathogenic_share": 0.20414673046251994,
+          "genes": 199,
+          "groups": 194
+        },
+        {
+          "part": "test",
+          "n": 627,
+          "benign": 499,
+          "pathogenic": 128,
+          "pathogenic_share": 0.20414673046251994,
+          "genes": 205,
+          "groups": 200
+        }
+      ],
+      "overlap": {
+        "gene": 258,
+        "transcript": 275,
+        "protein": 275,
+        "representative_gene": 250,
+        "connected_group": 244
+      }
+    }
+  },
+  "resources": {
+    "runtime_seconds": 4.28,
+    "peak_sampled_rss_bytes": 653463552,
+    "min_available_ram_bytes": 4926930944,
+    "initial_available_ram_bytes": 5449297920,
+    "physical_ram_bytes": 16835268608,
+    "free_disk_bytes": 113684127744,
+    "logical_cpu_count": 12,
+    "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+    "checkpoint_error": null,
+    "packages": {
+      "pandas": "2.3.3",
+      "numpy": "2.5.5",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2",
+      "pyarrow": "26.0.1",
+      "duckdb": "2.0.1",
+      "psutil": "7.2.2",
+      "jupyter": "1.1.1",
+      "ipykernel": "7.4.0"
+    }
+  }
+}
