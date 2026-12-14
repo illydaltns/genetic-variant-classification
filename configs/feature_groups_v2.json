@@ -1,0 +1,153 @@
+{
+  "_description": "Aşama 07 nihai veri seti özellik grupları (G1–G5). Rankscore sütunları ham skorun sıralı kopyası olduğu için dışarıda bırakılır. leakage: Yüksek / Orta / Düşük / Orta (BA1); Yüksek riskli araçlar varsayılan olarak nihai özellik listesine alınmaz (--include-high-risk ile alınır).",
+  "version": 2,
+  "groups": {
+    "G1": {
+      "name": "Biyolojik korunmuşluk",
+      "source": "dbNSFP 4.1a",
+      "leakage": "Düşük",
+      "columns": [
+        "phyloP100way_vertebrate",
+        "phyloP30way_mammalian",
+        "phyloP17way_primate",
+        "phastCons100way_vertebrate",
+        "phastCons30way_mammalian",
+        "phastCons17way_primate",
+        "GERP++_RS",
+        "GERP++_NR",
+        "SiPhy_29way_logOdds"
+      ]
+    },
+    "G2": {
+      "name": "Amino asit özellikleri",
+      "source": "dbNSFP 4.1a aaref/aaalt + türetilmiş (Zamyatnin 1972 hacim, Kyte–Doolittle 1982 hidropati)",
+      "leakage": "Düşük",
+      "columns": [
+        "aa_volume_diff",
+        "aa_volume_absdiff",
+        "aa_hydropathy_diff",
+        "aa_hydropathy_absdiff",
+        "aa_charge_change",
+        "aa_polarity_change",
+        "aa_to_proline",
+        "aa_from_glycine",
+        "aa_cysteine_change"
+      ],
+      "categorical": [
+        "aaref",
+        "aaalt"
+      ]
+    },
+    "G3": {
+      "name": "Genomik bağlam ve transkript",
+      "source": "dbNSFP 4.1a",
+      "leakage": "Düşük",
+      "columns": [
+        "missense_transcripts",
+        "multi_gene",
+        "is_canonical",
+        "bStatistic_converted_rankscore",
+        "integrated_fitCons_score",
+        "GM12878_fitCons_score",
+        "H1-hESC_fitCons_score",
+        "HUVEC_fitCons_score",
+        "GenoCanyon_score"
+      ],
+      "note": "Gen kimliği özellik olarak kullanılmaz; yalnız gen bazlı bölme için grup kimliğidir."
+    },
+    "G4": {
+      "name": "Hazır patojenite tahmincileri",
+      "source": "dbNSFP 4.1a",
+      "columns_by_risk": {
+        "Düşük": [
+          "SIFT_score",
+          "SIFT4G_score",
+          "LRT_score",
+          "PrimateAI_score"
+        ],
+        "Orta": [
+          "PROVEAN_score",
+          "MutationAssessor_score",
+          "LIST-S2_score",
+          "CADD_raw",
+          "CADD_phred",
+          "DANN_score",
+          "Eigen-raw_coding_rankscore",
+          "Eigen-PC-raw_coding_rankscore"
+        ],
+        "Belirsiz": [
+          "BayesDel_noAF_score",
+          "MutationTaster_converted_rankscore"
+        ],
+        "Yüksek": [
+          "Polyphen2_HDIV_score",
+          "Polyphen2_HVAR_score",
+          "FATHMM_score",
+          "DEOGEN2_score",
+          "ClinPred_score",
+          "REVEL_score",
+          "VEST4_score",
+          "MutPred_rankscore",
+          "MVP_score",
+          "fathmm-MKL_coding_score",
+          "fathmm-XF_coding_score",
+          "MetaSVM_score",
+          "MetaLR_score",
+          "M-CAP_score",
+          "MPC_score",
+          "BayesDel_addAF_score"
+        ]
+      },
+      "note": "Eigen, MutationTaster ve MutPred için dbNSFP 4.1a yalnız rankscore sağladığından rankscore kullanılır. Sürüm 2 (2026-12-13): risk düzeyleri birincil kaynaklara göre yeniden atandı (reports/eda/modeling/SIZINTI_DENETIMI_RAPORU.md, reports/tables/modeling/leakage_tool_risk.csv). Ana modelde yalnız Düşük ve Orta kullanılır; Belirsiz (doğrulanamadı) ve Yüksek ana modelin dışındadır."
+    },
+    "G5": {
+      "name": "Popülasyon frekansı (gnomAD v4.1.1 exomes)",
+      "source": "gnomAD v4.1.1",
+      "leakage": "Orta (BA1)",
+      "columns": [
+        "gnomad_log10_af",
+        "gnomad_af",
+        "gnomad_af_grpmax",
+        "gnomad_faf95",
+        "gnomad_fafmax_faf95_max",
+        "gnomad_nhomalt",
+        "gnomad_an",
+        "gnomad_af_afr",
+        "gnomad_af_amr",
+        "gnomad_af_asj",
+        "gnomad_af_eas",
+        "gnomad_af_fin",
+        "gnomad_af_mid",
+        "gnomad_af_nfe",
+        "gnomad_af_sas",
+        "gnomad_af_remaining",
+        "in_gnomad",
+        "gnomad_pass",
+        "gnomad_lcr",
+        "gnomad_segdup"
+      ]
+    }
+  },
+  "metadata": [
+    "variant_key",
+    "chrom",
+    "pos",
+    "ref",
+    "alt",
+    "label",
+    "stars",
+    "ClinicalSignificance",
+    "LastEvaluated",
+    "gene",
+    "clinvar_gene",
+    "missense_genes",
+    "transcript",
+    "protein",
+    "aapos",
+    "aaref",
+    "aaalt",
+    "gnomad_filter",
+    "split_group"
+  ],
+  "supersedes": "configs/feature_groups.json (sürüm 1, değiştirilmeden bırakıldı)"
+}
