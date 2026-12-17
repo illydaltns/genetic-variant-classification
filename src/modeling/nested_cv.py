@@ -63,6 +63,21 @@ def tune_inner(model, numeric, x, y, g, n_trials, seed):
     return tuning.fixed_params(model, params, trees), oof, study.best_value
 
 
+def outer_splits(x, y, g, n=OUTER, seed=core.SEED):
+    """Outer gene-grouped stratified folds; fails if any group is shared between training and test."""
+    folds = list(StratifiedGroupKFold(n, shuffle=True, random_state=seed).split(x, y, g))
+    for tr, te in folds:
+        assert not set(g[tr]) & set(g[te])
+    return folds
+
+
+def evaluate_outer(model, params, numeric, x, y, inner_oof, x_te, y_te):
+    """Threshold from inner-CV predictions of the outer training part only; outer test is used once, for metrics."""
+    thr, _ = core.mcc_threshold(y, inner_oof)
+    _, (p,), _ = tuning.fit_predict(model, params, numeric, True, x, y, [x_te])
+    return thr, p, core.metrics(y_te, p, thr)
+
+
 def main(n_trials=25, models=('xgboost', 'logistic_regression')):
     t0 = time.time()
     logging.basicConfig(filename=ROOT/'logs/nested_cv.log', encoding='utf-8', level=logging.INFO,
@@ -74,9 +89,8 @@ def main(n_trials=25, models=('xgboost', 'logistic_regression')):
     x_all, y_all, g_all = df[cols], df.label.to_numpy(), df.split_group.to_numpy()
     oof = pd.DataFrame({'variant_key': df.variant_key, 'gene': df.gene, 'label': y_all, 'outer_fold': -1})
     rows = []
-    outer = list(StratifiedGroupKFold(OUTER, shuffle=True, random_state=core.SEED).split(x_all, y_all, g_all))
+    outer = outer_splits(x_all, y_all, g_all)
     for k, (tr, te) in enumerate(outer):
-        assert not set(g_all[tr]) & set(g_all[te])
         oof.loc[te, 'outer_fold'] = k
         x, y, g = x_all.iloc[tr].reset_index(drop=True), y_all[tr], g_all[tr]
         for model in models:
@@ -87,9 +101,7 @@ def main(n_trials=25, models=('xgboost', 'logistic_regression')):
                 else:
                     params = tuning.default_params(model)
                     inner_score, inner_oof, _ = inner_fit(model, params, numeric, x, y, g, core.SEED + k)
-                thr, _ = core.mcc_threshold(y, inner_oof)
-                _, (p,), _ = tuning.fit_predict(model, params, numeric, True, x, y, [x_all.iloc[te]])
-                m = core.metrics(y_all[te], p, thr)
+                thr, p, m = evaluate_outer(model, params, numeric, x, y, inner_oof, x_all.iloc[te], y_all[te])
                 oof.loc[te, f'{model}_{setting}'] = p
                 rows.append(dict(fold=k, model=model, setting=setting, n_test=len(te), test_pathogenic=int(y_all[te].sum()),
                                  n_test_groups=len(set(g_all[te])), inner_pr_auc=inner_score, seconds=round(time.time() - s, 1),

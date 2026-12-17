@@ -176,6 +176,19 @@ def acmg_thresholds(grid, lower, upper, w=None, min_n=100):
     return pd.DataFrame(rows)
 
 
+def gene_stats(train_genes, train_y):
+    """Per-gene pathogenic count and variant count in the training part."""
+    return pd.DataFrame({'g': np.asarray(train_genes), 'y': np.asarray(train_y)}).groupby('g').y.agg(['sum', 'count'])
+
+
+def gene_prior_scores(train_genes, train_y, genes):
+    """Gene-prior reference score (circularity check): smoothed training pathogenic rate of the variant's gene,
+    (k + p) / (n + 1) with p the overall training rate; genes absent from training get p. Uses no variant feature."""
+    glob = float(np.mean(train_y))
+    stat = gene_stats(train_genes, train_y)
+    return np.array([(stat.loc[g, 'sum'] + glob) / (stat.loc[g, 'count'] + 1) if g in stat.index else glob for g in genes])
+
+
 def interval_counts(scores, y, thr):
     """Variants per evidence interval (published-style: PP3 >= threshold, BP4 <= threshold)."""
     rows = []
@@ -232,11 +245,8 @@ def main(n_boot=2000, acmg_boot=10000):
     for proto in ('random', 'gene'):
         sp = split[proto]
         tr, va, tt = sp == 'train', sp == 'validation', sp == 'test'
-        glob = y_all[tr].mean()
-        stat = pd.DataFrame({'g': genes[tr], 'y': y_all[tr]}).groupby('g').y.agg(['sum', 'count'])
-        prior_score = lambda mask: np.array([(stat.loc[g, 'sum'] + glob) / (stat.loc[g, 'count'] + 1) if g in stat.index else glob
-                                             for g in genes[mask]])
-        pv_g, pt_g = prior_score(va), prior_score(tt)
+        stat = gene_stats(genes[tr], y_all[tr])
+        pv_g, pt_g = gene_prior_scores(genes[tr], y_all[tr], genes[va]), gene_prior_scores(genes[tr], y_all[tr], genes[tt])
         tg = core.mcc_threshold(y_all[va], pv_g)[0]
         xs, xt, _ = preds['xgboost'] if proto == 'gene' else fitted('xgboost', numeric, sp)
         circ.append(dict(protocol=proto, model='Gen önsel (yalnız genin eğitimdeki patojenik oranı)', **core.metrics(y_all[tt], pt_g, tg)))
